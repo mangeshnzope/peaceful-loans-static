@@ -515,9 +515,9 @@ This page has moved to an external location.
 // creator-chart/data/creator_chart_dashboard_data.json
 var creator_chart_dashboard_data_default = {
   meta: {
-    built: "24 Nov 2026",
+    built: "30 Nov 2026",
     data_from: "2026-01-01",
-    data_to: "2026-11-23",
+    data_to: "2026-11-29",
     tg_definition: [
       "Manager",
       "Director",
@@ -548,7 +548,7 @@ var creator_chart_dashboard_data_default = {
       "Media mention / PR"
     ],
     notes: "TG impressions = impressions from viewers whose LinkedIn seniority is in tg_definition. TG share = % of all views from TG. Every grain comes from its own LinkedIn export. No total impressions are included by design.",
-    refreshed_at: "2026-11-24T08:12:04+05:30"
+    refreshed_at: "2026-11-30T08:13:24+05:30"
   },
   daily: [
     {
@@ -3501,6 +3501,66 @@ var creator_chart_dashboard_data_default = {
       engagements: 0,
       new_followers: 4,
       posts_published: 0
+    },
+    {
+      date: "2026-11-24",
+      impressions_total: 2217,
+      tg_impressions: 1020,
+      tg_share_pct: 46,
+      tg_may_be_higher: false,
+      engagements: 15,
+      new_followers: 3,
+      posts_published: 0
+    },
+    {
+      date: "2026-11-25",
+      impressions_total: 522,
+      tg_impressions: 198,
+      tg_share_pct: 38,
+      tg_may_be_higher: false,
+      engagements: 6,
+      new_followers: 11,
+      posts_published: 0
+    },
+    {
+      date: "2026-11-26",
+      impressions_total: 914,
+      tg_impressions: 402,
+      tg_share_pct: 44,
+      tg_may_be_higher: false,
+      engagements: 8,
+      new_followers: 4,
+      posts_published: 1
+    },
+    {
+      date: "2026-11-27",
+      impressions_total: 1642,
+      tg_impressions: 722,
+      tg_share_pct: 44,
+      tg_may_be_higher: false,
+      engagements: 11,
+      new_followers: 17,
+      posts_published: 1
+    },
+    {
+      date: "2026-11-28",
+      impressions_total: 8558,
+      tg_impressions: 4279,
+      tg_share_pct: 50,
+      tg_may_be_higher: false,
+      engagements: 40,
+      new_followers: 20,
+      posts_published: 1
+    },
+    {
+      date: "2026-11-29",
+      impressions_total: 3158,
+      tg_impressions: 1611,
+      tg_share_pct: 51,
+      tg_may_be_higher: false,
+      engagements: 14,
+      new_followers: 24,
+      posts_published: 0
     }
   ],
   weekly: [
@@ -4071,15 +4131,15 @@ var creator_chart_dashboard_data_default = {
     },
     {
       week_start: "2026-11-23",
-      week_end: "2026-11-23",
-      impressions_total: 523,
-      tg_impressions: 220,
-      tg_share_pct: 42,
-      tg_may_be_higher: true,
-      engagements: 0,
-      new_followers: 4,
-      posts_published: 0,
-      tg_people_reached_est: 132,
+      week_end: "2026-11-29",
+      impressions_total: 17534,
+      tg_impressions: 8416,
+      tg_share_pct: 48,
+      tg_may_be_higher: false,
+      engagements: 94,
+      new_followers: 83,
+      posts_published: 3,
+      tg_people_reached_est: 5083,
       tg_frequency_est: 1.66
     }
   ],
@@ -4206,19 +4266,123 @@ var creator_chart_dashboard_data_default = {
     },
     {
       month_start: "2026-11-01",
-      month_end: "2026-11-23",
-      tg_impressions: 20853,
+      month_end: "2026-11-29",
+      tg_impressions: 28508,
       tg_share_pct: 45,
       tg_may_be_higher: false,
-      engagements: 157,
-      new_followers: 123,
-      tg_people_reached_est: 12810,
-      tg_frequency_est: 1.63,
-      posts_published: 9,
-      impressions_total: 46339
+      engagements: 251,
+      new_followers: 202,
+      tg_people_reached_est: 15790,
+      tg_frequency_est: 1.81,
+      posts_published: 13,
+      impressions_total: 63350
     }
   ],
   posts: [
+    {
+      post_id: "7532308504754343937",
+      published: "2026-11-28",
+      weekday: "Sat",
+      time: "",
+      title: "I tend to keep an eye on the apartments on",
+      url: "https://www.linkedin.com/posts/mangeshzope_i-tend-to-keep-an-eye-on-the-apartments-on-share-7532308504754343937-VjtV",
+      type: "Opinion & life lessons",
+      auto_type: "Opinion & life lessons",
+      image_type: "Unclassified",
+      auto_image_type: "Unclassified",
+      format: "Media (ugcPost)",
+      creator_chart_era: true,
+      tg_impressions_lifetime: null,
+      tg_share_pct: null,
+      out_of_network_pct: 75,
+      in_network_pct: 25,
+      engagements: 44,
+      comments: 4,
+      reposts: 0,
+      followers_gained: 3,
+      engagement_rate_pct: 0.4,
+      custom_button_clicks: 4,
+      impressions_total: 10998,
+      clicks_read_at: "2026-11-30T06:02:47+05:30"
+    },
+    {
+      post_id: "7531940865146064896",
+      published: "2026-11-27",
+      weekday: "Fri",
+      time: "",
+      title: "I often think of this line whenever a clie",
+      url: "https://www.linkedin.com/posts/mangeshzope_i-often-think-of-this-line-whenever-a-client-share-7531940865146064896-WYSQ",
+      type: "Opinion & life lessons",
+      auto_type: "Opinion & life lessons",
+      image_type: "No image",
+      auto_image_type: "No image",
+      format: "Text/share",
+      creator_chart_era: true,
+      tg_impressions_lifetime: null,
+      tg_share_pct: null,
+      out_of_network_pct: 49,
+      in_network_pct: 51,
+      engagements: 13,
+      comments: 2,
+      reposts: 1,
+      followers_gained: 1,
+      engagement_rate_pct: 0.74,
+      custom_button_clicks: 0,
+      impressions_total: 1750,
+      clicks_read_at: "2026-11-30T06:02:47+05:30"
+    },
+    {
+      post_id: "7531582598066704384",
+      published: "2026-11-26",
+      weekday: "Thu",
+      time: "",
+      title: "People do some crazy things with money",
+      url: "https://www.linkedin.com/posts/mangeshzope_people-do-some-crazy-things-with-money-share-7531582598066704384-Uin8",
+      type: "Opinion & life lessons",
+      auto_type: "Opinion & life lessons",
+      image_type: "No image",
+      auto_image_type: "No image",
+      format: "Text/share",
+      creator_chart_era: true,
+      tg_impressions_lifetime: null,
+      tg_share_pct: null,
+      out_of_network_pct: 39,
+      in_network_pct: 61,
+      engagements: 9,
+      comments: 0,
+      reposts: 1,
+      followers_gained: 1,
+      engagement_rate_pct: 1.06,
+      custom_button_clicks: 0,
+      impressions_total: 851,
+      clicks_read_at: "2026-11-30T06:02:47+05:30"
+    },
+    {
+      post_id: "7530850620208254976",
+      published: "2026-11-24",
+      weekday: "Tue",
+      time: "",
+      title: "Mr the maths said rent booked a flat in",
+      url: "https://www.linkedin.com/posts/mangeshzope_mr-the-maths-said-rent-booked-a-flat-in-share-7530850620208254976-mC87",
+      type: "Client story",
+      auto_type: "Client story",
+      image_type: "Unclassified",
+      auto_image_type: "Unclassified",
+      format: "Text/share",
+      creator_chart_era: true,
+      tg_impressions_lifetime: null,
+      tg_share_pct: null,
+      out_of_network_pct: null,
+      in_network_pct: null,
+      engagements: 15,
+      comments: 0,
+      reposts: 0,
+      followers_gained: 0,
+      engagement_rate_pct: 0.62,
+      custom_button_clicks: 1,
+      impressions_total: 2427,
+      clicks_read_at: "2026-11-30T06:02:48+05:30"
+    },
     {
       post_id: "7529791308484427776",
       published: "2026-11-21",
@@ -4226,8 +4390,8 @@ var creator_chart_dashboard_data_default = {
       time: "",
       title: "Mr no more landlords had lived in the same",
       url: "https://www.linkedin.com/posts/mangeshzope_mr-no-more-landlords-had-lived-in-the-same-share-7529791308484427776-YYzy",
-      type: "Unclassified",
-      auto_type: "Unclassified",
+      type: "Client story",
+      auto_type: "Client story",
       image_type: "No image",
       auto_image_type: "No image",
       format: "Text/share",
@@ -4242,8 +4406,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 11,
       engagement_rate_pct: 0.09,
       custom_button_clicks: 4,
-      impressions_total: 31194,
-      clicks_read_at: "2026-11-24T08:10:20+05:30"
+      impressions_total: 31595,
+      clicks_read_at: "2026-11-30T06:02:48+05:30"
     },
     {
       post_id: "7529055838993321984",
@@ -4252,8 +4416,8 @@ var creator_chart_dashboard_data_default = {
       time: "",
       title: "A home loan borrower who thinks he could",
       url: "https://www.linkedin.com/posts/mangeshzope_a-home-loan-borrower-who-thinks-he-could-share-7529055838993321984-u3f3",
-      type: "Unclassified",
-      auto_type: "Unclassified",
+      type: "Bank & industry critique",
+      auto_type: "Bank & industry critique",
       image_type: "No image",
       auto_image_type: "No image",
       format: "Text/share",
@@ -4268,8 +4432,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 0.68,
       custom_button_clicks: 0,
-      impressions_total: 1023,
-      clicks_read_at: "2026-11-24T08:10:20+05:30"
+      impressions_total: 1073,
+      clicks_read_at: "2026-11-30T06:02:48+05:30"
     },
     {
       post_id: "7528711302547156993",
@@ -4278,8 +4442,8 @@ var creator_chart_dashboard_data_default = {
       time: "",
       title: "I call him mr i know my bankers he came",
       url: "https://www.linkedin.com/posts/mangeshzope_i-call-him-mr-i-know-my-bankers-he-came-share-7528711302547156993-NMlo",
-      type: "Unclassified",
-      auto_type: "Unclassified",
+      type: "Client story",
+      auto_type: "Client story",
       image_type: "No image",
       auto_image_type: "No image",
       format: "Text/share",
@@ -4294,8 +4458,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 0.51,
       custom_button_clicks: 0,
-      impressions_total: 1774,
-      clicks_read_at: "2026-11-24T08:10:20+05:30"
+      impressions_total: 1870,
+      clicks_read_at: "2026-11-30T06:02:48+05:30"
     },
     {
       post_id: "7528686441120428032",
@@ -4304,8 +4468,8 @@ var creator_chart_dashboard_data_default = {
       time: "",
       title: "Please vote with what you are seeing the",
       url: "https://www.linkedin.com/posts/mangeshzope_please-vote-with-what-you-are-seeing-the-ugcPost-7528686441120428032-p77W",
-      type: "Unclassified",
-      auto_type: "Unclassified",
+      type: "Opinion & life lessons",
+      auto_type: "Opinion & life lessons",
       image_type: "No image",
       auto_image_type: "No image",
       format: "Text/share",
@@ -4320,8 +4484,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0,
       custom_button_clicks: 0,
-      impressions_total: 450,
-      clicks_read_at: "2026-11-24T08:10:25+05:30"
+      impressions_total: 502,
+      clicks_read_at: "2026-11-30T06:02:48+05:30"
     },
     {
       post_id: "7527244337932574720",
@@ -4345,9 +4509,9 @@ var creator_chart_dashboard_data_default = {
       reposts: 1,
       followers_gained: 2,
       engagement_rate_pct: 0.87,
-      custom_button_clicks: 6,
-      impressions_total: 3542,
-      clicks_read_at: "2026-11-24T08:08:59+05:30"
+      custom_button_clicks: 8,
+      impressions_total: 4496,
+      clicks_read_at: "2026-11-30T06:02:48+05:30"
     },
     {
       post_id: "7526538909279744000",
@@ -4372,8 +4536,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.75,
       custom_button_clicks: 0,
-      impressions_total: 493,
-      clicks_read_at: "2026-11-24T08:08:59+05:30"
+      impressions_total: 604,
+      clicks_read_at: "2026-11-30T06:10:28+05:30"
     },
     {
       post_id: "7525811196332269568",
@@ -4398,8 +4562,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.03,
       custom_button_clicks: 1,
-      impressions_total: 783,
-      clicks_read_at: "2026-11-24T08:08:59+05:30"
+      impressions_total: 880,
+      clicks_read_at: "2026-11-30T06:10:28+05:30"
     },
     {
       post_id: "7523973515906179072",
@@ -4424,7 +4588,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.4,
       custom_button_clicks: 0,
-      impressions_total: 1494
+      impressions_total: 1567,
+      clicks_read_at: "2026-11-30T06:10:28+05:30"
     },
     {
       post_id: "7523261464392921088",
@@ -4449,7 +4614,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.33,
       custom_button_clicks: 0,
-      impressions_total: 614
+      impressions_total: 653,
+      clicks_read_at: "2026-11-30T06:10:28+05:30"
     },
     {
       post_id: "7522925128939106304",
@@ -4474,7 +4640,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 1.39,
       custom_button_clicks: 4,
-      impressions_total: 1877
+      impressions_total: 1939,
+      clicks_read_at: "2026-11-30T06:10:28+05:30"
     },
     {
       post_id: "7522184453125902336",
@@ -4499,7 +4666,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.02,
       custom_button_clicks: 1,
-      impressions_total: 647
+      impressions_total: 684,
+      clicks_read_at: "2026-11-30T06:10:29+05:30"
     },
     {
       post_id: "7521488028213596160",
@@ -4524,7 +4692,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.26,
       custom_button_clicks: 3,
-      impressions_total: 1511
+      impressions_total: 1561,
+      clicks_read_at: "2026-11-30T06:16:09+05:30"
     },
     {
       post_id: "7521077182941605889",
@@ -4549,7 +4718,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 6,
       engagement_rate_pct: 0.15,
       custom_button_clicks: 2,
-      impressions_total: 15579
+      impressions_total: 15619,
+      clicks_read_at: "2026-11-30T06:16:09+05:30"
     },
     {
       post_id: "7520366143191134208",
@@ -4574,7 +4744,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.65,
       custom_button_clicks: 0,
-      impressions_total: 607
+      impressions_total: 619,
+      clicks_read_at: "2026-11-30T06:16:10+05:30"
     },
     {
       post_id: "7519654264315662336",
@@ -4599,7 +4770,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.41,
       custom_button_clicks: 1,
-      impressions_total: 459
+      impressions_total: 470,
+      clicks_read_at: "2026-11-30T06:16:10+05:30"
     },
     {
       post_id: "7519324827313188864",
@@ -4624,7 +4796,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 5,
       engagement_rate_pct: 2.48,
       custom_button_clicks: 0,
-      impressions_total: 3222
+      impressions_total: 3247,
+      clicks_read_at: "2026-11-30T06:16:10+05:30"
     },
     {
       post_id: "7518545678244073473",
@@ -4649,7 +4822,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 0.62,
       custom_button_clicks: 1,
-      impressions_total: 2089
+      impressions_total: 2103,
+      clicks_read_at: "2026-11-30T08:05:22+05:30"
     },
     {
       post_id: "7517836081090764800",
@@ -4674,7 +4848,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 1.5,
       custom_button_clicks: 0,
-      impressions_total: 666
+      impressions_total: 667,
+      clicks_read_at: "2026-11-30T06:25:27+05:30"
     },
     {
       post_id: "7517110265692286977",
@@ -4699,7 +4874,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 3.98,
       custom_button_clicks: 1,
-      impressions_total: 2084
+      impressions_total: 2092,
+      clicks_read_at: "2026-11-30T06:25:27+05:30"
     },
     {
       post_id: "7516732253280964608",
@@ -4724,7 +4900,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 1.02,
       custom_button_clicks: 0,
-      impressions_total: 1858
+      impressions_total: 1865,
+      clicks_read_at: "2026-11-30T06:25:28+05:30"
     },
     {
       post_id: "7516009337883058176",
@@ -4749,7 +4926,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.77,
       custom_button_clicks: 0,
-      impressions_total: 1174
+      impressions_total: 1175,
+      clicks_read_at: "2026-11-30T06:30:40+05:30"
     },
     {
       post_id: "7515300227357044737",
@@ -4774,7 +4952,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.7,
       custom_button_clicks: 0,
-      impressions_total: 1434
+      impressions_total: 1435,
+      clicks_read_at: "2026-11-30T06:30:40+05:30"
     },
     {
       post_id: "7514580222193610752",
@@ -4799,7 +4978,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 0.58,
       custom_button_clicks: 0,
-      impressions_total: 523
+      impressions_total: 526,
+      clicks_read_at: "2026-11-30T06:30:40+05:30"
     },
     {
       post_id: "7514174593708883969",
@@ -4824,7 +5004,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.38,
       custom_button_clicks: 1,
-      impressions_total: 2103
+      impressions_total: 2105,
+      clicks_read_at: "2026-11-30T06:30:40+05:30"
     },
     {
       post_id: "7513904742264229889",
@@ -4849,7 +5030,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.17,
       custom_button_clicks: 2,
-      impressions_total: 9346
+      impressions_total: 9350,
+      clicks_read_at: "2026-11-30T06:35:52+05:30"
     },
     {
       post_id: "7513526971423858688",
@@ -4874,7 +5056,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 0.38,
       custom_button_clicks: 4,
-      impressions_total: 3652
+      impressions_total: 3654,
+      clicks_read_at: "2026-11-30T06:35:52+05:30"
     },
     {
       post_id: "7513121763409580033",
@@ -4899,7 +5082,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.9,
       custom_button_clicks: 0,
-      impressions_total: 630
+      impressions_total: 631,
+      clicks_read_at: "2026-11-30T06:35:52+05:30"
     },
     {
       post_id: "7512042073336733696",
@@ -4924,7 +5108,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.58,
       custom_button_clicks: 0,
-      impressions_total: 1736
+      impressions_total: 1738,
+      clicks_read_at: "2026-11-30T06:35:52+05:30"
     },
     {
       post_id: "7510982370678865920",
@@ -4949,7 +5134,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.95,
       custom_button_clicks: 0,
-      impressions_total: 441
+      impressions_total: 443,
+      clicks_read_at: "2026-11-30T06:41:00+05:30"
     },
     {
       post_id: "7510245222912692224",
@@ -4974,7 +5160,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 2.5,
       custom_button_clicks: 0,
-      impressions_total: 520
+      impressions_total: 522,
+      clicks_read_at: "2026-11-30T06:41:01+05:30"
     },
     {
       post_id: "7509209819720032256",
@@ -4999,7 +5186,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 1.91,
       custom_button_clicks: 0,
-      impressions_total: 836
+      impressions_total: 837,
+      clicks_read_at: "2026-11-30T06:41:01+05:30"
     },
     {
       post_id: "7508405750621310978",
@@ -5024,7 +5212,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.61,
       custom_button_clicks: 1,
-      impressions_total: 574
+      impressions_total: 574,
+      clicks_read_at: "2026-11-30T06:41:01+05:30"
     },
     {
       post_id: "7507720186268119040",
@@ -5049,7 +5238,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.41,
       custom_button_clicks: 0,
-      impressions_total: 707
+      impressions_total: 713,
+      clicks_read_at: "2026-11-30T06:45:17+05:30"
     },
     {
       post_id: "7506575936201408512",
@@ -5074,7 +5264,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 5,
       engagement_rate_pct: 3.48,
       custom_button_clicks: 25,
-      impressions_total: 17013
+      impressions_total: 17053,
+      clicks_read_at: "2026-11-30T06:45:17+05:30"
     },
     {
       post_id: "7506232694943473666",
@@ -5099,7 +5290,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 0.51,
       custom_button_clicks: 2,
-      impressions_total: 7971
+      impressions_total: 7980,
+      clicks_read_at: "2026-11-30T06:45:18+05:30"
     },
     {
       post_id: "7505589782421544960",
@@ -5124,7 +5316,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 2.66,
       custom_button_clicks: 0,
-      impressions_total: 604
+      impressions_total: 607,
+      clicks_read_at: "2026-11-30T06:45:18+05:30"
     },
     {
       post_id: "7504055163360362496",
@@ -5149,7 +5342,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 1.86,
       custom_button_clicks: 1,
-      impressions_total: 1024
+      impressions_total: 1027,
+      clicks_read_at: "2026-11-30T06:55:39+05:30"
     },
     {
       post_id: "7503390922131562496",
@@ -5174,7 +5368,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.7,
       custom_button_clicks: 1,
-      impressions_total: 452
+      impressions_total: 454,
+      clicks_read_at: "2026-11-30T06:55:39+05:30"
     },
     {
       post_id: "7502607226914639873",
@@ -5199,7 +5394,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.08,
       custom_button_clicks: 0,
-      impressions_total: 436
+      impressions_total: 438,
+      clicks_read_at: "2026-11-30T06:55:39+05:30"
     },
     {
       post_id: "7501557451943743492",
@@ -5224,7 +5420,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 2.69,
       custom_button_clicks: 1,
-      impressions_total: 670
+      impressions_total: 672,
+      clicks_read_at: "2026-11-30T06:55:39+05:30"
     },
     {
       post_id: "7500800657218744321",
@@ -5249,7 +5446,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 3.47,
       custom_button_clicks: 1,
-      impressions_total: 521
+      impressions_total: 522,
+      clicks_read_at: "2026-11-30T07:00:45+05:30"
     },
     {
       post_id: "7500092783240769536",
@@ -5274,7 +5472,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 3.32,
       custom_button_clicks: 0,
-      impressions_total: 394
+      impressions_total: 396,
+      clicks_read_at: "2026-11-30T07:00:45+05:30"
     },
     {
       post_id: "7498993755644076033",
@@ -5299,7 +5498,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 3.15,
       custom_button_clicks: 0,
-      impressions_total: 1020
+      impressions_total: 1022,
+      clicks_read_at: "2026-11-30T07:00:45+05:30"
     },
     {
       post_id: "7498269296268324865",
@@ -5324,7 +5524,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.21,
       custom_button_clicks: 0,
-      impressions_total: 862
+      impressions_total: 865,
+      clicks_read_at: "2026-11-30T07:00:45+05:30"
     },
     {
       post_id: "7497535248835076096",
@@ -5349,7 +5550,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 2.46,
       custom_button_clicks: 1,
-      impressions_total: 817
+      impressions_total: 819,
+      clicks_read_at: "2026-11-30T07:05:51+05:30"
     },
     {
       post_id: "7496445774369669121",
@@ -5374,7 +5576,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 3.48,
       custom_button_clicks: 0,
-      impressions_total: 518
+      impressions_total: 521,
+      clicks_read_at: "2026-11-30T07:05:52+05:30"
     },
     {
       post_id: "7495072253953609731",
@@ -5399,7 +5602,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.9,
       custom_button_clicks: 1,
-      impressions_total: 949
+      impressions_total: 950,
+      clicks_read_at: "2026-11-30T07:05:52+05:30"
     },
     {
       post_id: "7495063360074477570",
@@ -5424,7 +5628,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 3.66,
       custom_button_clicks: 1,
-      impressions_total: 604
+      impressions_total: 605,
+      clicks_read_at: "2026-11-30T07:05:52+05:30"
     },
     {
       post_id: "7486245321606619138",
@@ -5449,7 +5654,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 6,
       engagement_rate_pct: 0.26,
       custom_button_clicks: 6,
-      impressions_total: 10337
+      impressions_total: 10349,
+      clicks_read_at: "2026-11-30T07:10:58+05:30"
     },
     {
       post_id: "7485494610555781120",
@@ -5474,7 +5680,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 0.19,
       custom_button_clicks: 5,
-      impressions_total: 2706
+      impressions_total: 2710,
+      clicks_read_at: "2026-11-30T07:10:58+05:30"
     },
     {
       post_id: "7485527693921431552",
@@ -5499,7 +5706,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.11,
       custom_button_clicks: 0,
-      impressions_total: 460
+      impressions_total: 463,
+      clicks_read_at: "2026-11-30T07:10:58+05:30"
     },
     {
       post_id: "7484796987507335168",
@@ -5524,7 +5732,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.77,
       custom_button_clicks: 2,
-      impressions_total: 3479
+      impressions_total: 3553,
+      clicks_read_at: "2026-11-30T07:10:59+05:30"
     },
     {
       post_id: "7484122133548347392",
@@ -5549,7 +5758,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 3,
       engagement_rate_pct: 1.73,
       custom_button_clicks: 2,
-      impressions_total: 1106
+      impressions_total: 1111,
+      clicks_read_at: "2026-11-30T07:15:16+05:30"
     },
     {
       post_id: "7483663913348358144",
@@ -5574,7 +5784,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0,
       custom_button_clicks: 0,
-      impressions_total: 260
+      impressions_total: 264,
+      clicks_read_at: "2026-11-30T07:15:16+05:30"
     },
     {
       post_id: "7482591414866874368",
@@ -5599,7 +5810,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 3.58,
       custom_button_clicks: 0,
-      impressions_total: 339
+      impressions_total: 340,
+      clicks_read_at: "2026-11-30T07:15:17+05:30"
     },
     {
       post_id: "7482720969816604672",
@@ -5624,7 +5836,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.01,
       custom_button_clicks: 1,
-      impressions_total: 801
+      impressions_total: 803,
+      clicks_read_at: "2026-11-30T07:15:17+05:30"
     },
     {
       post_id: "7481948324732866560",
@@ -5649,7 +5862,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 2.08,
       custom_button_clicks: 5,
-      impressions_total: 1736
+      impressions_total: 1737,
+      clicks_read_at: "2026-11-30T07:25:38+05:30"
     },
     {
       post_id: "7479916369271144448",
@@ -5674,7 +5888,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 2.34,
       custom_button_clicks: 0,
-      impressions_total: 1764
+      impressions_total: 1766,
+      clicks_read_at: "2026-11-30T07:25:38+05:30"
     },
     {
       post_id: "7477531824806875137",
@@ -5699,7 +5914,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 1.49,
       custom_button_clicks: 1,
-      impressions_total: 1619
+      impressions_total: 1619,
+      clicks_read_at: "2026-11-30T07:25:39+05:30"
     },
     {
       post_id: "7476601108128342016",
@@ -5724,7 +5940,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.81,
       custom_button_clicks: 0,
-      impressions_total: 502
+      impressions_total: 502,
+      clicks_read_at: "2026-11-30T07:25:39+05:30"
     },
     {
       post_id: "7475722402409250816",
@@ -5749,7 +5966,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 3,
       engagement_rate_pct: 4.34,
       custom_button_clicks: 2,
-      impressions_total: 1574
+      impressions_total: 1588,
+      clicks_read_at: "2026-11-30T07:30:45+05:30"
     },
     {
       post_id: "7475171466703982593",
@@ -5774,7 +5992,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 4.16,
       custom_button_clicks: 0,
-      impressions_total: 364
+      impressions_total: 364,
+      clicks_read_at: "2026-11-30T07:30:46+05:30"
     },
     {
       post_id: "7474086780779040768",
@@ -5799,7 +6018,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 1.22,
       custom_button_clicks: 6,
-      impressions_total: 2228
+      impressions_total: 2228,
+      clicks_read_at: "2026-11-30T07:30:46+05:30"
     },
     {
       post_id: "7470747187702984704",
@@ -5824,7 +6044,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 2.54,
       custom_button_clicks: 4,
-      impressions_total: 1965
+      impressions_total: 1974,
+      clicks_read_at: "2026-11-30T07:30:46+05:30"
     },
     {
       post_id: "7459504747939799040",
@@ -5849,7 +6070,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 3,
       engagement_rate_pct: 0.83,
       custom_button_clicks: 2,
-      impressions_total: 1851
+      impressions_total: 1854,
+      clicks_read_at: "2026-11-30T07:35:51+05:30"
     },
     {
       post_id: "7458344649280167936",
@@ -5874,7 +6096,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.16,
       custom_button_clicks: 0,
-      impressions_total: 2415
+      impressions_total: 2416,
+      clicks_read_at: "2026-11-30T07:35:51+05:30"
     },
     {
       post_id: "7458404010568540160",
@@ -5899,7 +6122,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.68,
       custom_button_clicks: 0,
-      impressions_total: 833
+      impressions_total: 834,
+      clicks_read_at: "2026-11-30T07:35:52+05:30"
     },
     {
       post_id: "7458129287511023616",
@@ -5924,7 +6148,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.86,
       custom_button_clicks: 0,
-      impressions_total: 601
+      impressions_total: 602,
+      clicks_read_at: "2026-11-30T07:35:52+05:30"
     },
     {
       post_id: "7457669375664377856",
@@ -5949,7 +6174,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.94,
       custom_button_clicks: 2,
-      impressions_total: 629
+      impressions_total: 629,
+      clicks_read_at: "2026-11-30T07:40:57+05:30"
     },
     {
       post_id: "7457212195207172096",
@@ -5974,7 +6200,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.86,
       custom_button_clicks: 0,
-      impressions_total: 1173
+      impressions_total: 1173,
+      clicks_read_at: "2026-11-30T07:40:57+05:30"
     },
     {
       post_id: "7457285339645116416",
@@ -5999,7 +6226,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.18,
       custom_button_clicks: 0,
-      impressions_total: 1207
+      impressions_total: 1210,
+      clicks_read_at: "2026-11-30T07:40:57+05:30"
     },
     {
       post_id: "7456915367701979138",
@@ -6024,7 +6252,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.38,
       custom_button_clicks: 0,
-      impressions_total: 1021
+      impressions_total: 1021,
+      clicks_read_at: "2026-11-30T07:40:57+05:30"
     },
     {
       post_id: "7455583847884226561",
@@ -6049,7 +6278,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.57,
       custom_button_clicks: 1,
-      impressions_total: 2276
+      impressions_total: 2276,
+      clicks_read_at: "2026-11-30T07:45:14+05:30"
     },
     {
       post_id: "7455200922739130368",
@@ -6074,7 +6304,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.72,
       custom_button_clicks: 2,
-      impressions_total: 524
+      impressions_total: 524,
+      clicks_read_at: "2026-11-30T07:45:14+05:30"
     },
     {
       post_id: "7454381198119694336",
@@ -6099,7 +6330,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.42,
       custom_button_clicks: 2,
-      impressions_total: 455
+      impressions_total: 456,
+      clicks_read_at: "2026-11-30T07:45:14+05:30"
     },
     {
       post_id: "7454396670374494208",
@@ -6124,7 +6356,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.39,
       custom_button_clicks: 1,
-      impressions_total: 2294
+      impressions_total: 2294,
+      clicks_read_at: "2026-11-30T07:45:15+05:30"
     },
     {
       post_id: "7453637000353603584",
@@ -6149,7 +6382,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.69,
       custom_button_clicks: 0,
-      impressions_total: 1155
+      impressions_total: 1155,
+      clicks_read_at: "2026-11-30T07:55:25+05:30"
     },
     {
       post_id: "7453301722514341888",
@@ -6174,7 +6408,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.91,
       custom_button_clicks: 1,
-      impressions_total: 988
+      impressions_total: 988,
+      clicks_read_at: "2026-11-30T07:55:26+05:30"
     },
     {
       post_id: "7452932302931750913",
@@ -6199,7 +6434,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.66,
       custom_button_clicks: 0,
-      impressions_total: 909
+      impressions_total: 909,
+      clicks_read_at: "2026-11-30T07:55:26+05:30"
     },
     {
       post_id: "7452195169958850560",
@@ -6224,7 +6460,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 2.67,
       custom_button_clicks: 5,
-      impressions_total: 1647
+      impressions_total: 1647,
+      clicks_read_at: "2026-11-30T07:55:26+05:30"
     },
     {
       post_id: "7449605775037145088",
@@ -6249,7 +6486,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 0.66,
       custom_button_clicks: 7,
-      impressions_total: 5417
+      impressions_total: 5418,
+      clicks_read_at: "2026-11-30T07:59:45+05:30"
     },
     {
       post_id: "7445459598284767232",
@@ -6274,7 +6512,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.49,
       custom_button_clicks: 0,
-      impressions_total: 675
+      impressions_total: 675,
+      clicks_read_at: "2026-11-30T07:59:45+05:30"
     },
     {
       post_id: "7442690322368974849",
@@ -6299,7 +6538,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 1.44,
       custom_button_clicks: 2,
-      impressions_total: 979
+      impressions_total: 979,
+      clicks_read_at: "2026-11-30T07:59:45+05:30"
     },
     {
       post_id: "7432637819463974912",
@@ -6324,7 +6564,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.87,
       custom_button_clicks: 3,
-      impressions_total: 1262
+      impressions_total: 1262,
+      clicks_read_at: "2026-11-30T07:59:45+05:30"
     }
   ],
   viewer_mix: {
