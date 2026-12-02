@@ -486,7 +486,7 @@
               ACTIVE_SOURCE = "page";
             } else if (h === "news" || h === "newsletter") {
               ACTIVE_SOURCE = "news";
-            } else if (["daily", "weekly", "monthly", "posts", "works", "clicks", "wclicks", "plan", "data"].includes(h)) {
+            } else if (["daily", "weekly", "monthly", "posts", "works", "clicks", "wclicks", "pvd", "plan", "data"].includes(h)) {
               ACTIVE_SOURCE = "profile";
               ACTIVE_TAB = h;
             }
@@ -563,6 +563,7 @@
         const meta = DASHBOARD_DATA.meta;
         const tabs = [
           { id: "wclicks", label: "Weekly clicks" },
+          { id: "pvd", label: "Plan vs done" },
           { id: "clicks", label: "Button clicks" },
           { id: "daily", label: "Daily" },
           { id: "weekly", label: "Weekly" },
@@ -586,6 +587,7 @@
           else if (ACTIVE_TAB === "works") contentHtml = renderWhatWorksTabHtml();
           else if (ACTIVE_TAB === "clicks") contentHtml = renderButtonClicksTabHtml();
           else if (ACTIVE_TAB === "wclicks") contentHtml = renderWeeklyClicksTabHtml();
+          else if (ACTIVE_TAB === "pvd") contentHtml = renderPlanVsDoneTabHtml();
           else if (ACTIVE_TAB === "plan") contentHtml = renderReachPlanTabHtml();
           else if (ACTIVE_TAB === "data") contentHtml = renderDataTabHtml();
         }
@@ -2131,6 +2133,62 @@
       }
 
       // --- REACH PLAN TAB ---
+      // November 2026 close-out: plan (strategy doc of 24 Nov 2026) against what was done. Static findings, read 2 Dec 2026.
+      function renderPlanVsDoneTabHtml() {
+        const pill = (cls, t) => `<span class="chip ${cls}">${t}</span>`;
+        const row = (a, b, c, d) => `<tr><td class="l">${a}</td><td class="l">${b}</td><td class="l">${c}</td><td class="l">${d}</td></tr>`;
+        const tbl = (head, rows) => `<div class="card tw"><table><thead><tr>${head.map(h => `<th class="l">${h}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
+        return `
+          <section style="display:flex;flex-direction:column;gap:14px">
+            <h2>LinkedIn: plan vs what was done</h2>
+            <p class="note">1–30 Nov 2026 against the strategy of 24 Nov 2026. Read on 2 Dec 2026. Weeks are Monday to Sunday.</p>
+            <div class="kpis">
+              <div class="kpi t"><span class="s">Button clicks</span><span class="v">22 of 24</span><span class="s">planned 6 a week; 4 / 9 / 4 / 5</span></div>
+              <div class="kpi"><span class="s">Posts</span><span class="v">14 of 16</span><span class="s">4 a week planned</span></div>
+              <div class="kpi"><span class="s">Comments on others' posts</span><span class="v">37 of 56</span><span class="s">14 a week planned; 0 / 6 / 16 / 13</span></div>
+              <div class="kpi"><span class="s">Invites pending, 2 Dec</span><span class="v">413</span><span class="s">plan 20–30 a week</span></div>
+            </div>
+            <p class="note"><b>Clicks are close to plan; execution is not.</b> Saturday posts gave 16 of the 22 clicks (73%). The Tuesday explainer did not run once.</p>
+
+            <h3 style="margin:8px 0 0">KPIs</h3>
+            ${tbl(["KPI", "Plan", "Actual", "Verdict"], [
+              row("Button clicks a week", "6", "4 / 9 / 4 / 5", pill("", "92%")),
+              row("Clicks per 1,000 views", "0.8", "0.96 / 1.51 / 0.11 / 0.31", pill("w", "weeks 3–4 missed")),
+              row("TG impressions a week", "4,000", "1,876 / 2,717 / 16,244 / 8,416", pill("w", "mixed")),
+              row("TG share", "45%", "42 / 48 / 46 / 48", pill("", "on plan")),
+              row("TG frequency", "2.6×", "1.81× month, 2.28× over 90 days", pill("w", "below"))
+            ])}
+
+            <h3 style="margin:8px 0 0">A. Posting</h3>
+            ${tbl(["Slot", "Plan", "Done"], [
+              row("Tue explainer", "Text + real screenshot, weekly", "<span class='dn'>0 of 4.</span> Two bank critiques (one with no screenshot), none in week 3, one client story.", ""),
+              row("Wed/Thu reach post", "Text only, client story / conversation starter alternating", "<span class='up'>4 of 4 posted.</span> 12 Nov used an AI image; week 4 was an opinion post, not a client story.", ""),
+              row("Fri newsletter post", "When there is time", "<span class='dn'>0 of 4.</span>", ""),
+              row("Sat proof", "Text + real photo, weekly", "3 of 4 posted. No real photo confirmed (two text only, one unlabelled).", "")
+            ].map(r => r.replace('<td class="l"></td>', "")))}
+            <p class="note">Clicks by day: Saturday 16, Monday 4, Tuesday 2, Wednesday to Friday 0.</p>
+
+            <h3 style="margin:8px 0 0">B. Comments on others' posts</h3>
+            <p class="note">Top-level comments by Mangesh on other people's posts, by exact comment time. Replies and comments on our own posts are not counted.</p>
+            ${tbl(["Week", "Comments", "Plan 14"], [
+              row("2–8 Nov", "0", pill("w", "0%"), ""), row("9–15 Nov", "6", pill("w", "43%"), ""),
+              row("16–22 Nov", "16", pill("", "at target"), ""), row("23–29 Nov", "13", pill("", "93%"), "")
+            ].map(r => r.replace('<td class="l"></td>', "")))}
+            ${tbl(["Commented after the post", "Comments", "Median views on the comment"], [
+              row("Under 1 hour", "5", "515", ""), row("1–3 hours", "7", "505", ""), row("3–12 hours", "11", "246", ""),
+              row("12–24 hours", "6", "160", ""), row("More than 3 days", "18", "13", "")
+            ].map(r => r.replace('<td class="l"></td>', "")))}
+            <p class="note">The first 3 hours matter; under 1 hour is no better than 1–3. Only 9 of 41 comments read were on the 28 profiles in the sheet.</p>
+
+            <h3 style="margin:8px 0 0">C. Connections</h3>
+            <p class="note">413 invitations pending on 2 Dec, at least 29 sent in the previous 22 hours, mostly IIM Calcutta alumni. Sent and accepted per day are not known yet; LinkedIn's data archive was requested on 2 Dec.</p>
+
+            <h3 style="margin:8px 0 0">What to change</h3>
+            <p class="note">1. Run the Tuesday explainer with a real screenshot. 2. Make Saturday a real-photo proof post. 3. Comment within 3 hours, on first-home profiles. 4. Stop commenting on posts older than 3 days. 5. Agree who owns connections.</p>
+            <p class="note">Clicks are lifetime per post and sit in the week the post was published. Post and image types are our labels.</p>
+          </section>`;
+      }
+
       function renderReachPlanTabHtml() {
         const tgFreq = DASHBOARD_DATA.tg_frequency;
         const W = tgFreq?.windows_90d || [];
