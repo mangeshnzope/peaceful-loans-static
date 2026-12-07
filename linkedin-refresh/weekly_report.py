@@ -225,8 +225,8 @@ if "--html" in sys.argv:
                     less.append(item)
         return sorted(more, key=lambda c: -c["x"])[:2], sorted(less, key=lambda c: c["x"])[:2]
 
-    pats_more, pats_less = pattern_insights()
-    pats = pats_more or pats_less
+    pats_more, pats_less = [], []
+    pats = []
     left_days = -(-(npost - len([p for p in d["posts"] if p.get("custom_button_clicks") is not None])) // 5)
 
     def pat_line(txt, sub, color):
@@ -266,7 +266,7 @@ if "--html" in sys.argv:
         if pats_less:
             pat_boxes += f"<tr><td>{box(title('Do less of this', RED, '&#9660;') + less_html)}</td></tr>{gap}"
     else:
-        pat_boxes = f"<tr><td>{box(title('What the pattern says', BLUE, '&#9679;') + early_html)}</td></tr>{gap}"
+        pat_boxes = ""
 
 
     # ---------- commentary + a new insight every week ----------
@@ -309,7 +309,7 @@ if "--html" in sys.argv:
             rob = (sum(clk(p) for p in v) - max(clk(p) for p in v)) / (len(v) - 1)  # without its single best post
             if base <= 0 or r < 1.25 * base or rob < base:
                 return None
-            return dict(key=f"{label}:{k}:best", head=f"{str(k)[:1].upper() + str(k)[1:]} is our strongest {label}", body=f"{r:.1f} button clicks per post, {r / base:.1f}x our average of {base:.1f}. {hit_(v):.0f}% of these posts earned at least one click.", proof=f"{len(v)} posts, {sum(clk(p) for p in v)} clicks. Worth doing more of.")
+            return dict(key=f"{label}:{k}:best", head=f"{str(k)[:1].upper() + str(k)[1:]} is our strongest {label}", body=f"{r:.1f} button clicks per post, {r / base:.1f}x our average of {base:.1f}. {hit_(v):.0f}% of these posts earned at least one click.", proof=f"{len(v)} posts, {sum(clk(p) for p in v)} clicks. Worth doing more of.", impact=abs((r - base) * len(v)))
         return f
     def f_worst(label):
         def f():
@@ -320,7 +320,7 @@ if "--html" in sys.argv:
             r = avg_(v)
             if base <= 0 or r > 0.6 * base:
                 return None
-            return dict(key=f"{label}:{k}:worst", head=f"{str(k)[:1].upper() + str(k)[1:]} is not pulling its weight", body=f"{r:.1f} clicks per post against an average of {base:.1f}. Only {hit_(v):.0f}% of these posts earned any click. Try a new angle before making more.", proof=f"{len(v)} posts, {sum(clk(p) for p in v)} clicks ({label}).")
+            return dict(key=f"{label}:{k}:worst", head=f"{str(k)[:1].upper() + str(k)[1:]} is not pulling its weight", body=f"{r:.1f} clicks per post against an average of {base:.1f}. Only {hit_(v):.0f}% of these posts earned any click. Try a new angle before making more.", proof=f"{len(v)} posts, {sum(clk(p) for p in v)} clicks ({label}).", impact=abs((r - base) * len(v)))
         return f
     def f_image():
         g = big("image")
@@ -330,13 +330,13 @@ if "--html" in sys.argv:
         (bk, bv), (wk_, wv) = o[0], o[-1]
         if avg_(bv) <= 0 or avg_(bv) < 1.5 * avg_(wv):
             return None
-        return dict(key=f"image:{bk}>{wk_}", head=f"{bk} beats {wk_} on clicks", body=f"{bk}: {avg_(bv):.1f} clicks per post over {len(bv)} posts. {wk_}: {avg_(wv):.1f} over {len(wv)} posts.", proof="These posts differ in other ways too, so read it as a strong signal, not proof.")
+        return dict(key=f"image:{bk}>{wk_}", head=f"{bk} beats {wk_} on clicks", body=f"{bk}: {avg_(bv):.1f} clicks per post over {len(bv)} posts. {wk_}: {avg_(wv):.1f} over {len(wv)} posts.", proof="These posts differ in other ways too, so read it as a strong signal, not proof.", impact=abs(avg_(bv) - avg_(wv)) * min(len(bv), len(wv)))
     def f_hit():
         if len(settled) < MIN_N:
             return None
         z = [p for p in settled if clk(p) == 0]
         win = [p for p in settled if clk(p) > 0]
-        return dict(key="hit", head=f"{len(z) / len(settled) * 100:.0f}% of posts earn no clicks at all", body=f"Of {len(settled)} settled posts, {len(win)} earned at least one click. When a post does get clicks, it averages {avg_(win):.1f}. Reach alone is not the problem, the ask is.", proof="Posts from the last 7 days are left out until their clicks settle.")
+        return dict(key="hit", head=f"{len(z) / len(settled) * 100:.0f}% of posts earn no clicks at all", body=f"Of {len(settled)} settled posts, {len(win)} earned at least one click. When a post does get clicks, it averages {avg_(win):.1f}. Reach alone is not the problem, the ask is.", proof="Posts from the last 7 days are left out until their clicks settle.", impact=len(z) * base * 0.4)
     def f_conc():
         if len(settled) < MIN_N:
             return None
@@ -344,13 +344,13 @@ if "--html" in sys.argv:
         tc, ac = sum(clk(p) for p in top3), sum(clk(p) for p in settled)
         if not ac:
             return None
-        return dict(key="concentration", head=f"3 posts brought {tc / ac * 100:.0f}% of all clicks", body=f"{tc} of {ac} clicks came from 3 of {len(settled)} posts. Big winners are rare, which is why every experiment needs {MIN_N} posts before we judge it.", proof="Lifetime clicks, settled posts only.")
+        return dict(key="concentration", head=f"3 posts brought {tc / ac * 100:.0f}% of all clicks", body=f"{tc} of {ac} clicks came from 3 of {len(settled)} posts. Big winners are rare, which is why every experiment needs {MIN_N} posts before we judge it.", proof="Lifetime clicks, settled posts only.", impact=tc * 0.3)
     def f_owner():
         cc = [p for p in settled if p.get("created_by") == "Creator Chart"]
         pl_ = [p for p in settled if p.get("created_by") == "Peaceful-Loans"]
         if len(cc) < MIN_N or len(pl_) < MIN_N:
             return None
-        return dict(key="owner", head="Creator Chart posts against Peaceful-Loans posts", body=f"Creator Chart: {avg_(cc):.1f} clicks per post over {len(cc)} posts. Peaceful-Loans: {avg_(pl_):.1f} over {len(pl_)} posts.", proof="Both sets are tracked every week.")
+        return dict(key="owner", head="Creator Chart posts against Peaceful-Loans posts", body=f"Creator Chart: {avg_(cc):.1f} clicks per post over {len(cc)} posts. Peaceful-Loans: {avg_(pl_):.1f} over {len(pl_)} posts.", proof="Both sets are tracked every week.", impact=abs(avg_(cc) - avg_(pl_)) * min(len(cc), len(pl_)))
     def f_tail():
         try:
             snaps = json.loads((DATA.parent / "click_snapshots.json").read_text())
@@ -366,7 +366,7 @@ if "--html" in sys.argv:
         gain = sum(max(0, c - old["clicks"].get(i, 0)) for i, c in new["clicks"].items() if i in old["clicks"] and i in pub and D(pub[i]) <= D(old["taken_at"][:10]) - _td(days=14))
         if gain < 1:
             return None
-        return dict(key="tail", head=f"Old posts are still earning: {gain} click{'s' if gain != 1 else ''}", body=f"Between {fd(old['taken_at'][:10])} and {fd(new['taken_at'][:10])}, posts more than two weeks old gained {gain} more button click{'s' if gain != 1 else ''}. A good post keeps working long after the day it goes out.", proof="Exact difference between two weekly readings of the same posts.")
+        return dict(key="tail", head=f"Old posts are still earning: {gain} click{'s' if gain != 1 else ''}", body=f"Between {fd(old['taken_at'][:10])} and {fd(new['taken_at'][:10])}, posts more than two weeks old gained {gain} more button click{'s' if gain != 1 else ''}. A good post keeps working long after the day it goes out.", proof="Exact difference between two weekly readings of the same posts.", impact=gain)
     def f_building():
         best = None
         for label in ATTR:
@@ -377,7 +377,7 @@ if "--html" in sys.argv:
             return None
         label, k, v = best
         left = MIN_N - len(v)
-        return dict(key=f"building:{label}:{k}", head=f"{k} is {left} {pl(left, 'post')} away from a verdict", body=f"{len(v)} posts so far at {avg_(v):.1f} clicks each, against an average of {base:.1f}. We do not call it until there are {MIN_N}.", proof=f"{label}. Every extra post of this kind sharpens the answer.")
+        return dict(key=f"building:{label}:{k}", head=f"{k} is {left} {pl(left, 'post')} away from a verdict", body=f"{len(v)} posts so far at {avg_(v):.1f} clicks each, against an average of {base:.1f}. We do not call it until there are {MIN_N}.", proof=f"{label}. Every extra post of this kind sharpens the answer.", impact=0.5)
     def f_crossed():
         old_set = [p for p in settled if D(p["published"]) <= data_to - _td(days=14)]
         for label in ATTR:
@@ -386,7 +386,7 @@ if "--html" in sys.argv:
                 if len(v) >= MIN_N and len(was.get(k, [])) < MIN_N:
                     r = avg_(v)
                     call = "double down" if base and r >= 1.25 * base else "stop or change" if base and r <= 0.6 * base else "keep, no clear edge"
-                    return dict(key=f"crossed:{label}:{k}", head=f"New verdict: {k} now has {MIN_N} posts", body=f"{r:.1f} clicks per post over {len(v)} posts, against an average of {base:.1f}. Our call: {call}.", proof=f"First time this {label} has enough posts to judge.", priority=True)
+                    return dict(key=f"crossed:{label}:{k}", head=f"New verdict: {k} now has {MIN_N} posts", body=f"{r:.1f} clicks per post over {len(v)} posts, against an average of {base:.1f}. Our call: {call}.", proof=f"First time this {label} has enough posts to judge.", priority=True, impact=abs((r - base) * len(v)) + 5)
         return None
 
     FAMS = [("type_best", f_best("post type")), ("type_worst", f_worst("post type")), ("image", f_image),
@@ -399,20 +399,23 @@ if "--html" in sys.argv:
         last_used[r_["family"]] = i_
     cands = []
     cr = f_crossed()
+    recent_fam = {x["family"] for x in used[-3:]}   # not the same kind of insight as the last 3 weeks
+    seen_keys = {x["key"] for x in used[-6:]}
+    seen_hash = {x["hash"] for x in used[-6:]}
     for i_, (fam, fn) in enumerate(FAMS):
         r_ = fn()
-        shown_ = {str(c["name"]) for c in pats_more + pats_less}  # the insight must add something the Do more / Do less boxes do not already say
-        if r_ and (r_["key"].split(":")[1:2] or [""])[0] not in shown_:
+        if r_:
             r_["family"] = fam
             r_["hash"] = hashlib.md5((r_["head"] + r_["body"]).encode()).hexdigest()[:10]
-            cands.append((last_used.get(fam, -1), i_, r_))
-    if cr and not any(x["key"] == cr["key"] for x in used):
+            cands.append(r_)
+    if cr:
         cr["family"] = "crossed"; cr["hash"] = hashlib.md5((cr["head"] + cr["body"]).encode()).hexdigest()[:10]
-        chosen = cr
-    else:
-        already = used[-1] if used and used[-1].get("week_start") == w["week_start"] else None
-        pool_ = [c for c in sorted(cands, key=lambda c: (c[0], c[1])) if not (used and c[2]["hash"] == used[-1].get("hash"))]
-        chosen = pool_[0][2] if pool_ else None
+        cands.append(cr)
+    # the single most impactful insight: biggest gap against the average, in clicks, among ones not used lately
+    elig = [c for c in cands if c["family"] not in recent_fam and c["key"] not in seen_keys and c["hash"] not in seen_hash]
+    if not elig:
+        elig = [c for c in cands if c["hash"] not in seen_hash]
+    chosen = max(elig, key=lambda c: c["impact"]) if elig else None
     if "--record" in sys.argv and chosen:
         ilog["weeks"] = used + [dict(week_start=w["week_start"], family=chosen["family"], key=chosen["key"], hash=chosen["hash"])]
         LOG.write_text(json.dumps(ilog, indent=1) + "\n")
@@ -430,12 +433,9 @@ if "--html" in sys.argv:
     bul = []
     if wk:
         vs_ = "" if pw_clicks is None else (f", {'up' if wk_clicks >= pw_clicks else 'down'} {abs(wk_clicks - pw_clicks)} on last week" if wk_clicks != pw_clicks else ", level with last week")
-        bul.append(f"<b>{wk_clicks} button click{s_(wk_clicks)}</b> from {len(wk)} Creator Chart post{s_(len(wk))} this week{vs_}.")
         topw = max(wk, key=clk)
-        if wk_clicks and clk(topw):
-            bul.append(f"&ldquo;{esc(topw['title'][:55])}&hellip;&rdquo; ({esc(topw['type'])}, {topw['weekday']}) brought {clk(topw)} of the {wk_clicks}.")
-        else:
-            bul.append("No Creator Chart post earned a click this week.")
+        drv = f" &ldquo;{esc(topw['title'][:45])}&hellip;&rdquo; ({esc(topw['type'])}) brought {clk(topw)} of them." if wk_clicks and clk(topw) else " No post earned a click."
+        bul.append(f"<b>{wk_clicks} button click{s_(wk_clicks)}</b> from {len(wk)} Creator Chart post{s_(len(wk))} this week{vs_}.{drv}")
     if b4 > 0:
         bul.append(f"The last 4 weeks average <b>{a4:.1f}</b> clicks a week, against {b4:.1f} in the 4 weeks before ({(a4 - b4) / b4 * 100:+.0f}%).")
     T_ = (d.get("execution") or {}).get("targets")
