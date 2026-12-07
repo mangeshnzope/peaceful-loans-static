@@ -548,7 +548,7 @@ var creator_chart_dashboard_data_default = {
       "Media mention / PR"
     ],
     notes: "TG impressions = impressions from viewers whose LinkedIn seniority is in tg_definition. TG share = % of all views from TG. Every grain comes from its own LinkedIn export. No total impressions are included by design.",
-    refreshed_at: "2026-12-07T06:32:02+05:30"
+    refreshed_at: "2026-12-07T06:33:12+05:30"
   },
   daily: [
     {
@@ -14876,8 +14876,7 @@ var creator_chart_dashboard_data_default = {
         32,
         64
       ]
-    },
-    tags_note: "Provisional tags, to be confirmed: posts since 19 Aug that appear in Creator Chart's drafts document are tagged Creator Chart, all other posts Peaceful-Loans. Change one with: execution.py tag <post_id> <tag>."
+    }
   }
 };
 
