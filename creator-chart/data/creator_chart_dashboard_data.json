@@ -33,7 +33,7 @@
    "Media mention / PR"
   ],
   "notes": "TG impressions = impressions from viewers whose LinkedIn seniority is in tg_definition. TG share = % of all views from TG. Every grain comes from its own LinkedIn export. No total impressions are included by design.",
-  "refreshed_at": "2026-12-07T09:21:33+05:30"
+  "refreshed_at": "2026-12-07T09:56:48+05:30"
  },
  "daily": [
   {
@@ -3869,8 +3869,8 @@
    "url": "https://www.linkedin.com/posts/mangeshzope_should-i-pre-pay-or-invest-repo-rate-has-ugcPost-7535184881845366784-7KrU",
    "type": "Home-loan explainer",
    "auto_type": "Home-loan explainer",
-   "image_type": "Unclassified",
-   "auto_image_type": "Unclassified",
+   "image_type": "Real image",
+   "auto_image_type": "Real image",
    "format": "Media (ugcPost)",
    "creator_chart_era": true,
    "tg_impressions_lifetime": null,
@@ -3950,8 +3950,8 @@
    "url": "https://www.linkedin.com/posts/mangeshzope_readers-might-find-it-odd-that-i-help-get-share-7534123214948544512-hxzW",
    "type": "Opinion & life lessons",
    "auto_type": "Opinion & life lessons",
-   "image_type": "Unclassified",
-   "auto_image_type": "Unclassified",
+   "image_type": "No image",
+   "auto_image_type": "No image",
    "format": "Text/share",
    "creator_chart_era": true,
    "tg_impressions_lifetime": null,
