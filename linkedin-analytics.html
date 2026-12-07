@@ -2216,6 +2216,7 @@
         return `<tr class="wkdetail" data-for="${key}" hidden><td colspan="${cols}" style="padding:0;background:var(--bg)"><div class="tw" style="padding:10px 12px"><table style="min-width:720px"><thead><tr><th class="l">Day</th><th class="l">Created by</th><th class="l">Post</th><th class="l">Type, image</th><th>Clicks</th><th>Total views</th><th>Clicks per 1,000 views</th><th>TG impressions</th></tr></thead><tbody>${body}</tbody></table></div></td></tr>`;
       }
       function setupWeekRows() {
+        document.querySelectorAll(".source-btn[data-ws]").forEach(b => { b.onclick = () => { WORKS_SCOPE = b.dataset.ws; renderDashboard(); }; });
         document.querySelectorAll("tr.wkrow").forEach(r => {
           const toggle = () => {
             const d = document.querySelector(`tr.wkdetail[data-for="${r.dataset.wk}"]`);
@@ -2322,6 +2323,90 @@
             ${legend}
             <p class="note">Click a week to see its posts and how each one performed.</p>
             <div class="card tw"><table><thead><tr><th class="l">Week (Mon–Sun)</th><th>Creator Chart posts</th><th>Clicks</th><th>vs last week</th><th>Peaceful-Loans posts</th><th>Clicks</th><th>vs last week</th><th>All clicks</th></tr></thead><tbody>${rows}</tbody></table></div>
+          </section>
+          ${renderWorkingHtml()}`;
+      }
+
+
+      // --- WHAT TO CONTINUE / WHAT TO STOP (slice and dice; a group needs MIN_N posts before we call it) ---
+      let WORKS_SCOPE = "All posts";
+      const MIN_N = 10, UP_X = 1.25, DOWN_X = 0.6, SETTLE_DAYS = 7;
+      function daypartOf(t) {
+        const m = /^(\d{1,2}):(\d{2})\s*(AM|PM)$/i.exec(t || "");
+        if (!m) return null;
+        let h = +m[1] % 12; if (/pm/i.test(m[3])) h += 12;
+        return h < 10 ? "Before 10 am" : h < 12 ? "10 am – noon" : h < 17 ? "Noon – 5 pm" : "After 5 pm";
+      }
+      function renderWorkingHtml() {
+        const dataTo = utcOf(DASHBOARD_DATA.meta.data_to);
+        const scopes = ["All posts", "Creator Chart", "Peaceful-Loans"];
+        const all = DASHBOARD_DATA.posts.filter(p => p.custom_button_clicks != null);
+        const inScope = all.filter(p => WORKS_SCOPE === "All posts" || tagOf(p) === WORKS_SCOPE);
+        const P = inScope.filter(p => utcOf(p.published) <= dataTo - SETTLE_DAYS * DAYMS);
+        const young = inScope.length - P.length;
+        const clicks = a => a.reduce((s, p) => s + p.custom_button_clicks, 0);
+        const base = P.length ? clicks(P) / P.length : 0;
+        const attr = {
+          "Who made it": p => tagOf(p),
+          "Post type": p => p.type || "Unclassified",
+          "Image": p => p.image_type || "Unclassified",
+          "Day posted": p => p.weekday,
+          "Time posted": p => daypartOf(p.time),
+          "Format": p => p.format === "Text/share" ? "Text / share" : p.format ? "Media post" : null
+        };
+        const verdict = (n, rate, rob) => {
+          if (n < MIN_N) return { k: "early", txt: `Too early (${n} of ${MIN_N})`, cls: "" };
+          if (base > 0 && rate >= UP_X * base) return rob >= base ? { k: "up", txt: "Double down", cls: "up" } : { k: "mid", txt: "One post carries it", cls: "" };
+          if (rate <= DOWN_X * base) return { k: "down", txt: "Stop or change", cls: "dn" };
+          return { k: "mid", txt: "Keep, no clear edge", cls: "" };
+        };
+        const stat = arr => ({ n: arr.length, c: clicks(arr), rob: arr.length > 1 ? (clicks(arr) - arr.reduce((m, p) => Math.max(m, p.custom_button_clicks), 0)) / (arr.length - 1) : 0, rate: arr.length ? clicks(arr) / arr.length : 0, hit: arr.length ? arr.filter(p => p.custom_button_clicks > 0).length / arr.length : 0, best: arr.reduce((m, p) => Math.max(m, p.custom_button_clicks), 0) });
+        const groupBy = (arr, f) => { const m = {}; arr.forEach(p => { const k = f(p); if (k == null || k === "Unclassified") return; (m[k] || (m[k] = [])).push(p); }); return m; };
+        const f1 = v => (Math.round(v * 10) / 10).toString();
+        const chip = v => `<span class="${v.cls}" style="font-weight:600;${v.k === "early" ? "color:var(--muted);font-weight:400" : ""}">${v.txt}</span>`;
+        const rowHtml = (label, st) => { const v = verdict(st.n, st.rate, st.rob); return `<tr><td class="l">${escH(label)}</td><td>${st.n}</td><td>${st.c}</td><td><b>${f1(st.rate)}</b></td><td>${Math.round(st.hit * 100)}%</td><td>${st.best}</td><td class="l">${chip(v)}</td></tr>`; };
+        const head = `<thead><tr><th class="l">Group</th><th>Posts</th><th>Clicks</th><th>Clicks per post</th><th>Posts with a click</th><th>Best post</th><th class="l">Call</th></tr></thead>`;
+        const calls = [];
+        let tables = "";
+        Object.entries(attr).forEach(([name, f]) => {
+          const g = groupBy(P, f);
+          const items = Object.entries(g).map(([k, arr]) => [k, stat(arr)]).sort((a, b) => (b[1].n >= MIN_N) - (a[1].n >= MIN_N) || b[1].rate - a[1].rate);
+          if (items.length < 2) return;
+          items.forEach(([k, st]) => { const v = verdict(st.n, st.rate, st.rob); if (v.k === "up" || v.k === "down") calls.push({ name: `${name}: ${k}`, st, v }); });
+          tables += `<div class="card tw"><table style="min-width:560px"><caption style="text-align:left;padding:10px 12px;font-weight:600">${name}</caption>${head}<tbody>${items.map(([k, st]) => rowHtml(k, st)).join("")}</tbody></table></div>`;
+        });
+        // experiments: two attributes together, only the combinations that reach MIN_N posts are called
+        const names = Object.keys(attr).filter(n => n !== "Format"), combo = [], building = [];
+        for (let i = 0; i < names.length; i++) for (let j = i + 1; j < names.length; j++) {
+          const [a, b] = [names[i], names[j]];
+          const g = groupBy(P, p => { const x = attr[a](p), y = attr[b](p); return x == null || y == null || x === "Unclassified" || y === "Unclassified" ? null : x + " + " + y; });
+          Object.entries(g).forEach(([k, arr]) => { const st = stat(arr); const o = { label: k, how: `${a} × ${b}`, st, v: verdict(st.n, st.rate, st.rob) }; if (st.n >= MIN_N) combo.push(o); else if (st.n >= 6) building.push(o); });
+        }
+        combo.sort((x, y) => y.st.rate - x.st.rate);
+        const comboCalls = combo.filter(o => o.v.k === "up" || o.v.k === "down").map(o => ({ name: o.label, st: o.st, v: o.v, combo: true }));
+        ["up", "down"].forEach(k => comboCalls.filter(c => c.v.k === k).sort((a, b) => k === "up" ? b.st.rate - a.st.rate : a.st.rate - b.st.rate).slice(0, 4).forEach(c => calls.push(c)));
+        building.sort((x, y) => y.st.n - x.st.n || y.st.rate - x.st.rate);
+        const comboRows = combo.map(o => `<tr><td class="l">${escH(o.label)}<br><span class="muted" style="font-size:11px">${o.how}</span></td><td>${o.st.n}</td><td>${o.st.c}</td><td><b>${f1(o.st.rate)}</b></td><td>${Math.round(o.st.hit * 100)}%</td><td>${o.st.best}</td><td class="l">${chip(o.v)}</td></tr>`).join("");
+        const buildRows = building.slice(0, 10).map(o => `<tr><td class="l">${escH(o.label)}<br><span class="muted" style="font-size:11px">${o.how}</span></td><td>${o.st.n}</td><td>${o.st.c}</td><td>${f1(o.st.rate)}</td><td class="l"><span class="muted">${MIN_N - o.st.n} more post${MIN_N - o.st.n > 1 ? "s" : ""} to call</span></td></tr>`).join("");
+        const ups = calls.filter(c => c.v.k === "up").sort((a, b) => b.st.rate - a.st.rate);
+        const downs = calls.filter(c => c.v.k === "down").sort((a, b) => a.st.rate - b.st.rate);
+        const li = c => `<li><b>${escH(c.combo ? "Together: " + c.name : c.name)}</b>: ${f1(c.st.rate)} clicks per post across ${c.st.n} posts (${f1(c.st.rate / base)}× the average)</li>`;
+        const summary = `
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <div class="card" style="flex:1 1 300px"><b class="up">Continue / double down</b><ul style="margin:8px 0 0 18px;padding:0;display:flex;flex-direction:column;gap:6px">${ups.length ? ups.map(li).join("") : `<li class="muted">Nothing has cleared the bar yet.</li>`}</ul></div>
+            <div class="card" style="flex:1 1 300px"><b class="dn">Stop or change</b><ul style="margin:8px 0 0 18px;padding:0;display:flex;flex-direction:column;gap:6px">${downs.length ? downs.map(li).join("") : `<li class="muted">Nothing has cleared the bar yet.</li>`}</ul></div>
+          </div>`;
+        return `
+          <section style="display:flex;flex-direction:column;gap:14px;margin-top:30px">
+            <h2>What to continue and what to stop</h2>
+            <div class="legend" style="margin:0">${scopes.map(x => `<button class="source-btn" data-ws="${x}" aria-selected="${x === WORKS_SCOPE}">${x}</button>`).join("")}</div>
+            <p class="note"><b>The rule:</b> a post type or experiment needs at least <b>${MIN_N} posts</b> before we call it. With ${MIN_N}+ posts, <b>Double down</b> means clicks per post are at least ${UP_X}× the overall average (${f1(base)} for ${WORKS_SCOPE.toLowerCase()}); <b>Stop or change</b> means ${DOWN_X}× or less; anything in between is kept with no clear edge. Fewer than ${MIN_N} posts is shown as too early, whatever the numbers look like. ${P.length} posts counted${young ? `; ${young} from the last ${SETTLE_DAYS} days are left out until their clicks settle` : ""}. Clicks are lifetime per post. Posts with no image type or time set are skipped in those cuts. Every cut is a comparison, not proof: ${MIN_N} posts is the minimum bar, so a verdict can still flip as posts are added. A group is only called Double down if it still beats the average with its single best post removed, so one lucky post cannot carry it. Many comparisons are made here, so treat a lone result with caution and prefer ones that point the same way across cuts.</p>
+            ${summary}
+            <h3 style="margin:6px 0 0">Experiments with ${MIN_N}+ posts (two things together)</h3>
+            <div class="card tw"><table style="min-width:560px">${head}<tbody>${comboRows || `<tr><td class="l muted" colspan="7">No combination has ${MIN_N} posts yet.</td></tr>`}</tbody></table></div>
+            ${buildRows ? `<h3 style="margin:6px 0 0">Closest to ${MIN_N} posts</h3><div class="card tw"><table style="min-width:560px"><thead><tr><th class="l">Experiment</th><th>Posts</th><th>Clicks</th><th>Clicks per post</th><th class="l">Status</th></tr></thead><tbody>${buildRows}</tbody></table></div>` : ""}
+            <h3 style="margin:6px 0 0">One thing at a time</h3>
+            ${tables}
           </section>`;
       }
 
