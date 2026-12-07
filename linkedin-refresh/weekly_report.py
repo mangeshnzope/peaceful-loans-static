@@ -172,19 +172,25 @@ if "--html" in sys.argv:
     c2 = card("Clicks per post", f"{avg_post(wk):.1f}" if wk else "–", f"<div style='font-size:13px;color:{MUTED}'>this week's posts</div>", pad="14px")
     c3 = card("Creator Chart posts so far", str(tot), f"<div style='font-size:13px;color:{MUTED}'>on {ncl} posts</div>", pad="14px")
 
-    # bars: clicks on the latest 8 posts with data
-    latest = sorted(allc, key=lambda p: p["published"])[-8:]
-    mx = max([clk(p) for p in latest] + [1])
+    # bars: Creator Chart button clicks per week (Mon-Sun), latest 8 weeks, to match the weekly target
+    from datetime import timedelta as _tdb
+    _wk = {}
+    for p in allc:
+        k_ = (D(p["published"]) - _tdb(days=D(p["published"]).weekday())).isoformat()
+        _wk[k_] = _wk.get(k_, 0) + clk(p)
+    _base = D(w["week_start"])
+    latest = [((_base - _tdb(days=7 * j)).isoformat()) for j in range(7, -1, -1)]
+    vals = [_wk.get(k_, 0) for k_ in latest]
+    mx = max(vals + [1])
     bars = ""
-    for i, p in enumerate(latest):
-        v = clk(p)
+    for i, (k_, v) in enumerate(zip(latest, vals)):
         h = max(3, round(v / mx * 90))
         last = i == len(latest) - 1
         col = BLUE if last else BAR
         bars += (f"<td valign='bottom' align='center' style='padding:0 2px'>"
                  f"<div style='font-size:12px;color:{INK if last else MUTED};font-weight:{'bold' if last else 'normal'};padding-bottom:3px'>{v}</div>"
                  f"<table role='presentation' width='100%' cellpadding='0' cellspacing='0'><tr><td bgcolor='{col if v else HAIR}' height='{h}' style='background-color:{col if v else HAIR};height:{h}px;line-height:{h}px;font-size:{h}px'>&nbsp;</td></tr></table>"
-                 f"<div style='font-size:10px;color:{MUTED};padding-top:4px'>{fd(p['published']).replace(' ', '&nbsp;')}</div></td>")
+                 f"<div style='font-size:10px;color:{MUTED};padding-top:4px'>{fd(k_).replace(' ', '&nbsp;')}</div></td>")
 
     def bucket(p):
         t = (p.get("time") or "").upper()
@@ -487,7 +493,7 @@ if "--html" in sys.argv:
     {gap}
     {"<tr><td>" + comm_card + "</td></tr>" + gap if comm_card else ""}
     {"<tr><td>" + ins_card + "</td></tr>" + gap if ins_card else ""}
-    <tr><td>{box(f"<div style='font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:{MUTED};padding-bottom:12px'>Button clicks on our latest {len(latest)} Creator Chart posts</div><table role='presentation' width='100%' cellpadding='0' cellspacing='0'><tr>{bars}</tr></table>")}</td></tr>
+    <tr><td>{box(f"<div style='font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:{MUTED};padding-bottom:12px'>Button clicks per week, Creator Chart posts (week starting)</div><table role='presentation' width='100%' cellpadding='0' cellspacing='0'><tr>{bars}</tr></table>")}</td></tr>
     {gap}
     {pat_boxes}
     <tr><td>{box(title('Top 3 posts for clicks', BLUE, '&#9650;') + w_html)}</td></tr>
