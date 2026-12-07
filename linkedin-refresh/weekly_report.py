@@ -20,6 +20,9 @@ if "--coverage" in sys.argv:
     total_posts = len(d["posts"])
     print("ok" if have / total_posts >= 0.9 else "hold", have, total_posts)
     sys.exit(0)
+# Posts are tagged Creator Chart / Peaceful-Loans. The email reports Creator Chart posts only (the agreed measurement).
+if any(p.get("created_by") for p in d["posts"]):
+    d["posts"] = [p for p in d["posts"] if p.get("created_by") == "Creator Chart"]
 D = lambda s: date.fromisoformat(s)
 fd = lambda s: D(s).strftime("%-d %b")
 n = lambda x: "–" if x is None else f"{round(x):,}"
@@ -147,7 +150,7 @@ if "--html" in sys.argv:
                 f"{arrow}&nbsp;{txt}</td></tr></table>")
 
     if wk:
-        headline = f"{wk_clicks} click{s_(wk_clicks)} on the button from this week's posts."
+        headline = f"{wk_clicks} click{s_(wk_clicks)} on the button from this week's Creator Chart posts."
     else:
         headline = "No button data for this week's posts yet."
 
@@ -161,12 +164,12 @@ if "--html" in sys.argv:
     if pw_clicks is None:
         vs = f"<div style='font-size:13px;color:{MUTED}'>{len(wk)} of {len(posts)} posts have data</div>"
     elif wk_clicks >= pw_clicks:
-        vs = chip(f"{wk_clicks - pw_clicks} vs last week's posts ({pw_clicks})", BLUE, "#EAF0FD", "&#9650;")
+        vs = chip(f"{wk_clicks - pw_clicks} vs last week's Creator Chart posts ({pw_clicks})", BLUE, "#EAF0FD", "&#9650;")
     else:
-        vs = chip(f"{pw_clicks - wk_clicks} vs last week's posts ({pw_clicks})", RED, "#FDECE8", "&#9660;")
-    c1 = card("Button clicks, this week's posts", str(wk_clicks), vs)
+        vs = chip(f"{pw_clicks - wk_clicks} vs last week's Creator Chart posts ({pw_clicks})", RED, "#FDECE8", "&#9660;")
+    c1 = card("Button clicks, Creator Chart posts this week", str(wk_clicks), vs)
     c2 = card("Clicks per post", f"{avg_post(wk):.1f}" if wk else "–", f"<div style='font-size:13px;color:{MUTED}'>this week's posts</div>", pad="14px")
-    c3 = card("All posts so far", str(tot), f"<div style='font-size:13px;color:{MUTED}'>on {ncl} posts</div>", pad="14px")
+    c3 = card("Creator Chart posts so far", str(tot), f"<div style='font-size:13px;color:{MUTED}'>on {ncl} posts</div>", pad="14px")
 
     # bars: clicks on the latest 8 posts with data
     latest = sorted(allc, key=lambda p: p["published"])[-8:]
@@ -281,7 +284,7 @@ if "--html" in sys.argv:
       <td width='50%' valign='top' style='padding-right:6px'>{c2}</td>
       <td width='50%' valign='top' style='padding-left:6px'>{c3}</td></tr></table></td></tr>
     {gap}
-    <tr><td>{box(f"<div style='font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:{MUTED};padding-bottom:12px'>Button clicks on our latest {len(latest)} posts</div><table role='presentation' width='100%' cellpadding='0' cellspacing='0'><tr>{bars}</tr></table>")}</td></tr>
+    <tr><td>{box(f"<div style='font-size:12px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:{MUTED};padding-bottom:12px'>Button clicks on our latest {len(latest)} Creator Chart posts</div><table role='presentation' width='100%' cellpadding='0' cellspacing='0'><tr>{bars}</tr></table>")}</td></tr>
     {gap}
     {pat_boxes}
     <tr><td>{box(title('Top 3 posts for clicks', BLUE, '&#9650;') + w_html)}</td></tr>

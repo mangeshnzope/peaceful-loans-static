@@ -224,7 +224,7 @@
 
       let DASHBOARD_DATA = null;
       let CURRENT_USER = null;
-      let ACTIVE_TAB = "wclicks";
+      let ACTIVE_TAB = "clicks";
       let ACTIVE_SOURCE = "profile";
 
       const OV = {};
@@ -486,9 +486,12 @@
               ACTIVE_SOURCE = "page";
             } else if (h === "news" || h === "newsletter") {
               ACTIVE_SOURCE = "news";
-            } else if (["daily", "weekly", "monthly", "posts", "works", "clicks", "wclicks", "pvd", "plan", "data"].includes(h)) {
+            } else if (["clicks", "exec", "reach", "posts", "data"].includes(h)) {
               ACTIVE_SOURCE = "profile";
               ACTIVE_TAB = h;
+            } else if (["daily", "weekly", "monthly", "works", "wclicks", "pvd", "plan"].includes(h)) {
+              ACTIVE_SOURCE = "profile";
+              ACTIVE_TAB = "clicks";  // retired tabs: old links land on Clicks
             }
           };
           syncHash();
@@ -562,15 +565,10 @@
       function renderDashboard() {
         const meta = DASHBOARD_DATA.meta;
         const tabs = [
-          { id: "wclicks", label: "Weekly clicks" },
-          { id: "pvd", label: "Plan vs done" },
-          { id: "clicks", label: "Button clicks" },
-          { id: "daily", label: "Daily" },
-          { id: "weekly", label: "Weekly" },
-          { id: "monthly", label: "Monthly" },
+          { id: "clicks", label: "Clicks" },
+          { id: "exec", label: "Execution" },
+          { id: "reach", label: "Reach" },
           { id: "posts", label: "Posts" },
-          { id: "works", label: "What works" },
-          { id: "plan", label: "Reach plan" },
           { id: "data", label: "Data" }
         ];
 
@@ -580,15 +578,10 @@
         } else if (ACTIVE_SOURCE === "news") {
           contentHtml = renderNewsletterHtml();
         } else {
-          if (ACTIVE_TAB === "daily") contentHtml = renderDailyTabHtml();
-          else if (ACTIVE_TAB === "weekly") contentHtml = renderWeeklyTabHtml();
-          else if (ACTIVE_TAB === "monthly") contentHtml = renderMonthlyTabHtml();
+          if (ACTIVE_TAB === "clicks") contentHtml = renderClicksTabHtml();
+          else if (ACTIVE_TAB === "exec") contentHtml = renderExecTabHtml();
+          else if (ACTIVE_TAB === "reach") contentHtml = renderReachTabHtml();
           else if (ACTIVE_TAB === "posts") contentHtml = renderPostsTabHtml();
-          else if (ACTIVE_TAB === "works") contentHtml = renderWhatWorksTabHtml();
-          else if (ACTIVE_TAB === "clicks") contentHtml = renderButtonClicksTabHtml();
-          else if (ACTIVE_TAB === "wclicks") contentHtml = renderWeeklyClicksTabHtml();
-          else if (ACTIVE_TAB === "pvd") contentHtml = renderPlanVsDoneTabHtml();
-          else if (ACTIVE_TAB === "plan") contentHtml = renderReachPlanTabHtml();
           else if (ACTIVE_TAB === "data") contentHtml = renderDataTabHtml();
         }
 
@@ -611,19 +604,14 @@
             <h1>Is our content getting people to click the button?</h1>
 
             <p class="note">
-              <b>One KPI: Premium button clicks.</b> Context after it, in order: TG impressions, total impressions, TG share.
+              <b>One KPI: Premium button clicks on Creator Chart posts.</b> Peaceful-Loans posts are shown beside them. Then reach: TG impressions, TG share.
               <details style="display:inline"><summary style="cursor:pointer;color:var(--accent)">What is TG?</summary>
-                <span>Views from people whose LinkedIn seniority is Manager, Director, VP, Owner, CXO or Partner, the closest match to ₹50L+ households taking ₹2 Cr+ home loans. TG share = the % of all views from them. Creator onboarded 1 Aug; first Creator Chart Era post 19 Aug.</span>
+                <span>Views from people whose LinkedIn seniority is Manager, Director, VP, Owner, CXO or Partner. TG share = the % of all views from them.</span>
               </details>
             </p>
 
             <div style="font-size:12px;color:var(--muted)">Data to ${dd(meta.data_to)} 2026 · <b>Refreshed ${meta.refreshed_at ? new Date(meta.refreshed_at).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", day: "numeric", month: "short", year: "numeric", hour: "numeric", minute: "2-digit", hour12: true }) + " IST" : meta.built}</b></div>
 
-            <div class="sources" role="tablist">
-              <button class="source-btn" id="src-profile" aria-selected="${ACTIVE_SOURCE === "profile"}">Mangesh Zope profile</button>
-              <button class="source-btn" id="src-page" aria-selected="${ACTIVE_SOURCE === "page"}">Peaceful-Loans page</button>
-              <button class="source-btn" id="src-news" aria-selected="${ACTIVE_SOURCE === "news"}">Newsletter</button>
-            </div>
 
             ${ACTIVE_SOURCE === "profile" ? `
               <nav class="nav-tabs" role="tablist">
@@ -734,6 +722,7 @@
         }
 
         ["profile", "page", "news"].forEach(src => {
+          if (!$(`src-${src}`)) return;
           $(`src-${src}`).onclick = () => {
             ACTIVE_SOURCE = src;
             window.location.hash = src === "page" ? "page" : src === "news" ? "newsletter" : ACTIVE_TAB;
@@ -1388,6 +1377,7 @@
 
       // --- POSTS TAB ---
       let postCatFilter = "All";
+      let postTagFilter = "All";
       let postImgFilter = "All";
       let postSortCol = "published";
       let postSortAsc = false;
@@ -1416,7 +1406,7 @@
         const nEd = P.filter(p => p.type !== (p.auto_type || p.type)).length;
         const nIe = P.filter(p => (p.image_type || "No image") !== (p.auto_image_type || p.image_type || "No image")).length;
 
-        let filtered = P.filter(p => (postCatFilter === "All" || p.type === postCatFilter) && (postImgFilter === "All" || (p.image_type || "No image") === postImgFilter));
+        let filtered = P.filter(p => (postTagFilter === "All" || tagOf(p) === postTagFilter) && (postCatFilter === "All" || p.type === postCatFilter) && (postImgFilter === "All" || (p.image_type || "No image") === postImgFilter));
         filtered.sort((a, b) => {
           const va = a[postSortCol];
           const vb = b[postSortCol];
@@ -1429,6 +1419,7 @@
 
         const cols = [
           { key: "published", label: "Published", align: "l" },
+          { key: "created_by", label: "Created by", align: "l" },
           { key: "title", label: "Post", align: "l" },
           { key: "type", label: "Type", align: "l" },
           { key: "image_type", label: "Image", align: "l" },
@@ -1448,7 +1439,7 @@
           catBarHtml = `
             <div id="catbar">
               <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
-                <span>Don’t agree with a post’s type or image label? Change it in the <b>Type</b> or <b>Image</b> column. It saves for everyone, recalculates <b>What works</b>, and is kept on every refresh. To undo, pick the option marked “(auto)”.</span>
+                <span>Don’t agree with a post’s type or image label? Change it in the <b>Type</b> or <b>Image</b> column. It saves for everyone and is kept on every refresh. To undo, pick the option marked “(auto)”.</span>
                 <span class="num" style="font-weight:600">${nEd} type, ${nIe} image changed</span>
                 ${(catMsg || imgMsg) ? `<span role="status" style="font-style:italic">${catMsg || imgMsg}</span>` : ""}
               </div>
@@ -1474,7 +1465,7 @@
               <h2>Post by post</h2>
               <button id="dlPostsBtn" class="dlb">↓ Download post data (CSV)</button>
             </div>
-            <p class="note">Every post published in 2026 (${P.length}), newest first, from one LinkedIn export per post (lifetime numbers). <b>Out-of-network</b> = % of the post's views from people who are not your followers or connections: reach LinkedIn gave the post beyond your network. "–" TG = post too small for LinkedIn to give a seniority split. Shaded rows = Creator Chart Era (from 19 Aug). Click a column to sort.</p>
+            <p class="note">Every post published in 2026 (${P.length}), newest first, from one LinkedIn export per post (lifetime numbers). <b>Out-of-network</b> = % of the post's views from people who are not your followers or connections: reach LinkedIn gave the post beyond your network. "–" TG = post too small for LinkedIn to give a seniority split. Shaded rows = Creator Chart posts. Click a column to sort.</p>
 
             ${(() => {
               const B = P.filter(p => p.custom_button_clicks != null);
@@ -1483,13 +1474,21 @@
               return `<div class="card" style="display:flex;flex-direction:column;gap:6px">
                 <b>Book-a-call intent: website button clicks</b>
                 <span>${B.length ? `<b>${fmt(tot)}</b> clicks across the ${B.length} posts with data${top && top.custom_button_clicks > 0 ? `, most on "${String(top.title).replace(/</g, "&lt;")}" (${top.custom_button_clicks})` : ""}.` : "No button data yet."}</span>
-                <span class="note">Clicks on "Visit my website", per post, lifetime. Opens the <b>Button clicks</b> tab for patterns.</span>
+                <span class="note">Clicks on "Visit my website", per post, lifetime.</span>
               </div>`;
             })()}
 
             ${catBarHtml}
 
             <div class="filters">
+              <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
+                <span style="font-size:11px;color:var(--muted);margin-right:2px">Created by:</span>
+                ${["All", "Creator Chart", "Peaceful-Loans", "Untagged"].filter(g => g === "All" || P.some(p => tagOf(p) === g)).map(g => `
+                  <button class="pre ${postTagFilter === g ? "on" : ""}" data-g="${g}">
+                    ${g}${g === "All" ? "" : ` <span class="num" style="opacity:.6">${P.filter(p => tagOf(p) === g).length}</span>`}
+                  </button>
+                `).join("")}
+              </div>
               <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">
                 <span style="font-size:11px;color:var(--muted);margin-right:2px">Type:</span>
                 ${cats.map(c => `
@@ -1529,8 +1528,9 @@
                     const hasThumb = THUMB_IDS.has(p.post_id);
                     const thumbHtml = hasThumb ? `<a href="${p.url}" target="_blank" rel="noopener noreferrer" style="display:block;margin-bottom:4px"><img src="/thumbs/${p.post_id}.jpg" alt="" loading="lazy" style="width:84px;max-height:84px;object-fit:cover;border-radius:3px;border:1px solid var(--rule);display:block"/></a>` : "";
                     return `
-                      <tr class="${p.creator_chart_era ? "cr" : ""}">
+                      <tr class="${tagOf(p) === "Creator Chart" ? "cr" : ""}">
                         <td class="l" style="min-width:70px;white-space:nowrap">${dd(p.published)}</td>
+                        <td class="l" style="white-space:nowrap">${tagChip(tagOf(p))}</td>
                         <td class="l" style="min-width:240px">
                           <a href="${p.url}" target="_blank" rel="noopener noreferrer">${p.title}</a>
                           ${isMedia ? `<span class="chip">media</span>` : ""}
@@ -1584,6 +1584,13 @@
       }
 
       function setupPostsTabEvents() {
+        document.querySelectorAll(".pre[data-g]").forEach(b => {
+          b.onclick = () => {
+            postTagFilter = b.dataset.g;
+            renderDashboard();
+          };
+        });
+
         document.querySelectorAll(".pre[data-c]").forEach(b => {
           b.onclick = () => {
             postCatFilter = b.dataset.c;
@@ -1605,7 +1612,7 @@
               postSortAsc = !postSortAsc;
             } else {
               postSortCol = k;
-              postSortAsc = (k === "title" || k === "type" || k === "image_type");
+              postSortAsc = (k === "title" || k === "type" || k === "image_type" || k === "created_by");
             }
             renderDashboard();
           };
@@ -1654,9 +1661,10 @@
         }
 
         $("dlPostsBtn").onclick = () => {
-          const headers = ["published", "post", "url", "type", "auto_type", "image_type", "auto_image_type", "format", "custom_button_clicks", "tg_impressions_lifetime", "impressions_total", "tg_share_pct", "out_of_network_pct", "engagements", "comments", "reposts", "followers_gained", "creator_chart_era"];
+          const headers = ["published", "created_by", "post", "url", "type", "auto_type", "image_type", "auto_image_type", "format", "custom_button_clicks", "tg_impressions_lifetime", "impressions_total", "tg_share_pct", "out_of_network_pct", "engagements", "comments", "reposts", "followers_gained", "creator_chart_era"];
           const rows = DASHBOARD_DATA.posts.map(p => [
             p.published,
+            tagOf(p),
             `"${p.title.replace(/"/g, '""')}"`,
             p.url,
             `"${p.type.replace(/"/g, '""')}"`,
@@ -2133,65 +2141,235 @@
       }
 
       // --- REACH PLAN TAB ---
-      // November 2026 close-out: plan (strategy doc of 24 Nov 2026) against what was done. Static findings, read 2 Dec 2026.
-      function renderPlanVsDoneTabHtml() {
-        const pill = (cls, t) => `<span class="chip ${cls}">${t}</span>`;
-        const row = (a, b, c, d) => `<tr><td class="l">${a}</td><td class="l">${b}</td><td class="l">${c}</td><td class="l">${d}</td></tr>`;
-        const tbl = (head, rows) => `<div class="card tw"><table><thead><tr>${head.map(h => `<th class="l">${h}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div>`;
+      // --- CLICKS / EXECUTION / REACH (agreed measurement: Premium button clicks on Creator Chart posts) ---
+      function tagOf(p) { return p.created_by === "Creator Chart" || p.created_by === "Peaceful-Loans" ? p.created_by : "Untagged"; }
+      const TAG_COLOR = { "Creator Chart": "var(--accent)", "Peaceful-Loans": "var(--muted)", "Untagged": "var(--target)" };
+      const DAYMS = 86400000;
+      const utcOf = s => { const [y, m, d] = s.split("-").map(Number); return Date.UTC(y, m - 1, d); };
+      const isoOf = t => new Date(t).toISOString().slice(0, 10);
+      const mondayOf = t => t - ((new Date(t).getUTCDay() + 6) % 7) * DAYMS;
+      const wkLabel = t => dd(isoOf(t)) + " – " + dd(isoOf(t + 6 * DAYMS));
+      const tagChip = g => g === "Creator Chart" ? `<span class="chip" style="margin-left:0">Creator Chart</span>` : g === "Peaceful-Loans" ? `<span class="chip w" style="margin-left:0">Peaceful-Loans</span>` : `<span class="chip w" style="margin-left:0">Untagged</span>`;
+      const signed = d => d == null ? `<span class="muted">–</span>` : `<span class="${d > 0 ? "up" : d < 0 ? "dn" : ""}">${d > 0 ? "+" : d < 0 ? "−" : ""}${Math.abs(Math.round(d * 10) / 10)}</span>`;
+      const pctChg = (cur, prev) => prev > 0 ? `<span class="${cur > prev ? "up" : cur < prev ? "dn" : ""}">${cur >= prev ? "+" : "−"}${Math.abs(Math.round((cur - prev) / prev * 1000) / 10)}%</span>` : `<span class="muted">–</span>`;
+
+      function renderClicksTabHtml() {
+        const dataTo = utcOf(DASHBOARD_DATA.meta.data_to);
+        const posts = DASHBOARD_DATA.posts.filter(p => p.custom_button_clicks != null);
+        const groups = ["Creator Chart", "Peaceful-Loans"];
+        if (posts.some(p => tagOf(p) === "Untagged")) groups.push("Untagged");
+        const wk = {};
+        posts.forEach(p => {
+          const k = isoOf(mondayOf(utcOf(p.published)));
+          const w = wk[k] || (wk[k] = { posts: {}, clicks: {} });
+          const g = tagOf(p);
+          w.posts[g] = (w.posts[g] || 0) + 1;
+          w.clicks[g] = (w.clicks[g] || 0) + p.custom_button_clicks;
+        });
+        const weeks = [];
+        for (let t = mondayOf(utcOf("2026-09-07")); t <= mondayOf(dataTo); t += 7 * DAYMS) {
+          const w = wk[isoOf(t)] || { posts: {}, clicks: {} };
+          weeks.push({ start: t, partial: t + 6 * DAYMS > dataTo, w, total: groups.reduce((s, g) => s + (w.clicks[g] || 0), 0) });
+        }
+        const full = weeks.filter(x => !x.partial);
+        const last4 = full.slice(-4), prev4 = full.slice(-8, -4);
+        const val = (x, g) => g ? (x.w.clicks[g] || 0) : x.total;
+        const avg = (arr, g) => arr.length ? arr.reduce((s, x) => s + val(x, g), 0) / arr.length : 0;
+        const f1 = v => (Math.round(v * 10) / 10).toString();
+        const rowsFor = [["Creator Chart posts", "Creator Chart"], ["Peaceful-Loans posts", "Peaceful-Loans"], ["All posts", null]];
+        const sumHtml = rowsFor.map(([label, g]) => {
+          const a = avg(last4, g), b = avg(prev4, g);
+          return `<tr><td class="l"><b>${label}</b></td><td><b>${f1(a)}</b></td><td>${f1(b)}</td><td>${pctChg(a, b)}</td></tr>`;
+        }).join("");
+
+        const T = DASHBOARD_DATA.execution && DASHBOARD_DATA.execution.targets;
+        const aCC = avg(last4, "Creator Chart");
+        let targetsHtml = "";
+        if (T && T.levels && T.levels.length) {
+          const reached = T.levels.filter(v => aCC >= v).length;
+          targetsHtml = `
+            <div class="card" style="display:flex;flex-direction:column;gap:10px">
+              <b>${new Date(T.month + "-01T00:00:00Z").toLocaleString("en-IN", { month: "long", timeZone: "UTC" })} targets: ${T.unit}</b>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                ${T.levels.map((v, i) => `<div class="kpi" style="flex:1 1 90px;border:1px solid var(--rule);border-radius:8px;padding:10px 12px;gap:2px"><span class="s">Target ${i + 1}</span><span class="v" style="font-size:22px;${aCC >= v ? "color:var(--good)" : ""}">${v}</span><span class="s">${aCC >= v ? "reached" : "not yet"}</span></div>`).join("")}
+              </div>
+              <span class="note">Creator Chart posts, average of the last ${last4.length} full weeks: <b>${f1(aCC)}</b> a week. ${reached ? `Reached Target ${reached}.` : "Below Target 1."} The monthly figure is worked out by hand at month end.</span>
+            </div>`;
+        }
+
+        const W = 760, H = 250, L = 34, R = 8, Tp = 16, B = 44;
+        const maxV = Math.max(5, ...weeks.map(x => x.total));
+        const step = Math.max(1, Math.ceil(maxV / 5));
+        const top = Math.ceil(maxV / step) * step;
+        const bw = (W - L - R) / weeks.length;
+        const y = v => Tp + (H - Tp - B) * (1 - v / top);
+        let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Button clicks by week, split by who created the post" style="width:100%;min-width:560px;height:auto">`;
+        for (let v = 0; v <= top; v += step) svg += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/><text x="${L - 6}" y="${y(v) + 3}" text-anchor="end">${v}</text>`;
+        weeks.forEach((x, i) => {
+          const bx = L + i * bw + bw * 0.16, ww = bw * 0.68;
+          let acc = 0;
+          groups.forEach(g => {
+            const c = x.w.clicks[g] || 0;
+            if (!c) return;
+            const h = (H - Tp - B) * (c / top);
+            svg += `<rect x="${bx}" y="${y(0) - (H - Tp - B) * (acc / top) - h}" width="${ww}" height="${h}" fill="${TAG_COLOR[g]}" opacity="${x.partial ? 0.45 : 1}"><title>${wkLabel(x.start)}: ${g} ${c} clicks</title></rect>`;
+            acc += c;
+          });
+          svg += `<text x="${bx + ww / 2}" y="${y(x.total) - 4}" text-anchor="middle" style="fill:var(--ink)">${x.total}</text>`;
+          svg += `<text x="${bx + ww / 2}" y="${H - B + 14}" text-anchor="middle">${dd(isoOf(x.start))}</text>`;
+          if (x.partial) svg += `<text x="${bx + ww / 2}" y="${H - B + 26}" text-anchor="middle">so far</text>`;
+        });
+        svg += `</svg>`;
+        const legend = `<div class="legend">${groups.map(g => `<span><i class="sw" style="background:${TAG_COLOR[g]}"></i>${g}</span>`).join("")}</div>`;
+
+        const rev = weeks.slice().reverse();
+        const rows = rev.map((x, i) => {
+          const pv = rev[i + 1];
+          const wow = (g) => (x.partial || !pv) ? `<span class="muted">–</span>` : signed(val(x, g) - val(pv, g));
+          return `<tr><td class="l">${wkLabel(x.start)}${x.partial ? ` <span class="chip w">so far</span>` : ""}</td>
+            <td>${x.w.posts["Creator Chart"] || 0}</td><td><b>${x.w.clicks["Creator Chart"] || 0}</b></td><td>${wow("Creator Chart")}</td>
+            <td>${x.w.posts["Peaceful-Loans"] || 0}</td><td>${x.w.clicks["Peaceful-Loans"] || 0}</td><td>${wow("Peaceful-Loans")}</td>
+            <td><b>${x.total}</b></td></tr>`;
+        }).join("");
+
+        const nUn = posts.filter(p => tagOf(p) === "Untagged").length;
         return `
           <section style="display:flex;flex-direction:column;gap:14px">
-            <h2>LinkedIn: plan vs what was done</h2>
-            <p class="note">1–30 Nov 2026 against the strategy of 24 Nov 2026. Read on 2 Dec 2026. Weeks are Monday to Sunday.</p>
+            <h2>Premium button clicks, week on week</h2>
+            <p class="note">Clicks on <b>Visit my website</b> from posts, by the week the post was published (Monday to Sunday). LinkedIn gives clicks per post for its whole life with no dates, so recent weeks keep growing a little. Every post is tagged Creator Chart or Peaceful-Loans.${nUn ? ` <b>${nUn} post${nUn > 1 ? "s are" : " is"} untagged</b> and shown separately.` : ""}${DASHBOARD_DATA.execution && DASHBOARD_DATA.execution.tags_note ? ` <b>Tags are provisional until confirmed.</b>` : ""}</p>
+            <div class="card tw"><table style="min-width:520px"><thead><tr><th class="l">Average clicks a week</th><th>Last ${last4.length} weeks</th><th>Earlier ${prev4.length} weeks</th><th>Change</th></tr></thead><tbody>${sumHtml}</tbody></table></div>
+            ${targetsHtml}
+            <div class="card chart">${svg}</div>
+            ${legend}
+            <div class="card tw"><table><thead><tr><th class="l">Week (Mon–Sun)</th><th>Creator Chart posts</th><th>Clicks</th><th>vs last week</th><th>Peaceful-Loans posts</th><th>Clicks</th><th>vs last week</th><th>All clicks</th></tr></thead><tbody>${rows}</tbody></table></div>
+          </section>`;
+      }
+
+      function renderExecTabHtml() {
+        const E = DASHBOARD_DATA.execution || {};
+        const dataTo = utcOf(DASHBOARD_DATA.meta.data_to);
+        const comments = E.comments || [];
+        const lastC = comments.length ? utcOf(comments[comments.length - 1].t.slice(0, 10)) : 0;
+        const first = utcOf("2026-11-02");
+        const lastWk = Math.max(mondayOf(dataTo), mondayOf(lastC));
+        const wkEnd = t => t + 6 * DAYMS;
+        const asOf = dataTo;  // posts and clicks are read to data_to, so a week ending after it is still "so far"
+        const weeks = [];
+        for (let t = first; t <= lastWk; t += 7 * DAYMS) weeks.push({ start: t, partial: wkEnd(t) > asOf });
+        const byWeek = {};
+        DASHBOARD_DATA.posts.forEach(p => {
+          const k = isoOf(mondayOf(utcOf(p.published)));
+          const w = byWeek[k] || (byWeek[k] = { cc: 0, pl: 0, types: {} });
+          if (tagOf(p) === "Creator Chart") w.cc++; else w.pl++;
+          w.types[p.type] = (w.types[p.type] || 0) + 1;
+        });
+        const cByWeek = {};
+        comments.forEach(c => {
+          const k = isoOf(mondayOf(utcOf(c.t.slice(0, 10))));
+          const w = cByWeek[k] || (cByWeek[k] = { n: 0, fast: 0, views: [] });
+          w.n++;
+          if ((new Date(c.t) - new Date(c.post_t)) / 3600000 <= 3) w.fast++;
+          if (c.views != null) w.views.push(c.views);
+        });
+        const median = a => { if (!a.length) return null; const s = a.slice().sort((x, y) => x - y); return s[Math.floor(s.length / 2)]; };
+        const inv = (E.invites && E.invites.weeks) || [];
+        const invBy = Object.fromEntries(inv.map(r => [r.week_start, r]));
+        const pend = E.invites && E.invites.pending;
+        const POST_MIN = 4, COMMENTS = 14;
+        const rev = weeks.slice().reverse();
+        const short = s => String(s).replace("Founder journey & milestones", "Founder journey").replace("Bank & industry critique", "Bank critique").replace("Home-loan explainer", "Explainer").replace("Opinion & life lessons", "Opinion").replace("Media mention / PR", "PR");
+
+        const postRows = rev.map(x => {
+          const w = byWeek[isoOf(x.start)] || { cc: 0, pl: 0, types: {} };
+          const tot = w.cc + w.pl;
+          return `<tr><td class="l">${wkLabel(x.start)}${x.partial ? ` <span class="chip w">so far</span>` : ""}</td><td><b>${w.cc}</b></td><td>${w.pl}</td><td>${tot}</td><td class="l" style="font-size:12px;white-space:normal">${Object.entries(w.types).sort((a, b) => b[1] - a[1]).map(([t, n]) => `${short(t)} ${n}`).join(", ") || "–"}</td></tr>`;
+        }).join("");
+
+        const maxC = Math.max(COMMENTS, ...Object.values(cByWeek).map(w => w.n));
+        const comRows = rev.map(x => {
+          const w = cByWeek[isoOf(x.start)] || { n: 0, fast: 0, views: [] };
+          const md = median(w.views);
+          return `<tr><td class="l">${wkLabel(x.start)}${x.partial ? ` <span class="chip w">so far</span>` : ""}</td>
+            <td style="text-align:left;min-width:180px"><span class="tbar" style="width:${w.n / maxC * 140}px;background:${w.n >= COMMENTS ? "var(--good)" : "var(--target)"}"></span><b>${w.n}</b></td>
+            <td>${w.fast}</td><td>${md == null ? `<span class="muted">–</span>` : fmt(md)}</td></tr>`;
+        }).join("");
+
+        const invRows = rev.map(x => {
+          const k = isoOf(x.start);
+          const r = invBy[k];
+          const pw = pend && pend.by_week && pend.by_week[k];
+          let sent, acc, rate;
+          if (r && !(pw != null && pw > r.sent)) { sent = `<b>${r.sent}</b>`; acc = r.accepted; rate = r.sent ? Math.round(r.accepted / r.sent * 100) + "%" : "–"; }
+          else if (pw != null) { sent = `<b>${pw}+</b>`; acc = `<span class="muted">–</span>`; rate = `<span class="muted">–</span>`; }
+          else { sent = `<span class="muted">–</span>`; acc = `<span class="muted">–</span>`; rate = `<span class="muted">–</span>`; }
+          return `<tr><td class="l">${wkLabel(x.start)}${x.partial ? ` <span class="chip w">so far</span>` : ""}</td><td>${sent}</td><td>${acc}</td><td>${rate}</td></tr>`;
+        }).join("");
+
+        const lw = rev.find(x => !x.partial) || rev[0];
+        const lwk = isoOf(lw.start);
+        const lp = byWeek[lwk] || { cc: 0, pl: 0 };
+        const lc = (cByWeek[lwk] || { n: 0 }).n;
+        const lr = invBy[lwk];
+        const tbl = (head, body, minw) => `<div class="card tw"><table style="min-width:${minw || 520}px"><thead><tr>${head.map((h, i) => `<th class="${i === 0 || h.l ? "l" : ""}">${h.t || h}</th>`).join("")}</tr></thead><tbody>${body}</tbody></table></div>`;
+        return `
+          <section style="display:flex;flex-direction:column;gap:14px">
+            <h2>Execution: are the inputs being delivered?</h2>
+            <p class="note">The three inputs agreed for the strategy, week by week (Monday to Sunday). If these are delivered and clicks still fall short, the strategy is what changes.</p>
             <div class="kpis">
-              <div class="kpi t"><span class="s">Button clicks</span><span class="v">22 of 24</span><span class="s">planned 6 a week; 4 / 9 / 4 / 5</span></div>
-              <div class="kpi"><span class="s">Posts</span><span class="v">14 of 16</span><span class="s">4 a week planned</span></div>
-              <div class="kpi"><span class="s">Comments on others' posts</span><span class="v">37 of 56</span><span class="s">14 a week planned; 0 / 6 / 16 / 13</span></div>
-              <div class="kpi"><span class="s">Invites sent in Nov</span><span class="v">384</span><span class="s">173 accepted (45%); plan 20–30 a week</span></div>
+              <div class="kpi t"><span class="s">Posts, last full week</span><span class="v">${lp.cc + lp.pl}</span><span class="s">${lp.cc} Creator Chart, ${lp.pl} Peaceful-Loans · at least ${POST_MIN} a week</span></div>
+              <div class="kpi"><span class="s">Comments, last full week</span><span class="v">${lc}</span><span class="s">on other people's posts · ${COMMENTS} a week</span></div>
+              <div class="kpi"><span class="s">Connection requests, last full week</span><span class="v">${lr ? lr.sent : "–"}</span><span class="s">${lr ? lr.accepted + " accepted so far" : "see table"}</span></div>
             </div>
-            <p class="note"><b>Clicks are close to plan; execution is not.</b> Saturday posts gave 16 of the 22 clicks (73%). The Tuesday explainer did not run once.</p>
 
-            <h3 style="margin:8px 0 0">KPIs</h3>
-            ${tbl(["KPI", "Plan", "Actual", "Verdict"], [
-              row("Button clicks a week", "6", "4 / 9 / 4 / 5", pill("", "92%")),
-              row("Clicks per 1,000 views", "0.8", "0.96 / 1.51 / 0.11 / 0.31", pill("w", "weeks 3–4 missed")),
-              row("TG impressions a week", "4,000", "1,876 / 2,717 / 16,244 / 8,416", pill("w", "mixed")),
-              row("TG share", "45%", "42 / 48 / 46 / 48", pill("", "on plan")),
-              row("TG frequency", "2.6×", "1.81× month, 2.28× over 90 days", pill("w", "below"))
-            ])}
+            <h3 style="margin:8px 0 0">Posts</h3>
+            ${tbl(["Week", "Creator Chart", "Peaceful-Loans", "All", { t: "By content bucket", l: true }], postRows, 620)}
 
-            <h3 style="margin:8px 0 0">A. Posting</h3>
-            ${tbl(["Slot", "Plan", "Done"], [
-              row("Tue explainer", "Text + real screenshot, weekly", "<span class='dn'>0 of 4.</span> Two bank critiques (one with no screenshot), none in week 3, one client story.", ""),
-              row("Wed/Thu reach post", "Text only, client story / conversation starter alternating", "<span class='up'>4 of 4 posted.</span> 12 Nov used an AI image; week 4 was an opinion post, not a client story.", ""),
-              row("Fri newsletter post", "When there is time", "<span class='dn'>0 of 4.</span>", ""),
-              row("Sat proof", "Text + real photo, weekly", "3 of 4 posted. No real photo confirmed (two text only, one unlabelled).", "")
-            ].map(r => r.replace('<td class="l"></td>', "")))}
-            <p class="note">Clicks by day: Saturday 16, Monday 4, Tuesday 2, Wednesday to Friday 0.</p>
+            <h3 style="margin:8px 0 0">Comments on other people's posts</h3>
+            <p class="note">Top-level comments by Mangesh, counted from LinkedIn's activity page; times come from LinkedIn's own IDs. Replies under other people's comments and comments on our own posts are not counted. "Within 3 hours" = comments made within 3 hours of the post going live, when views are highest.</p>
+            ${tbl(["Week", { t: "Comments (target " + COMMENTS + ")", l: true }, "Within 3 hours", "Median views on the comment"], comRows, 560)}
 
-            <h3 style="margin:8px 0 0">B. Comments on others' posts</h3>
-            <p class="note">Top-level comments by Mangesh on other people's posts, by exact comment time. Replies and comments on our own posts are not counted.</p>
-            ${tbl(["Week", "Comments", "Plan 14"], [
-              row("2–8 Nov", "0", pill("w", "0%"), ""), row("9–15 Nov", "6", pill("w", "43%"), ""),
-              row("16–22 Nov", "16", pill("", "at target"), ""), row("23–29 Nov", "13", pill("", "93%"), "")
-            ].map(r => r.replace('<td class="l"></td>', "")))}
-            ${tbl(["Commented after the post", "Comments", "Median views on the comment"], [
-              row("Under 1 hour", "5", "515", ""), row("1–3 hours", "7", "505", ""), row("3–12 hours", "11", "246", ""),
-              row("12–24 hours", "6", "160", ""), row("More than 3 days", "18", "13", "")
-            ].map(r => r.replace('<td class="l"></td>', "")))}
-            <p class="note">The first 3 hours matter; under 1 hour is no better than 1–3. Only 9 of 41 comments read were on the 28 profiles in the sheet.</p>
+            <h3 style="margin:8px 0 0">Connection requests</h3>
+            <p class="note">${E.invites && E.invites.source ? E.invites.source.replace(/\.$/, "") + "." : ""} Weeks marked <b>n+</b> come from LinkedIn's Sent page, which lists only requests still pending, so they are a minimum. ${pend ? `On ${dd(pend.captured_at.slice(0, 10))}, ${fmt(pend.total)} requests were pending.` : ""}</p>
+            ${tbl(["Week", "Sent", "Accepted", "Accepted share"], invRows, 480)}
+          </section>`;
+      }
 
-            <h3 style="margin:8px 0 0">C. Connections</h3>
-            <p class="note">From LinkedIn's data export of 2 Dec: invites sent and how many of them were accepted by 1 Dec, by week. Sending went from about 15 a week to 190 a week, against a plan of 20–30. About 45% are accepted. Most invites go to IIM Calcutta alumni; the export does not say which are TG. 413 were still pending on 2 Dec.</p>
-            ${tbl(["Week", "Invites sent", "Accepted so far", "Rate"], [
-              row("2–8 Nov", "15", "6", "40%"), row("9–15 Nov", "52", "23", "44%"),
-              row("16–22 Nov", "68", "32", "47%"), row("23–29 Nov", "190", "85", "45%"),
-              row("30 Nov – 1 Dec", "65", "26", "40%, still rising")
-            ])}
-            <p class="note">The export stops at 1 Dec, 12:46 AM. Recent weeks keep gaining acceptances.</p>
-
-            <h3 style="margin:8px 0 0">What to change</h3>
-            <p class="note">1. Run the Tuesday explainer with a real screenshot. 2. Make Saturday a real-photo proof post. 3. Comment within 3 hours, on first-home profiles. 4. Stop commenting on posts older than 3 days. 5. Agree who owns connections.</p>
-            <p class="note">Clicks are lifetime per post and sit in the week the post was published. Post and image types are our labels.</p>
+      function renderReachTabHtml() {
+        const dataTo = utcOf(DASHBOARD_DATA.meta.data_to);
+        const wkRows = (DASHBOARD_DATA.weekly || []).slice(-12).reverse();
+        const postsBy = {};
+        DASHBOARD_DATA.posts.forEach(p => {
+          if (p.impressions_total == null) return;
+          const k = isoOf(mondayOf(utcOf(p.published)));
+          const w = postsBy[k] || (postsBy[k] = { cc: [0, 0], pl: [0, 0] });
+          const a = tagOf(p) === "Creator Chart" ? w.cc : w.pl;
+          a[0]++; a[1] += p.impressions_total;
+        });
+        const per = a => a && a[0] ? fmt(Math.round(a[1] / a[0])) : `<span class="muted">–</span>`;
+        const tf = DASHBOARD_DATA.tg_frequency;
+        const W90 = (tf && tf.windows_90d) || [];
+        const L90 = W90.length ? W90[W90.length - 1] : null;
+        const GOAL = 2.6;
+        const rows = wkRows.map(r => {
+          const k = r.week_start;
+          const pb = postsBy[k];
+          return `<tr><td class="l">${dd(r.week_start)} – ${dd(r.week_end)}</td>
+            <td>${r.impressions_total != null ? fmt(r.impressions_total) : `<span class="muted">–</span>`}</td>
+            <td><b>${r.tg_impressions != null ? fmt(r.tg_impressions) : "–"}</b></td>
+            <td>${r.tg_share_pct != null ? pct(r.tg_share_pct) : "–"}</td>
+            <td>${r.tg_frequency_est != null ? r.tg_frequency_est.toFixed(2) + "×" : "–"}</td>
+            <td>${per(pb && pb.cc)}</td><td>${per(pb && pb.pl)}</td></tr>`;
+        }).join("");
+        return `
+          <section style="display:flex;flex-direction:column;gap:14px">
+            <h2>Reach: is the right audience seeing it, often enough?</h2>
+            <p class="note"><b>TG</b> = viewers whose LinkedIn seniority is Manager, Director, VP, Owner, CXO or Partner. <b>TG frequency</b> = how many times the average TG person who saw our content saw it. Weekly figures come straight from LinkedIn's weekly export.</p>
+            <div class="kpis">
+              ${L90 ? `<div class="kpi t"><span class="s">TG frequency, last 90 days</span><span class="v">${L90.tg_frequency_est.toFixed(2)}×</span><span class="s">${dd(L90.start)} – ${dd(L90.end)} · goal ${GOAL}×</span></div>
+              <div class="kpi"><span class="s">TG people reached, 90 days</span><span class="v">${fmt(L90.tg_people_reached_est)}</span><span class="s">estimate · TG share ${pct(L90.tg_share_pct)}</span></div>` : ""}
+            </div>
+            <div class="card tw"><table style="min-width:700px"><thead><tr><th class="l">Week (Mon–Sun)</th><th>Total impressions</th><th>TG impressions</th><th>TG share</th><th>TG frequency</th><th>Views per Creator Chart post</th><th>Views per Peaceful-Loans post</th></tr></thead><tbody>${rows}</tbody></table></div>
+            <p class="note">Views per post are lifetime views of the posts published that week, split by who created them. TG views per post are not shown: LinkedIn's per-post export gives a seniority split only for its largest groups, so it would not be exact.</p>
           </section>`;
       }
 

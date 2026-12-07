@@ -111,6 +111,27 @@ if data["weekly"] and data["weekly"][-1]["week_end"] < (date.fromisoformat(data_
 uncl = [p["post_id"] for p in P if p.get("type") == "Unclassified"]
 if uncl:
     info.append(f"{len(uncl)} post(s) still 'Unclassified' (type/image not set): " + ", ".join(uncl[:8]))
+untag = [p["post_id"] for p in P if p.get("created_by") not in ("Creator Chart", "Peaceful-Loans")]
+if untag:
+    info.append(f"{len(untag)} post(s) untagged (set with: execution.py tag <post_id> \"Creator Chart\"|\"Peaceful-Loans\"): " + ", ".join(untag[:8]))
+ex = data.get("execution") or {}
+for k, label in (("comments_read_at", "comments"),):
+    t = ex.get(k)
+    try:
+        age = (datetime.now(IST) - datetime.fromisoformat(t)).days if t else None
+    except Exception:
+        age = None
+    if age is None or age > 8:
+        info.append(f"execution {label} not captured in the last 8 days (run the comments capture in RUNBOOK.md)")
+pend_t = (ex.get("invites") or {}).get("pending", {}).get("captured_at")
+try:
+    pend_age = (datetime.now(IST) - datetime.fromisoformat(pend_t)).days if pend_t else None
+except Exception:
+    pend_age = None
+if pend_age is None or pend_age > 8:
+    info.append("connection requests (Sent page) not captured in the last 8 days (run the Sent-page capture in RUNBOOK.md)")
+if ex.get("tags_note"):
+    info.append("post tags are still marked provisional (execution.py confirm-tags once agreed)")
 info.append(f"{len(P)} posts, {sum(p.get('custom_button_clicks') or 0 for p in P)} lifetime button clicks, data_to {data_to}")
 
 for line in info:
