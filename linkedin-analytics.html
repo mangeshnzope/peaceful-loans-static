@@ -133,6 +133,10 @@
     .chip.w { background: var(--target-soft); color: var(--target); }
     .up { color: var(--good); }
     .dn { color: var(--bad); }
+    .wkrow { cursor: pointer; }
+    .wkrow:hover td { background: color-mix(in srgb, var(--accent-soft) 55%, transparent); }
+    .wkrow:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+    .car { display: inline-block; width: 12px; color: var(--muted); }
     .tbar { display: inline-block; height: 6px; border-radius: 3px; background: var(--target); vertical-align: middle; margin-right: 6px; }
 
     .legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
@@ -486,12 +490,16 @@
               ACTIVE_SOURCE = "page";
             } else if (h === "news" || h === "newsletter") {
               ACTIVE_SOURCE = "news";
-            } else if (["clicks", "exec", "reach", "posts", "data"].includes(h)) {
+            } else if (["clicks", "exec", "reach", "posts", "analysis", "data"].includes(h)) {
               ACTIVE_SOURCE = "profile";
               ACTIVE_TAB = h;
-            } else if (["daily", "weekly", "monthly", "works", "wclicks", "pvd", "plan"].includes(h)) {
+            } else if (["daily", "weekly", "monthly", "works", "plan"].includes(h)) {
               ACTIVE_SOURCE = "profile";
-              ACTIVE_TAB = "clicks";  // retired tabs: old links land on Clicks
+              ACTIVE_TAB = "analysis";  // earlier reports now live under Detailed analysis
+              ANALYSIS_SUB = h === "plan" ? "reachplan" : h;
+            } else if (["wclicks", "pvd"].includes(h)) {
+              ACTIVE_SOURCE = "profile";
+              ACTIVE_TAB = "clicks";
             }
           };
           syncHash();
@@ -569,6 +577,7 @@
           { id: "exec", label: "Execution" },
           { id: "reach", label: "Reach" },
           { id: "posts", label: "Posts" },
+          { id: "analysis", label: "Detailed analysis" },
           { id: "data", label: "Data" }
         ];
 
@@ -582,6 +591,7 @@
           else if (ACTIVE_TAB === "exec") contentHtml = renderExecTabHtml();
           else if (ACTIVE_TAB === "reach") contentHtml = renderReachTabHtml();
           else if (ACTIVE_TAB === "posts") contentHtml = renderPostsTabHtml();
+          else if (ACTIVE_TAB === "analysis") contentHtml = renderAnalysisTabHtml();
           else if (ACTIVE_TAB === "data") contentHtml = renderDataTabHtml();
         }
 
@@ -740,10 +750,12 @@
 
         // Wire Tab-specific Events
         if (ACTIVE_SOURCE === "profile") {
-          if (ACTIVE_TAB === "daily") setupDailyTabEvents();
+          if (ACTIVE_TAB === "clicks" || ACTIVE_TAB === "exec") setupWeekRows();
+          else if (ACTIVE_TAB === "daily") setupDailyTabEvents();
           else if (ACTIVE_TAB === "weekly") setupWeeklyTabEvents();
           else if (ACTIVE_TAB === "monthly") setupMonthlyTabEvents();
           else if (ACTIVE_TAB === "posts") setupPostsTabEvents();
+          else if (ACTIVE_TAB === "analysis") setupAnalysisEvents();
           else if (ACTIVE_TAB === "data") setupDataTabEvents();
         } else if (ACTIVE_SOURCE === "page") {
           setupCompanyPageEvents();
@@ -2141,6 +2153,38 @@
       }
 
       // --- REACH PLAN TAB ---
+      // --- DETAILED ANALYSIS: the earlier reports, kept as they were ---
+      let ANALYSIS_SUB = "daily";
+      const ANALYSIS_SUBS = [
+        { id: "daily", label: "Daily", html: () => renderDailyTabHtml(), setup: () => setupDailyTabEvents() },
+        { id: "weekly", label: "Weekly", html: () => renderWeeklyTabHtml(), setup: () => setupWeeklyTabEvents() },
+        { id: "monthly", label: "Monthly", html: () => renderMonthlyTabHtml(), setup: () => setupMonthlyTabEvents() },
+        { id: "works", label: "What works", html: () => renderWhatWorksTabHtml() },
+        { id: "buttons", label: "Button clicks: patterns", html: () => renderButtonClicksTabHtml() },
+        { id: "reachplan", label: "Reach plan", html: () => renderReachPlanTabHtml() },
+        { id: "page", label: "Company page", html: () => renderCompanyPageHtml(), setup: () => setupCompanyPageEvents() },
+        { id: "news", label: "Newsletter", html: () => renderNewsletterHtml(), setup: () => setupNewsletterEvents() }
+      ];
+      function renderAnalysisTabHtml() {
+        const s = ANALYSIS_SUBS.find(x => x.id === ANALYSIS_SUB) || ANALYSIS_SUBS[0];
+        return `
+          <section style="display:flex;flex-direction:column;gap:14px">
+            <h2>Detailed analysis</h2>
+            <p class="note">The earlier reports, kept for analysis. They use the same LinkedIn data as the main tabs.</p>
+            <div class="sources" role="tablist">
+              ${ANALYSIS_SUBS.map(x => `<button class="source-btn" data-a="${x.id}" aria-selected="${x.id === s.id}">${x.label}</button>`).join("")}
+            </div>
+            <div style="display:flex;flex-direction:column;gap:24px">${s.html()}</div>
+          </section>`;
+      }
+      function setupAnalysisEvents() {
+        document.querySelectorAll(".source-btn[data-a]").forEach(b => {
+          b.onclick = () => { ANALYSIS_SUB = b.dataset.a; renderDashboard(); };
+        });
+        const s = ANALYSIS_SUBS.find(x => x.id === ANALYSIS_SUB) || ANALYSIS_SUBS[0];
+        if (s.setup) s.setup();
+      }
+
       // --- CLICKS / EXECUTION / REACH (agreed measurement: Premium button clicks on Creator Chart posts) ---
       function tagOf(p) { return p.created_by === "Creator Chart" || p.created_by === "Peaceful-Loans" ? p.created_by : "Untagged"; }
       const TAG_COLOR = { "Creator Chart": "var(--accent)", "Peaceful-Loans": "var(--muted)", "Untagged": "var(--target)" };
@@ -2152,6 +2196,40 @@
       const tagChip = g => g === "Creator Chart" ? `<span class="chip" style="margin-left:0">Creator Chart</span>` : g === "Peaceful-Loans" ? `<span class="chip w" style="margin-left:0">Peaceful-Loans</span>` : `<span class="chip w" style="margin-left:0">Untagged</span>`;
       const signed = d => d == null ? `<span class="muted">–</span>` : `<span class="${d > 0 ? "up" : d < 0 ? "dn" : ""}">${d > 0 ? "+" : d < 0 ? "−" : ""}${Math.abs(Math.round(d * 10) / 10)}</span>`;
       const pctChg = (cur, prev) => prev > 0 ? `<span class="${cur > prev ? "up" : cur < prev ? "dn" : ""}">${cur >= prev ? "+" : "−"}${Math.abs(Math.round((cur - prev) / prev * 1000) / 10)}%</span>` : `<span class="muted">–</span>`;
+
+      // Click a week to see its posts and how each one performed.
+      const escH = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      function weekDetailHtml(key, cols) {
+        const ps = DASHBOARD_DATA.posts.filter(p => isoOf(mondayOf(utcOf(p.published))) === key)
+          .sort((a, b) => (b.custom_button_clicks || 0) - (a.custom_button_clicks || 0) || (b.impressions_total || 0) - (a.impressions_total || 0));
+        if (!ps.length) return `<tr class="wkdetail" data-for="${key}" hidden><td colspan="${cols}" class="l" style="background:var(--bg)"><span class="note">No posts were published this week.</span></td></tr>`;
+        const rate = p => p.custom_button_clicks != null && p.impressions_total ? (Math.round(p.custom_button_clicks / p.impressions_total * 10000) / 10).toFixed(1) : "–";
+        const body = ps.map(p => `<tr>
+          <td class="l" style="white-space:nowrap">${p.weekday} ${dd(p.published)}</td>
+          <td class="l">${tagChip(tagOf(p))}</td>
+          <td class="l" style="min-width:220px;white-space:normal"><a href="${p.url}" target="_blank" rel="noopener noreferrer">${escH(p.title)}</a></td>
+          <td class="l" style="font-size:12px;white-space:normal">${escH(p.type)}${p.image_type && p.image_type !== "No image" ? ", " + escH(p.image_type) : ""}</td>
+          <td><b>${p.custom_button_clicks != null ? p.custom_button_clicks : "–"}</b></td>
+          <td>${p.impressions_total != null ? fmt(p.impressions_total) : "–"}</td>
+          <td>${rate(p)}</td>
+          <td>${p.tg_impressions_lifetime != null ? fmt(p.tg_impressions_lifetime) : "–"}</td></tr>`).join("");
+        return `<tr class="wkdetail" data-for="${key}" hidden><td colspan="${cols}" style="padding:0;background:var(--bg)"><div class="tw" style="padding:10px 12px"><table style="min-width:720px"><thead><tr><th class="l">Day</th><th class="l">Created by</th><th class="l">Post</th><th class="l">Type, image</th><th>Clicks</th><th>Total views</th><th>Clicks per 1,000 views</th><th>TG impressions</th></tr></thead><tbody>${body}</tbody></table></div></td></tr>`;
+      }
+      function setupWeekRows() {
+        document.querySelectorAll("tr.wkrow").forEach(r => {
+          const toggle = () => {
+            const d = document.querySelector(`tr.wkdetail[data-for="${r.dataset.wk}"]`);
+            if (!d) return;
+            const open = d.hidden;
+            d.hidden = !open;
+            r.setAttribute("aria-expanded", String(open));
+            const c = r.querySelector(".car");
+            if (c) c.textContent = open ? "▾" : "▸";
+          };
+          r.onclick = toggle;
+          r.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } };
+        });
+      }
 
       function renderClicksTabHtml() {
         const dataTo = utcOf(DASHBOARD_DATA.meta.data_to);
@@ -2226,10 +2304,11 @@
         const rows = rev.map((x, i) => {
           const pv = rev[i + 1];
           const wow = (g) => (x.partial || !pv) ? `<span class="muted">–</span>` : signed(val(x, g) - val(pv, g));
-          return `<tr><td class="l">${wkLabel(x.start)}${x.partial ? ` <span class="chip w">so far</span>` : ""}</td>
+          const key = isoOf(x.start);
+          return `<tr class="wkrow" data-wk="${key}" tabindex="0" role="button" aria-expanded="false" title="Click to see this week's posts"><td class="l"><span class="car" aria-hidden="true">▸</span> ${wkLabel(x.start)}${x.partial ? ` <span class="chip w">so far</span>` : ""}</td>
             <td>${x.w.posts["Creator Chart"] || 0}</td><td><b>${x.w.clicks["Creator Chart"] || 0}</b></td><td>${wow("Creator Chart")}</td>
             <td>${x.w.posts["Peaceful-Loans"] || 0}</td><td>${x.w.clicks["Peaceful-Loans"] || 0}</td><td>${wow("Peaceful-Loans")}</td>
-            <td><b>${x.total}</b></td></tr>`;
+            <td><b>${x.total}</b></td></tr>${weekDetailHtml(key, 8)}`;
         }).join("");
 
         const nUn = posts.filter(p => tagOf(p) === "Untagged").length;
@@ -2241,6 +2320,7 @@
             ${targetsHtml}
             <div class="card chart">${svg}</div>
             ${legend}
+            <p class="note">Click a week to see its posts and how each one performed.</p>
             <div class="card tw"><table><thead><tr><th class="l">Week (Mon–Sun)</th><th>Creator Chart posts</th><th>Clicks</th><th>vs last week</th><th>Peaceful-Loans posts</th><th>Clicks</th><th>vs last week</th><th>All clicks</th></tr></thead><tbody>${rows}</tbody></table></div>
           </section>`;
       }
@@ -2282,7 +2362,8 @@
         const postRows = rev.map(x => {
           const w = byWeek[isoOf(x.start)] || { cc: 0, pl: 0, types: {} };
           const tot = w.cc + w.pl;
-          return `<tr><td class="l">${wkLabel(x.start)}${x.partial ? ` <span class="chip w">so far</span>` : ""}</td><td><b>${w.cc}</b></td><td>${w.pl}</td><td>${tot}</td><td class="l" style="font-size:12px;white-space:normal">${Object.entries(w.types).sort((a, b) => b[1] - a[1]).map(([t, n]) => `${short(t)} ${n}`).join(", ") || "–"}</td></tr>`;
+          const key = isoOf(x.start);
+          return `<tr class="wkrow" data-wk="${key}" tabindex="0" role="button" aria-expanded="false" title="Click to see this week's posts"><td class="l"><span class="car" aria-hidden="true">▸</span> ${wkLabel(x.start)}${x.partial ? ` <span class="chip w">so far</span>` : ""}</td><td><b>${w.cc}</b></td><td>${w.pl}</td><td>${tot}</td><td class="l" style="font-size:12px;white-space:normal">${Object.entries(w.types).sort((a, b) => b[1] - a[1]).map(([t, n]) => `${short(t)} ${n}`).join(", ") || "–"}</td></tr>${weekDetailHtml(key, 5)}`;
         }).join("");
 
         const maxC = Math.max(COMMENTS, ...Object.values(cByWeek).map(w => w.n));
@@ -2322,6 +2403,7 @@
             </div>
 
             <h3 style="margin:8px 0 0">Posts</h3>
+            <p class="note">Click a week to see its posts and how each one performed.</p>
             ${tbl(["Week", "Creator Chart", "Peaceful-Loans", "All", { t: "By content bucket", l: true }], postRows, 620)}
 
             <h3 style="margin:8px 0 0">Comments on other people's posts</h3>
@@ -2520,7 +2602,7 @@
                 </tbody>
               </table>
             </div>
-            <p class="note">Numbers update on every refresh. Awards and Media mention / PR posts are left out of the type and engagement figures. No paid promotion (Mangesh, 17 Oct 2026).</p>
+            <p class="note">Numbers update on every refresh. Awards and Media mention / PR posts are left out of the type and engagement figures.</p>
           </section>
         `;
       }
