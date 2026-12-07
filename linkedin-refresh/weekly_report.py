@@ -309,7 +309,7 @@ if "--html" in sys.argv:
             rob = (sum(clk(p) for p in v) - max(clk(p) for p in v)) / (len(v) - 1)  # without its single best post
             if base <= 0 or r < 1.25 * base or rob < base:
                 return None
-            return dict(key=f"{label}:{k}:best", head=f"{str(k)[:1].upper() + str(k)[1:]} is our strongest {label}", body=f"{r:.1f} button clicks per post, {r / base:.1f}x our average of {base:.1f}. {hit_(v):.0f}% of these posts earned at least one click.", proof=f"{len(v)} posts, {sum(clk(p) for p in v)} clicks. Worth doing more of.", impact=abs((r - base) * len(v)))
+            return dict(key=f"{label}:{k}:best", head=f"{str(k)[:1].upper() + str(k)[1:]} {'are' if label == 'posting time' else 'is'} our strongest {label}", body=f"{r:.1f} button clicks per post, {r / base:.1f}x our average of {base:.1f}. {hit_(v):.0f}% of these posts earned at least one click.", proof=f"{len(v)} posts, {sum(clk(p) for p in v)} clicks. Worth doing more of.", impact=abs((r - base) * len(v)))
         return f
     def f_worst(label):
         def f():
@@ -320,7 +320,7 @@ if "--html" in sys.argv:
             r = avg_(v)
             if base <= 0 or r > 0.6 * base:
                 return None
-            return dict(key=f"{label}:{k}:worst", head=f"{str(k)[:1].upper() + str(k)[1:]} is not pulling its weight", body=f"{r:.1f} clicks per post against an average of {base:.1f}. Only {hit_(v):.0f}% of these posts earned any click. Try a new angle before making more.", proof=f"{len(v)} posts, {sum(clk(p) for p in v)} clicks ({label}).", impact=abs((r - base) * len(v)))
+            return dict(key=f"{label}:{k}:worst", head=f"{str(k)[:1].upper() + str(k)[1:]} {'are' if label == 'posting time' else 'is'} not pulling their weight" if label == "posting time" else f"{str(k)[:1].upper() + str(k)[1:]} is not pulling its weight", body=f"{r:.1f} clicks per post against an average of {base:.1f}. Only {hit_(v):.0f}% of these posts earned any click. Try a new angle before making more.", proof=f"{len(v)} posts, {sum(clk(p) for p in v)} clicks ({label}).", impact=abs((r - base) * len(v)))
         return f
     def f_image():
         g = big("image")
@@ -350,7 +350,7 @@ if "--html" in sys.argv:
         pl_ = [p for p in settled if p.get("created_by") == "Peaceful-Loans"]
         if len(cc) < MIN_N or len(pl_) < MIN_N:
             return None
-        return dict(key="owner", head="Creator Chart posts against Peaceful-Loans posts", body=f"Creator Chart: {avg_(cc):.1f} clicks per post over {len(cc)} posts. Peaceful-Loans: {avg_(pl_):.1f} over {len(pl_)} posts.", proof="Both sets are tracked every week.", impact=abs(avg_(cc) - avg_(pl_)) * min(len(cc), len(pl_)))
+        return dict(key="owner", head=(f"Peaceful-Loans posts earn {avg_(pl_) / avg_(cc):.1f}x the clicks of Creator Chart posts" if avg_(pl_) >= avg_(cc) and avg_(cc) else f"Creator Chart posts earn {avg_(cc) / avg_(pl_):.1f}x the clicks of Peaceful-Loans posts" if avg_(pl_) else "Creator Chart posts against Peaceful-Loans posts"), body=f"Creator Chart: {avg_(cc):.1f} clicks per post over {len(cc)} posts. Peaceful-Loans: {avg_(pl_):.1f} over {len(pl_)} posts.", proof="Both sets are tracked every week.", impact=abs(avg_(cc) - avg_(pl_)) * min(len(cc), len(pl_)))
     def f_tail():
         try:
             snaps = json.loads((DATA.parent / "click_snapshots.json").read_text())
