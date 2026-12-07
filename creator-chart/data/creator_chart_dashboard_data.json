@@ -1,8 +1,8 @@
 {
  "meta": {
-  "built": "2 Dec 2026",
+  "built": "7 Dec 2026",
   "data_from": "2026-01-01",
-  "data_to": "2026-12-01",
+  "data_to": "2026-12-06",
   "tg_definition": [
    "Manager",
    "Director",
@@ -33,7 +33,7 @@
    "Media mention / PR"
   ],
   "notes": "TG impressions = impressions from viewers whose LinkedIn seniority is in tg_definition. TG share = % of all views from TG. Every grain comes from its own LinkedIn export. No total impressions are included by design.",
-  "refreshed_at": "2026-12-07T06:33:12+05:30"
+  "refreshed_at": "2026-12-07T08:53:28+05:30"
  },
  "daily": [
   {
@@ -3066,6 +3066,56 @@
    "engagements": 39,
    "new_followers": 27,
    "posts_published": 1
+  },
+  {
+   "date": "2026-12-02",
+   "impressions_total": 1275,
+   "tg_impressions": 586,
+   "tg_share_pct": 46.0,
+   "tg_may_be_higher": false,
+   "engagements": 4,
+   "new_followers": 13,
+   "posts_published": 0
+  },
+  {
+   "date": "2026-12-03",
+   "impressions_total": 4109,
+   "tg_impressions": 1890,
+   "tg_share_pct": 46.0,
+   "tg_may_be_higher": false,
+   "engagements": 38,
+   "new_followers": 30,
+   "posts_published": 1
+  },
+  {
+   "date": "2026-12-04",
+   "impressions_total": 2332,
+   "tg_impressions": 1026,
+   "tg_share_pct": 44.0,
+   "tg_may_be_higher": false,
+   "engagements": 16,
+   "new_followers": 27,
+   "posts_published": 1
+  },
+  {
+   "date": "2026-12-05",
+   "impressions_total": 3817,
+   "tg_impressions": 1412,
+   "tg_share_pct": 37.0,
+   "tg_may_be_higher": false,
+   "engagements": 19,
+   "new_followers": 15,
+   "posts_published": 1
+  },
+  {
+   "date": "2026-12-06",
+   "impressions_total": 2064,
+   "tg_impressions": 784,
+   "tg_share_pct": 38.0,
+   "tg_may_be_higher": false,
+   "engagements": 10,
+   "new_followers": 10,
+   "posts_published": 1
   }
  ],
  "weekly": [
@@ -3646,6 +3696,19 @@
    "posts_published": 3,
    "tg_people_reached_est": 5083,
    "tg_frequency_est": 1.66
+  },
+  {
+   "week_start": "2026-11-30",
+   "week_end": "2026-12-06",
+   "impressions_total": 18520,
+   "tg_impressions": 7964,
+   "tg_share_pct": 43.0,
+   "tg_may_be_higher": false,
+   "engagements": 129,
+   "new_followers": 162,
+   "posts_published": 4,
+   "tg_people_reached_est": 4346,
+   "tg_frequency_est": 1.83
   }
  ],
  "monthly": [
@@ -3781,9 +3844,126 @@
    "tg_frequency_est": 1.81,
    "posts_published": 14,
    "impressions_total": 64893
+  },
+  {
+   "month_start": "2026-12-01",
+   "month_end": "2026-12-06",
+   "impressions_total": 16977,
+   "tg_impressions": 7300,
+   "tg_share_pct": 43.0,
+   "tg_may_be_higher": false,
+   "engagements": 126,
+   "new_followers": 122,
+   "posts_published": 5,
+   "tg_people_reached_est": 3937,
+   "tg_frequency_est": 1.85
   }
  ],
  "posts": [
+  {
+   "post_id": "7535184881845366784",
+   "published": "2026-12-06",
+   "weekday": "Sun",
+   "time": "",
+   "title": "Should i pre pay or invest repo rate has",
+   "url": "https://www.linkedin.com/posts/mangeshzope_should-i-pre-pay-or-invest-repo-rate-has-ugcPost-7535184881845366784-7KrU",
+   "type": "Home-loan explainer",
+   "auto_type": "Home-loan explainer",
+   "image_type": "Unclassified",
+   "auto_image_type": "Unclassified",
+   "format": "Media (ugcPost)",
+   "creator_chart_era": true,
+   "tg_impressions_lifetime": null,
+   "tg_share_pct": null,
+   "out_of_network_pct": 44,
+   "in_network_pct": 56,
+   "engagements": 7,
+   "comments": 3,
+   "reposts": 0,
+   "followers_gained": 0,
+   "engagement_rate_pct": 2.01,
+   "custom_button_clicks": 0,
+   "impressions_total": 349,
+   "clicks_read_at": "2026-12-07T06:46:49+05:30"
+  },
+  {
+   "post_id": "7534841682169643008",
+   "published": "2026-12-05",
+   "weekday": "Sat",
+   "time": "",
+   "title": "Most indians i come across would refrain",
+   "url": "https://www.linkedin.com/posts/mangeshzope_most-indians-i-come-across-would-refrain-share-7534841682169643008-gGtu",
+   "type": "Opinion & life lessons",
+   "auto_type": "Opinion & life lessons",
+   "image_type": "No image",
+   "auto_image_type": "No image",
+   "format": "Text/share",
+   "creator_chart_era": true,
+   "tg_impressions_lifetime": null,
+   "tg_share_pct": null,
+   "out_of_network_pct": 82,
+   "in_network_pct": 18,
+   "engagements": 16,
+   "comments": 4,
+   "reposts": 0,
+   "followers_gained": 2,
+   "engagement_rate_pct": 0.4,
+   "custom_button_clicks": 0,
+   "impressions_total": 4042,
+   "clicks_read_at": "2026-12-07T06:48:52+05:30"
+  },
+  {
+   "post_id": "7534540902531522561",
+   "published": "2026-12-04",
+   "weekday": "Fri",
+   "time": "",
+   "title": "Mr wait the loan out had his home loan san",
+   "url": "https://www.linkedin.com/posts/mangeshzope_mr-wait-the-loan-out-had-his-home-loan-sanctioned-share-7534540902531522561-Gu3J",
+   "type": "Client story",
+   "auto_type": "Client story",
+   "image_type": "No image",
+   "auto_image_type": "No image",
+   "format": "Text/share",
+   "creator_chart_era": true,
+   "tg_impressions_lifetime": null,
+   "tg_share_pct": null,
+   "out_of_network_pct": 68,
+   "in_network_pct": 32,
+   "engagements": 10,
+   "comments": 0,
+   "reposts": 1,
+   "followers_gained": 0,
+   "engagement_rate_pct": 0.73,
+   "custom_button_clicks": 0,
+   "impressions_total": 1367,
+   "clicks_read_at": "2026-12-07T06:49:54+05:30"
+  },
+  {
+   "post_id": "7534123214948544512",
+   "published": "2026-12-03",
+   "weekday": "Thu",
+   "time": "",
+   "title": "Readers might find it odd that i help get",
+   "url": "https://www.linkedin.com/posts/mangeshzope_readers-might-find-it-odd-that-i-help-get-share-7534123214948544512-hxzW",
+   "type": "Opinion & life lessons",
+   "auto_type": "Opinion & life lessons",
+   "image_type": "Unclassified",
+   "auto_image_type": "Unclassified",
+   "format": "Text/share",
+   "creator_chart_era": true,
+   "tg_impressions_lifetime": null,
+   "tg_share_pct": null,
+   "out_of_network_pct": null,
+   "in_network_pct": null,
+   "engagements": 43,
+   "comments": 0,
+   "reposts": 0,
+   "followers_gained": 0,
+   "engagement_rate_pct": 0.8,
+   "custom_button_clicks": 6,
+   "impressions_total": 5374,
+   "clicks_read_at": "2026-12-07T06:50:55+05:30"
+  },
   {
    "post_id": "7533382526405562368",
    "published": "2026-12-01",
@@ -3807,8 +3987,8 @@
    "followers_gained": 3,
    "engagement_rate_pct": 1.35,
    "custom_button_clicks": 1,
-   "impressions_total": 2449,
-   "clicks_read_at": "2026-12-02T05:48:06+05:30",
+   "impressions_total": 3968,
+   "clicks_read_at": "2026-12-07T06:51:57+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -3834,8 +4014,8 @@
    "followers_gained": 3,
    "engagement_rate_pct": 0.4,
    "custom_button_clicks": 4,
-   "impressions_total": 13107,
-   "clicks_read_at": "2026-12-02T05:50:55+05:30",
+   "impressions_total": 13663,
+   "clicks_read_at": "2026-12-07T06:52:58+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -3861,8 +4041,8 @@
    "followers_gained": 1,
    "engagement_rate_pct": 0.74,
    "custom_button_clicks": 0,
-   "impressions_total": 1874,
-   "clicks_read_at": "2026-12-02T05:52:25+05:30",
+   "impressions_total": 1943,
+   "clicks_read_at": "2026-12-07T06:53:59+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -3888,8 +4068,8 @@
    "followers_gained": 1,
    "engagement_rate_pct": 1.06,
    "custom_button_clicks": 0,
-   "impressions_total": 891,
-   "clicks_read_at": "2026-12-02T05:53:44+05:30",
+   "impressions_total": 933,
+   "clicks_read_at": "2026-12-07T06:55:00+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -3915,8 +4095,8 @@
    "followers_gained": 0,
    "engagement_rate_pct": 0.62,
    "custom_button_clicks": 1,
-   "impressions_total": 2460,
-   "clicks_read_at": "2026-12-02T05:55:06+05:30",
+   "impressions_total": 2520,
+   "clicks_read_at": "2026-12-07T06:56:01+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -3942,8 +4122,8 @@
    "followers_gained": 11,
    "engagement_rate_pct": 0.09,
    "custom_button_clicks": 4,
-   "impressions_total": 31632,
-   "clicks_read_at": "2026-12-02T07:49:44+05:30",
+   "impressions_total": 31669,
+   "clicks_read_at": "2026-12-07T06:57:02+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -3969,8 +4149,8 @@
    "followers_gained": 1,
    "engagement_rate_pct": 0.68,
    "custom_button_clicks": 0,
-   "impressions_total": 1078,
-   "clicks_read_at": "2026-12-02T05:57:50+05:30",
+   "impressions_total": 1098,
+   "clicks_read_at": "2026-12-07T06:58:05+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -3996,8 +4176,8 @@
    "followers_gained": 1,
    "engagement_rate_pct": 0.51,
    "custom_button_clicks": 0,
-   "impressions_total": 1906,
-   "clicks_read_at": "2026-12-02T05:59:10+05:30",
+   "impressions_total": 1941,
+   "clicks_read_at": "2026-12-07T06:59:06+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4023,8 +4203,8 @@
    "followers_gained": 0,
    "engagement_rate_pct": 0.0,
    "custom_button_clicks": 0,
-   "impressions_total": 523,
-   "clicks_read_at": "2026-12-02T06:00:31+05:30",
+   "impressions_total": 529,
+   "clicks_read_at": "2026-12-07T07:00:07+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -4050,8 +4230,8 @@
    "followers_gained": 2,
    "engagement_rate_pct": 0.87,
    "custom_button_clicks": 8,
-   "impressions_total": 4526,
-   "clicks_read_at": "2026-12-02T06:01:52+05:30",
+   "impressions_total": 4551,
+   "clicks_read_at": "2026-12-07T07:01:08+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4077,8 +4257,8 @@
    "followers_gained": 0,
    "engagement_rate_pct": 2.75,
    "custom_button_clicks": 0,
-   "impressions_total": 610,
-   "clicks_read_at": "2026-12-02T06:02:41+05:30",
+   "impressions_total": 619,
+   "clicks_read_at": "2026-12-07T07:02:09+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4104,8 +4284,8 @@
    "followers_gained": 0,
    "engagement_rate_pct": 1.03,
    "custom_button_clicks": 1,
-   "impressions_total": 885,
-   "clicks_read_at": "2026-12-02T06:04:36+05:30",
+   "impressions_total": 897,
+   "clicks_read_at": "2026-12-07T07:04:26+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4131,8 +4311,8 @@
    "followers_gained": 0,
    "engagement_rate_pct": 0.4,
    "custom_button_clicks": 0,
-   "impressions_total": 1579,
-   "clicks_read_at": "2026-12-02T06:07:29+05:30",
+   "impressions_total": 1584,
+   "clicks_read_at": "2026-12-07T07:05:25+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4158,8 +4338,8 @@
    "followers_gained": 0,
    "engagement_rate_pct": 1.33,
    "custom_button_clicks": 0,
-   "impressions_total": 655,
-   "clicks_read_at": "2026-12-02T06:07:29+05:30",
+   "impressions_total": 658,
+   "clicks_read_at": "2026-12-07T07:06:25+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -4185,8 +4365,8 @@
    "followers_gained": 1,
    "engagement_rate_pct": 1.39,
    "custom_button_clicks": 4,
-   "impressions_total": 1945,
-   "clicks_read_at": "2026-12-02T06:08:52+05:30",
+   "impressions_total": 1946,
+   "clicks_read_at": "2026-12-07T07:07:24+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4212,8 +4392,8 @@
    "followers_gained": 0,
    "engagement_rate_pct": 2.02,
    "custom_button_clicks": 1,
-   "impressions_total": 687,
-   "clicks_read_at": "2026-12-02T06:10:12+05:30",
+   "impressions_total": 696,
+   "clicks_read_at": "2026-12-07T07:08:23+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -4239,8 +4419,8 @@
    "followers_gained": 0,
    "engagement_rate_pct": 1.26,
    "custom_button_clicks": 3,
-   "impressions_total": 1563,
-   "clicks_read_at": "2026-12-02T06:11:32+05:30",
+   "impressions_total": 1567,
+   "clicks_read_at": "2026-12-07T07:09:23+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4267,7 +4447,7 @@
    "engagement_rate_pct": 0.15,
    "custom_button_clicks": 2,
    "impressions_total": 15620,
-   "clicks_read_at": "2026-12-02T06:12:52+05:30",
+   "clicks_read_at": "2026-12-07T07:10:22+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4294,7 +4474,7 @@
    "engagement_rate_pct": 1.65,
    "custom_button_clicks": 0,
    "impressions_total": 620,
-   "clicks_read_at": "2026-12-02T06:14:12+05:30",
+   "clicks_read_at": "2026-12-07T07:11:21+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4320,8 +4500,8 @@
    "followers_gained": 0,
    "engagement_rate_pct": 2.41,
    "custom_button_clicks": 1,
-   "impressions_total": 471,
-   "clicks_read_at": "2026-12-02T06:16:48+05:30",
+   "impressions_total": 472,
+   "clicks_read_at": "2026-12-07T07:12:20+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -4347,8 +4527,8 @@
    "followers_gained": 5,
    "engagement_rate_pct": 2.48,
    "custom_button_clicks": 0,
-   "impressions_total": 3251,
-   "clicks_read_at": "2026-12-02T06:21:02+05:30",
+   "impressions_total": 3253,
+   "clicks_read_at": "2026-12-07T07:13:19+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4375,7 +4555,7 @@
    "engagement_rate_pct": 0.62,
    "custom_button_clicks": 1,
    "impressions_total": 2103,
-   "clicks_read_at": "2026-12-02T06:22:22+05:30",
+   "clicks_read_at": "2026-12-07T07:14:19+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4402,7 +4582,7 @@
    "engagement_rate_pct": 1.5,
    "custom_button_clicks": 0,
    "impressions_total": 667,
-   "clicks_read_at": "2026-12-02T06:23:43+05:30",
+   "clicks_read_at": "2026-12-07T07:15:18+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4428,8 +4608,8 @@
    "followers_gained": 0,
    "engagement_rate_pct": 3.98,
    "custom_button_clicks": 1,
-   "impressions_total": 2093,
-   "clicks_read_at": "2026-12-02T06:25:03+05:30",
+   "impressions_total": 2094,
+   "clicks_read_at": "2026-12-07T07:16:18+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4455,8 +4635,8 @@
    "followers_gained": 1,
    "engagement_rate_pct": 1.02,
    "custom_button_clicks": 0,
-   "impressions_total": 1865,
-   "clicks_read_at": "2026-12-02T06:26:23+05:30",
+   "impressions_total": 1871,
+   "clicks_read_at": "2026-12-07T07:17:17+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4483,7 +4663,7 @@
    "engagement_rate_pct": 0.77,
    "custom_button_clicks": 0,
    "impressions_total": 1175,
-   "clicks_read_at": "2026-12-02T06:27:43+05:30",
+   "clicks_read_at": "2026-12-07T07:18:16+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4510,7 +4690,7 @@
    "engagement_rate_pct": 0.7,
    "custom_button_clicks": 0,
    "impressions_total": 1435,
-   "clicks_read_at": "2026-12-02T06:29:03+05:30",
+   "clicks_read_at": "2026-12-07T07:19:16+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4537,7 +4717,7 @@
    "engagement_rate_pct": 0.58,
    "custom_button_clicks": 0,
    "impressions_total": 527,
-   "clicks_read_at": "2026-12-02T06:30:23+05:30",
+   "clicks_read_at": "2026-12-07T07:20:15+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -4564,7 +4744,7 @@
    "engagement_rate_pct": 1.38,
    "custom_button_clicks": 1,
    "impressions_total": 2105,
-   "clicks_read_at": "2026-12-02T06:31:43+05:30",
+   "clicks_read_at": "2026-12-07T07:21:15+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -4591,7 +4771,7 @@
    "engagement_rate_pct": 0.17,
    "custom_button_clicks": 2,
    "impressions_total": 9350,
-   "clicks_read_at": "2026-12-02T06:33:03+05:30",
+   "clicks_read_at": "2026-12-07T07:22:14+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4618,7 +4798,7 @@
    "engagement_rate_pct": 0.38,
    "custom_button_clicks": 4,
    "impressions_total": 3654,
-   "clicks_read_at": "2026-12-02T06:34:23+05:30",
+   "clicks_read_at": "2026-12-07T07:23:14+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4645,7 +4825,7 @@
    "engagement_rate_pct": 1.9,
    "custom_button_clicks": 0,
    "impressions_total": 631,
-   "clicks_read_at": "2026-12-02T06:35:43+05:30",
+   "clicks_read_at": "2026-12-07T07:24:13+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4672,7 +4852,7 @@
    "engagement_rate_pct": 0.58,
    "custom_button_clicks": 0,
    "impressions_total": 1739,
-   "clicks_read_at": "2026-12-02T06:37:03+05:30",
+   "clicks_read_at": "2026-12-07T07:25:13+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -4699,7 +4879,7 @@
    "engagement_rate_pct": 2.95,
    "custom_button_clicks": 0,
    "impressions_total": 443,
-   "clicks_read_at": "2026-12-02T06:38:23+05:30",
+   "clicks_read_at": "2026-12-07T07:26:12+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4726,7 +4906,7 @@
    "engagement_rate_pct": 2.5,
    "custom_button_clicks": 0,
    "impressions_total": 522,
-   "clicks_read_at": "2026-12-02T06:39:43+05:30",
+   "clicks_read_at": "2026-12-07T07:27:11+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4752,8 +4932,8 @@
    "followers_gained": 1,
    "engagement_rate_pct": 1.91,
    "custom_button_clicks": 0,
-   "impressions_total": 837,
-   "clicks_read_at": "2026-12-02T06:41:05+05:30",
+   "impressions_total": 838,
+   "clicks_read_at": "2026-12-07T07:28:10+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -4780,7 +4960,7 @@
    "engagement_rate_pct": 2.61,
    "custom_button_clicks": 1,
    "impressions_total": 574,
-   "clicks_read_at": "2026-12-02T06:42:25+05:30",
+   "clicks_read_at": "2026-12-07T07:29:09+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4807,7 +4987,7 @@
    "engagement_rate_pct": 1.41,
    "custom_button_clicks": 0,
    "impressions_total": 713,
-   "clicks_read_at": "2026-12-02T06:43:45+05:30",
+   "clicks_read_at": "2026-12-07T07:30:09+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4833,8 +5013,8 @@
    "followers_gained": 5,
    "engagement_rate_pct": 3.48,
    "custom_button_clicks": 25,
-   "impressions_total": 17058,
-   "clicks_read_at": "2026-12-02T06:45:06+05:30",
+   "impressions_total": 17065,
+   "clicks_read_at": "2026-12-07T07:31:08+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -4860,8 +5040,8 @@
    "followers_gained": 2,
    "engagement_rate_pct": 0.51,
    "custom_button_clicks": 2,
-   "impressions_total": 7980,
-   "clicks_read_at": "2026-12-02T06:46:50+05:30",
+   "impressions_total": 7981,
+   "clicks_read_at": "2026-12-07T07:32:08+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -4888,7 +5068,7 @@
    "engagement_rate_pct": 2.66,
    "custom_button_clicks": 0,
    "impressions_total": 607,
-   "clicks_read_at": "2026-12-02T06:52:56+05:30",
+   "clicks_read_at": "2026-12-07T07:33:07+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -4915,7 +5095,7 @@
    "engagement_rate_pct": 1.86,
    "custom_button_clicks": 1,
    "impressions_total": 1027,
-   "clicks_read_at": "2026-12-02T06:54:16+05:30",
+   "clicks_read_at": "2026-12-07T07:34:06+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4942,7 +5122,7 @@
    "engagement_rate_pct": 2.7,
    "custom_button_clicks": 1,
    "impressions_total": 454,
-   "clicks_read_at": "2026-12-02T06:55:37+05:30",
+   "clicks_read_at": "2026-12-07T07:35:06+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4969,7 +5149,7 @@
    "engagement_rate_pct": 2.08,
    "custom_button_clicks": 0,
    "impressions_total": 438,
-   "clicks_read_at": "2026-12-02T06:56:57+05:30",
+   "clicks_read_at": "2026-12-07T07:36:05+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -4996,7 +5176,7 @@
    "engagement_rate_pct": 2.69,
    "custom_button_clicks": 1,
    "impressions_total": 672,
-   "clicks_read_at": "2026-12-02T06:58:16+05:30",
+   "clicks_read_at": "2026-12-07T07:37:04+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -5023,7 +5203,7 @@
    "engagement_rate_pct": 3.47,
    "custom_button_clicks": 1,
    "impressions_total": 522,
-   "clicks_read_at": "2026-12-02T06:59:36+05:30",
+   "clicks_read_at": "2026-12-07T07:37:11+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -5050,7 +5230,7 @@
    "engagement_rate_pct": 3.32,
    "custom_button_clicks": 0,
    "impressions_total": 396,
-   "clicks_read_at": "2026-12-02T07:00:14+05:30",
+   "clicks_read_at": "2026-12-07T08:04:51+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -5077,7 +5257,7 @@
    "engagement_rate_pct": 3.15,
    "custom_button_clicks": 0,
    "impressions_total": 1022,
-   "clicks_read_at": "2026-12-02T07:01:40+05:30",
+   "clicks_read_at": "2026-12-07T08:05:50+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5104,7 +5284,7 @@
    "engagement_rate_pct": 2.21,
    "custom_button_clicks": 0,
    "impressions_total": 865,
-   "clicks_read_at": "2026-12-02T07:03:00+05:30",
+   "clicks_read_at": "2026-12-07T08:06:49+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -5131,7 +5311,7 @@
    "engagement_rate_pct": 2.46,
    "custom_button_clicks": 1,
    "impressions_total": 819,
-   "clicks_read_at": "2026-12-02T07:04:20+05:30",
+   "clicks_read_at": "2026-12-07T08:07:49+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -5158,7 +5338,7 @@
    "engagement_rate_pct": 3.48,
    "custom_button_clicks": 0,
    "impressions_total": 521,
-   "clicks_read_at": "2026-12-02T07:05:39+05:30",
+   "clicks_read_at": "2026-12-07T08:08:48+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -5185,7 +5365,7 @@
    "engagement_rate_pct": 1.9,
    "custom_button_clicks": 1,
    "impressions_total": 950,
-   "clicks_read_at": "2026-12-02T07:06:59+05:30",
+   "clicks_read_at": "2026-12-07T08:09:48+05:30",
    "created_by": "Creator Chart"
   },
   {
@@ -5212,7 +5392,7 @@
    "engagement_rate_pct": 3.66,
    "custom_button_clicks": 1,
    "impressions_total": 605,
-   "clicks_read_at": "2026-12-02T07:08:20+05:30",
+   "clicks_read_at": "2026-12-07T08:10:47+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5238,8 +5418,8 @@
    "followers_gained": 6,
    "engagement_rate_pct": 0.26,
    "custom_button_clicks": 6,
-   "impressions_total": 10349,
-   "clicks_read_at": "2026-12-02T07:09:40+05:30",
+   "impressions_total": 10350,
+   "clicks_read_at": "2026-12-07T08:11:46+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5266,7 +5446,7 @@
    "engagement_rate_pct": 0.19,
    "custom_button_clicks": 5,
    "impressions_total": 2710,
-   "clicks_read_at": "2026-12-02T07:11:00+05:30",
+   "clicks_read_at": "2026-12-07T08:12:46+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5293,7 +5473,7 @@
    "engagement_rate_pct": 1.11,
    "custom_button_clicks": 0,
    "impressions_total": 463,
-   "clicks_read_at": "2026-12-02T07:12:19+05:30",
+   "clicks_read_at": "2026-12-07T08:13:45+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5319,8 +5499,8 @@
    "followers_gained": 0,
    "engagement_rate_pct": 0.77,
    "custom_button_clicks": 2,
-   "impressions_total": 3564,
-   "clicks_read_at": "2026-12-02T07:13:40+05:30",
+   "impressions_total": 3587,
+   "clicks_read_at": "2026-12-07T08:14:45+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5347,7 +5527,7 @@
    "engagement_rate_pct": 1.73,
    "custom_button_clicks": 2,
    "impressions_total": 1111,
-   "clicks_read_at": "2026-12-02T07:14:59+05:30",
+   "clicks_read_at": "2026-12-07T08:15:44+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5374,7 +5554,7 @@
    "engagement_rate_pct": 0.0,
    "custom_button_clicks": 0,
    "impressions_total": 264,
-   "clicks_read_at": "2026-12-02T07:16:19+05:30",
+   "clicks_read_at": "2026-12-07T08:16:44+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5401,7 +5581,7 @@
    "engagement_rate_pct": 3.58,
    "custom_button_clicks": 0,
    "impressions_total": 340,
-   "clicks_read_at": "2026-12-02T07:18:03+05:30",
+   "clicks_read_at": "2026-12-07T08:17:43+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5428,7 +5608,7 @@
    "engagement_rate_pct": 1.01,
    "custom_button_clicks": 1,
    "impressions_total": 803,
-   "clicks_read_at": "2026-12-02T07:21:49+05:30",
+   "clicks_read_at": "2026-12-07T08:18:43+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5455,7 +5635,7 @@
    "engagement_rate_pct": 2.08,
    "custom_button_clicks": 5,
    "impressions_total": 1737,
-   "clicks_read_at": "2026-12-02T07:22:49+05:30",
+   "clicks_read_at": "2026-12-07T08:19:42+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5482,7 +5662,7 @@
    "engagement_rate_pct": 2.34,
    "custom_button_clicks": 0,
    "impressions_total": 1767,
-   "clicks_read_at": "2026-12-02T07:23:48+05:30",
+   "clicks_read_at": "2026-12-07T08:20:42+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5509,7 +5689,7 @@
    "engagement_rate_pct": 1.49,
    "custom_button_clicks": 1,
    "impressions_total": 1619,
-   "clicks_read_at": "2026-12-02T07:24:48+05:30",
+   "clicks_read_at": "2026-12-07T08:21:41+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5536,7 +5716,7 @@
    "engagement_rate_pct": 1.81,
    "custom_button_clicks": 0,
    "impressions_total": 502,
-   "clicks_read_at": "2026-12-02T07:25:47+05:30",
+   "clicks_read_at": "2026-12-07T08:22:41+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5562,8 +5742,8 @@
    "followers_gained": 3,
    "engagement_rate_pct": 4.34,
    "custom_button_clicks": 2,
-   "impressions_total": 1591,
-   "clicks_read_at": "2026-12-02T07:26:47+05:30",
+   "impressions_total": 1596,
+   "clicks_read_at": "2026-12-07T08:23:40+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5590,7 +5770,7 @@
    "engagement_rate_pct": 4.16,
    "custom_button_clicks": 0,
    "impressions_total": 364,
-   "clicks_read_at": "2026-12-02T07:27:46+05:30",
+   "clicks_read_at": "2026-12-07T08:24:40+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5617,7 +5797,7 @@
    "engagement_rate_pct": 1.22,
    "custom_button_clicks": 6,
    "impressions_total": 2228,
-   "clicks_read_at": "2026-12-02T07:28:46+05:30",
+   "clicks_read_at": "2026-12-07T08:25:40+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5643,8 +5823,8 @@
    "followers_gained": 2,
    "engagement_rate_pct": 2.54,
    "custom_button_clicks": 4,
-   "impressions_total": 1974,
-   "clicks_read_at": "2026-12-02T07:29:45+05:30",
+   "impressions_total": 1977,
+   "clicks_read_at": "2026-12-07T08:26:39+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5671,7 +5851,7 @@
    "engagement_rate_pct": 0.83,
    "custom_button_clicks": 2,
    "impressions_total": 1855,
-   "clicks_read_at": "2026-12-02T07:30:45+05:30",
+   "clicks_read_at": "2026-12-07T08:27:38+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5698,7 +5878,7 @@
    "engagement_rate_pct": 1.16,
    "custom_button_clicks": 0,
    "impressions_total": 2416,
-   "clicks_read_at": "2026-12-02T07:31:45+05:30",
+   "clicks_read_at": "2026-12-07T08:28:38+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5724,8 +5904,8 @@
    "followers_gained": 0,
    "engagement_rate_pct": 1.68,
    "custom_button_clicks": 0,
-   "impressions_total": 835,
-   "clicks_read_at": "2026-12-02T07:32:45+05:30",
+   "impressions_total": 837,
+   "clicks_read_at": "2026-12-07T08:29:37+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5751,8 +5931,8 @@
    "followers_gained": 0,
    "engagement_rate_pct": 1.86,
    "custom_button_clicks": 0,
-   "impressions_total": 603,
-   "clicks_read_at": "2026-12-02T07:33:45+05:30",
+   "impressions_total": 604,
+   "clicks_read_at": "2026-12-07T08:30:37+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5779,7 +5959,7 @@
    "engagement_rate_pct": 1.94,
    "custom_button_clicks": 2,
    "impressions_total": 629,
-   "clicks_read_at": "2026-12-02T07:34:44+05:30",
+   "clicks_read_at": "2026-12-07T08:31:36+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5806,7 +5986,7 @@
    "engagement_rate_pct": 0.86,
    "custom_button_clicks": 0,
    "impressions_total": 1173,
-   "clicks_read_at": "2026-12-02T07:35:44+05:30",
+   "clicks_read_at": "2026-12-07T08:32:36+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5833,7 +6013,7 @@
    "engagement_rate_pct": 1.18,
    "custom_button_clicks": 0,
    "impressions_total": 1210,
-   "clicks_read_at": "2026-12-02T07:36:44+05:30",
+   "clicks_read_at": "2026-12-07T08:33:35+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5859,8 +6039,8 @@
    "followers_gained": 0,
    "engagement_rate_pct": 1.38,
    "custom_button_clicks": 0,
-   "impressions_total": 1021,
-   "clicks_read_at": "2026-12-02T07:37:43+05:30",
+   "impressions_total": 1022,
+   "clicks_read_at": "2026-12-07T08:34:35+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5887,7 +6067,7 @@
    "engagement_rate_pct": 2.57,
    "custom_button_clicks": 1,
    "impressions_total": 2276,
-   "clicks_read_at": "2026-12-02T07:38:43+05:30",
+   "clicks_read_at": "2026-12-07T08:35:35+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5914,7 +6094,7 @@
    "engagement_rate_pct": 1.72,
    "custom_button_clicks": 2,
    "impressions_total": 524,
-   "clicks_read_at": "2026-12-02T07:39:43+05:30",
+   "clicks_read_at": "2026-12-07T08:36:34+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5941,7 +6121,7 @@
    "engagement_rate_pct": 2.42,
    "custom_button_clicks": 2,
    "impressions_total": 456,
-   "clicks_read_at": "2026-12-02T07:40:43+05:30",
+   "clicks_read_at": "2026-12-07T08:37:33+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5968,7 +6148,7 @@
    "engagement_rate_pct": 0.39,
    "custom_button_clicks": 1,
    "impressions_total": 2294,
-   "clicks_read_at": "2026-12-02T07:41:42+05:30",
+   "clicks_read_at": "2026-12-07T08:38:33+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -5995,7 +6175,7 @@
    "engagement_rate_pct": 0.69,
    "custom_button_clicks": 0,
    "impressions_total": 1155,
-   "clicks_read_at": "2026-12-02T07:42:42+05:30",
+   "clicks_read_at": "2026-12-07T08:39:33+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -6021,8 +6201,8 @@
    "followers_gained": 0,
    "engagement_rate_pct": 0.91,
    "custom_button_clicks": 1,
-   "impressions_total": 988,
-   "clicks_read_at": "2026-12-02T07:43:41+05:30",
+   "impressions_total": 990,
+   "clicks_read_at": "2026-12-07T08:40:32+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -6049,7 +6229,7 @@
    "engagement_rate_pct": 1.66,
    "custom_button_clicks": 0,
    "impressions_total": 909,
-   "clicks_read_at": "2026-12-02T07:44:41+05:30",
+   "clicks_read_at": "2026-12-07T08:41:32+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -6076,7 +6256,7 @@
    "engagement_rate_pct": 2.67,
    "custom_button_clicks": 5,
    "impressions_total": 1647,
-   "clicks_read_at": "2026-12-02T07:45:41+05:30",
+   "clicks_read_at": "2026-12-07T08:42:31+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -6103,7 +6283,7 @@
    "engagement_rate_pct": 0.66,
    "custom_button_clicks": 7,
    "impressions_total": 5418,
-   "clicks_read_at": "2026-12-02T07:46:45+05:30",
+   "clicks_read_at": "2026-12-07T08:43:31+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -6130,7 +6310,7 @@
    "engagement_rate_pct": 1.49,
    "custom_button_clicks": 0,
    "impressions_total": 675,
-   "clicks_read_at": "2026-12-02T07:47:45+05:30",
+   "clicks_read_at": "2026-12-07T08:44:31+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -6157,7 +6337,7 @@
    "engagement_rate_pct": 1.44,
    "custom_button_clicks": 2,
    "impressions_total": 979,
-   "clicks_read_at": "2026-12-02T07:48:45+05:30",
+   "clicks_read_at": "2026-12-07T08:45:30+05:30",
    "created_by": "Peaceful-Loans"
   },
   {
@@ -6184,7 +6364,7 @@
    "engagement_rate_pct": 0.87,
    "custom_button_clicks": 3,
    "impressions_total": 1262,
-   "clicks_read_at": "2026-12-02T07:49:21+05:30",
+   "clicks_read_at": "2026-12-07T08:45:34+05:30",
    "created_by": "Peaceful-Loans"
   }
  ],
@@ -14046,8 +14226,38 @@
   "note": "Execution inputs read from LinkedIn: comments by Mangesh on other people's posts (top-level, times from LinkedIn's IDs), connection requests, posts by tag. Counts only, no names.",
   "comments": [
    {
+    "t": "2026-10-26T19:25:51+05:30",
+    "post_t": "2026-10-26T14:55:07+05:30",
+    "views": 256
+   },
+   {
+    "t": "2026-10-27T13:49:00+05:30",
+    "post_t": "2026-10-27T13:03:01+05:30",
+    "views": 167
+   },
+   {
+    "t": "2026-10-28T00:58:56+05:30",
+    "post_t": "2026-10-27T19:52:29+05:30",
+    "views": 87
+   },
+   {
+    "t": "2026-10-28T09:14:32+05:30",
+    "post_t": "2026-10-23T12:31:32+05:30",
+    "views": null
+   },
+   {
+    "t": "2026-10-28T09:52:06+05:30",
+    "post_t": "2026-10-27T17:42:56+05:30",
+    "views": 72
+   },
+   {
     "t": "2026-11-09T14:53:00+05:30",
     "post_t": "2026-11-09T10:55:00+05:30",
+    "views": 496
+   },
+   {
+    "t": "2026-11-09T14:53:41+05:30",
+    "post_t": "2026-11-09T10:55:06+05:30",
     "views": 496
    },
    {
@@ -14056,8 +14266,18 @@
     "views": 515
    },
    {
+    "t": "2026-11-10T12:54:50+05:30",
+    "post_t": "2026-11-10T12:06:08+05:30",
+    "views": 517
+   },
+   {
     "t": "2026-11-10T13:49:00+05:30",
     "post_t": "2026-11-02T14:48:00+05:30",
+    "views": 26
+   },
+   {
+    "t": "2026-11-10T13:49:16+05:30",
+    "post_t": "2026-11-02T14:48:35+05:30",
     "views": 26
    },
    {
@@ -14066,8 +14286,18 @@
     "views": 23
    },
    {
+    "t": "2026-11-11T15:16:18+05:30",
+    "post_t": "2026-11-03T16:56:25+05:30",
+    "views": 23
+   },
+   {
     "t": "2026-11-12T13:56:00+05:30",
     "post_t": "2026-11-02T19:15:00+05:30",
+    "views": 5
+   },
+   {
+    "t": "2026-11-12T13:56:51+05:30",
+    "post_t": "2026-11-02T19:15:55+05:30",
     "views": 5
    },
    {
@@ -14076,9 +14306,14 @@
     "views": 5
    },
    {
+    "t": "2026-11-13T15:22:46+05:30",
+    "post_t": "2026-11-02T15:24:10+05:30",
+    "views": 5
+   },
+   {
     "t": "2026-11-16T04:16:52+05:30",
     "post_t": "2026-11-15T08:25:01+05:30",
-    "views": 59
+    "views": 60
    },
    {
     "t": "2026-11-16T04:25:43+05:30",
@@ -14123,12 +14358,12 @@
    {
     "t": "2026-11-19T19:30:57+05:30",
     "post_t": "2026-11-19T15:18:10+05:30",
-    "views": 597
+    "views": 598
    },
    {
     "t": "2026-11-19T21:10:00+05:30",
     "post_t": "2026-11-19T19:00:50+05:30",
-    "views": 1034
+    "views": 1035
    },
    {
     "t": "2026-11-20T12:44:19+05:30",
@@ -14158,7 +14393,7 @@
    {
     "t": "2026-11-23T00:42:10+05:30",
     "post_t": "2026-11-22T16:29:35+05:30",
-    "views": 1437
+    "views": 1443
    },
    {
     "t": "2026-11-23T10:50:18+05:30",
@@ -14168,7 +14403,7 @@
    {
     "t": "2026-11-23T16:10:58+05:30",
     "post_t": "2026-11-16T16:23:48+05:30",
-    "views": 153
+    "views": 154
    },
    {
     "t": "2026-11-24T07:35:01+05:30",
@@ -14193,7 +14428,7 @@
    {
     "t": "2026-11-25T21:30:07+05:30",
     "post_t": "2026-11-25T19:29:16+05:30",
-    "views": 519
+    "views": 521
    },
    {
     "t": "2026-11-26T16:36:57+05:30",
@@ -14228,12 +14463,12 @@
    {
     "t": "2026-11-30T18:12:28+05:30",
     "post_t": "2026-11-19T22:52:29+05:30",
-    "views": 38
+    "views": 40
    },
    {
     "t": "2026-12-01T12:57:47+05:30",
     "post_t": "2026-11-19T08:00:25+05:30",
-    "views": 18
+    "views": 19
    },
    {
     "t": "2026-12-01T12:58:21+05:30",
@@ -14258,17 +14493,17 @@
    {
     "t": "2026-12-02T16:24:52+05:30",
     "post_t": "2026-12-02T07:07:49+05:30",
-    "views": 29
+    "views": 30
    },
    {
     "t": "2026-12-02T16:34:40+05:30",
     "post_t": "2026-12-01T15:41:27+05:30",
-    "views": 15
+    "views": 17
    },
    {
     "t": "2026-12-03T16:08:35+05:30",
     "post_t": "2026-12-02T10:29:46+05:30",
-    "views": 95
+    "views": 97
    },
    {
     "t": "2026-12-03T16:10:05+05:30",
@@ -14283,12 +14518,12 @@
    {
     "t": "2026-12-04T07:11:38+05:30",
     "post_t": "2026-12-03T21:23:22+05:30",
-    "views": 492
+    "views": 496
    },
    {
     "t": "2026-12-04T17:20:08+05:30",
     "post_t": "2026-12-04T08:57:44+05:30",
-    "views": 357
+    "views": 358
    },
    {
     "t": "2026-12-04T17:22:44+05:30",
@@ -14308,7 +14543,7 @@
    {
     "t": "2026-12-06T09:12:11+05:30",
     "post_t": "2026-12-05T10:05:25+05:30",
-    "views": 121
+    "views": 124
    }
   ],
   "invites": {
@@ -14342,14 +14577,15 @@
    "exact_through": "2026-12-01T00:46 (export time, US Pacific)",
    "source": "LinkedIn data export of 2 Dec 2026 (Invitations + Connections). Weeks use export dates (US Pacific), so a few invites near a week's edge may sit a day off.",
    "pending": {
-    "captured_at": "2026-12-07T06:26:20+05:30",
-    "total": 452,
+    "captured_at": "2026-12-07T08:51:48+05:30",
+    "total": 451,
     "by_week": {
-     "2026-11-30": 101
+     "2026-11-30": 100,
+     "2026-11-23": 10
     }
    }
   },
-  "comments_read_at": "2026-12-07T06:24:53+05:30",
+  "comments_read_at": "2026-12-07T08:50:33+05:30",
   "targets": {
    "month": "2026-12",
    "unit": "clicks a week on Creator Chart posts",
