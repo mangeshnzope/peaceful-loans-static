@@ -548,7 +548,7 @@ var creator_chart_dashboard_data_default = {
       "Media mention / PR"
     ],
     notes: "TG impressions = impressions from viewers whose LinkedIn seniority is in tg_definition. TG share = % of all views from TG. Every grain comes from its own LinkedIn export. No total impressions are included by design.",
-    refreshed_at: "2026-12-07T08:53:28+05:30"
+    refreshed_at: "2026-12-07T09:21:33+05:30"
   },
   daily: [
     {
@@ -4399,7 +4399,8 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 2.01,
       custom_button_clicks: 0,
       impressions_total: 349,
-      clicks_read_at: "2026-12-07T06:46:49+05:30"
+      clicks_read_at: "2026-12-07T06:46:49+05:30",
+      created_by: "Peaceful-Loans"
     },
     {
       post_id: "7534841682169643008",
@@ -4425,7 +4426,8 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 0.4,
       custom_button_clicks: 0,
       impressions_total: 4042,
-      clicks_read_at: "2026-12-07T06:48:52+05:30"
+      clicks_read_at: "2026-12-07T06:48:52+05:30",
+      created_by: "Creator Chart"
     },
     {
       post_id: "7534540902531522561",
@@ -4451,7 +4453,8 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 0.73,
       custom_button_clicks: 0,
       impressions_total: 1367,
-      clicks_read_at: "2026-12-07T06:49:54+05:30"
+      clicks_read_at: "2026-12-07T06:49:54+05:30",
+      created_by: "Creator Chart"
     },
     {
       post_id: "7534123214948544512",
@@ -4477,7 +4480,8 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 0.8,
       custom_button_clicks: 6,
       impressions_total: 5374,
-      clicks_read_at: "2026-12-07T06:50:55+05:30"
+      clicks_read_at: "2026-12-07T06:50:55+05:30",
+      created_by: "Creator Chart"
     },
     {
       post_id: "7533382526405562368",
