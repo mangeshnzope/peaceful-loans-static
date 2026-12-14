@@ -5,6 +5,12 @@
    "family": "image",
    "key": "image:Real image>AI-generated image",
    "hash": "d72d2168fc"
+  },
+  {
+   "week_start": "2026-12-07",
+   "family": "owner",
+   "key": "owner",
+   "hash": "f549099c43"
   }
  ]
 }
