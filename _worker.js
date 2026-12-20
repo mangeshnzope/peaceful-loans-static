@@ -515,9 +515,9 @@ This page has moved to an external location.
 // creator-chart/data/creator_chart_dashboard_data.json
 var creator_chart_dashboard_data_default = {
   meta: {
-    built: "14 Dec 2026",
+    built: "20 Dec 2026",
     data_from: "2026-01-01",
-    data_to: "2026-12-13",
+    data_to: "2026-12-20",
     tg_definition: [
       "Manager",
       "Director",
@@ -548,7 +548,7 @@ var creator_chart_dashboard_data_default = {
       "Media mention / PR"
     ],
     notes: "TG impressions = impressions from viewers whose LinkedIn seniority is in tg_definition. TG share = % of all views from TG. Every grain comes from its own LinkedIn export. No total impressions are included by design.",
-    refreshed_at: "2026-12-14T10:16:33+05:30"
+    refreshed_at: "2026-12-20T06:14:19+05:30"
   },
   daily: [
     {
@@ -3701,6 +3701,66 @@ var creator_chart_dashboard_data_default = {
       engagements: 1,
       new_followers: 23,
       posts_published: 0
+    },
+    {
+      date: "2026-12-14",
+      impressions_total: 392,
+      tg_impressions: 110,
+      tg_share_pct: 28,
+      tg_may_be_higher: true,
+      engagements: 3,
+      new_followers: 23,
+      posts_published: 0
+    },
+    {
+      date: "2026-12-15",
+      impressions_total: 1194,
+      tg_impressions: 525,
+      tg_share_pct: 44,
+      tg_may_be_higher: false,
+      engagements: 12,
+      new_followers: 35,
+      posts_published: 0
+    },
+    {
+      date: "2026-12-16",
+      impressions_total: 253,
+      tg_impressions: 104,
+      tg_share_pct: 41,
+      tg_may_be_higher: true,
+      engagements: 0,
+      new_followers: 18,
+      posts_published: 0
+    },
+    {
+      date: "2026-12-17",
+      impressions_total: 854,
+      tg_impressions: 444,
+      tg_share_pct: 52,
+      tg_may_be_higher: false,
+      engagements: 25,
+      new_followers: 31,
+      posts_published: 1
+    },
+    {
+      date: "2026-12-18",
+      impressions_total: 425,
+      tg_impressions: 191,
+      tg_share_pct: 45,
+      tg_may_be_higher: true,
+      engagements: 18,
+      new_followers: 24,
+      posts_published: 1
+    },
+    {
+      date: "2026-12-19",
+      impressions_total: 441,
+      tg_impressions: 194,
+      tg_share_pct: 44,
+      tg_may_be_higher: true,
+      engagements: 10,
+      new_followers: 6,
+      posts_published: 1
     }
   ],
   weekly: [
@@ -4307,6 +4367,19 @@ var creator_chart_dashboard_data_default = {
       posts_published: 3,
       tg_people_reached_est: 981,
       tg_frequency_est: 2.17
+    },
+    {
+      week_start: "2026-12-14",
+      week_end: "2026-12-20",
+      impressions_total: 3565,
+      tg_impressions: 1569,
+      tg_share_pct: 44,
+      tg_may_be_higher: false,
+      engagements: 68,
+      new_followers: 137,
+      posts_published: 3,
+      tg_people_reached_est: 665,
+      tg_frequency_est: 2.36
     }
   ],
   monthly: [
@@ -4445,19 +4518,123 @@ var creator_chart_dashboard_data_default = {
     },
     {
       month_start: "2026-12-01",
-      month_end: "2026-12-13",
-      impressions_total: 21931,
-      tg_impressions: 9430,
+      month_end: "2026-12-20",
+      impressions_total: 25497,
+      tg_impressions: 10964,
       tg_share_pct: 43,
       tg_may_be_higher: false,
-      engagements: 188,
-      new_followers: 232,
-      posts_published: 8,
-      tg_people_reached_est: 4574,
-      tg_frequency_est: 2.06
+      engagements: 256,
+      new_followers: 369,
+      posts_published: 13,
+      tg_people_reached_est: 4939,
+      tg_frequency_est: 2.22
     }
   ],
   posts: [
+    {
+      post_id: "7539289727175143424",
+      published: "2026-12-19",
+      weekday: "Sat",
+      time: "",
+      title: "There are three ways to build wealth faste",
+      url: "https://www.linkedin.com/posts/mangeshzope_there-are-three-ways-to-build-wealth-faster-share-7539289727175143424-Oy2g",
+      type: "Opinion & life lessons",
+      auto_type: "Opinion & life lessons",
+      image_type: "Real image",
+      auto_image_type: "Real image",
+      format: "Media (ugcPost)",
+      creator_chart_era: true,
+      tg_impressions_lifetime: null,
+      tg_share_pct: null,
+      out_of_network_pct: 30,
+      in_network_pct: 70,
+      engagements: 6,
+      comments: 0,
+      reposts: 0,
+      followers_gained: 0,
+      engagement_rate_pct: 2.13,
+      custom_button_clicks: 0,
+      impressions_total: 283,
+      clicks_read_at: "2026-12-20T06:11:26+05:30"
+    },
+    {
+      post_id: "7539288733901185024",
+      published: "2026-12-18",
+      weekday: "Fri",
+      time: "",
+      title: "This months headlines suggest the housing",
+      url: "https://www.linkedin.com/posts/mangeshzope_this-months-headlines-suggest-the-housing-share-7539288733901185024-NAg1",
+      type: "Bank & industry critique",
+      auto_type: "Bank & industry critique",
+      image_type: "No image",
+      auto_image_type: "No image",
+      format: "Media (ugcPost)",
+      creator_chart_era: true,
+      tg_impressions_lifetime: null,
+      tg_share_pct: null,
+      out_of_network_pct: 41,
+      in_network_pct: 59,
+      engagements: 14,
+      comments: 2,
+      reposts: 0,
+      followers_gained: 0,
+      engagement_rate_pct: 6.14,
+      custom_button_clicks: 0,
+      impressions_total: 228,
+      clicks_read_at: "2026-12-20T06:11:26+05:30"
+    },
+    {
+      post_id: "7539216519180804096",
+      published: "2026-12-17",
+      weekday: "Thu",
+      time: "",
+      title: "Income salaried vs self employed borrower",
+      url: "https://www.linkedin.com/posts/mangeshzope_income-salaried-vs-self-employed-borrower-share-7539216519180804096-DtnQ",
+      type: "Home-loan explainer",
+      auto_type: "Home-loan explainer",
+      image_type: "No image",
+      auto_image_type: "No image",
+      format: "Media (ugcPost)",
+      creator_chart_era: true,
+      tg_impressions_lifetime: null,
+      tg_share_pct: null,
+      out_of_network_pct: 42,
+      in_network_pct: 58,
+      engagements: 26,
+      comments: 5,
+      reposts: 0,
+      followers_gained: 1,
+      engagement_rate_pct: 2.72,
+      custom_button_clicks: 1,
+      impressions_total: 955,
+      clicks_read_at: "2026-12-20T06:11:26+05:30"
+    },
+    {
+      post_id: "7538460220763582464",
+      published: "2026-12-15",
+      weekday: "Tue",
+      time: "",
+      title: "Mr dont antagonize the person youre workin",
+      url: "https://www.linkedin.com/posts/mangeshzope_mr-dont-antagonize-the-person-youre-working-with-share-7538460220763582464-Csz4",
+      type: "Client story",
+      auto_type: "Client story",
+      image_type: "No image",
+      auto_image_type: "No image",
+      format: "Text/share",
+      creator_chart_era: true,
+      tg_impressions_lifetime: null,
+      tg_share_pct: null,
+      out_of_network_pct: null,
+      in_network_pct: null,
+      engagements: 12,
+      comments: 0,
+      reposts: 0,
+      followers_gained: 0,
+      engagement_rate_pct: 1.06,
+      custom_button_clicks: 1,
+      impressions_total: 1128,
+      clicks_read_at: "2026-12-20T06:13:22+05:30"
+    },
     {
       post_id: "7537378921932136448",
       published: "2026-12-12",
