@@ -548,7 +548,7 @@ var creator_chart_dashboard_data_default = {
       "Media mention / PR"
     ],
     notes: "TG impressions = impressions from viewers whose LinkedIn seniority is in tg_definition. TG share = % of all views from TG. Every grain comes from its own LinkedIn export. No total impressions are included by design.",
-    refreshed_at: "2026-12-20T06:14:19+05:30"
+    refreshed_at: "2026-12-20T06:31:36+05:30"
   },
   daily: [
     {
@@ -4555,7 +4555,8 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 2.13,
       custom_button_clicks: 0,
       impressions_total: 283,
-      clicks_read_at: "2026-12-20T06:11:26+05:30"
+      clicks_read_at: "2026-12-20T06:11:26+05:30",
+      created_by: "Creator Chart"
     },
     {
       post_id: "7539288733901185024",
@@ -4581,7 +4582,8 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 6.14,
       custom_button_clicks: 0,
       impressions_total: 228,
-      clicks_read_at: "2026-12-20T06:11:26+05:30"
+      clicks_read_at: "2026-12-20T06:11:26+05:30",
+      created_by: "Creator Chart"
     },
     {
       post_id: "7539216519180804096",
@@ -4607,7 +4609,8 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 2.72,
       custom_button_clicks: 1,
       impressions_total: 955,
-      clicks_read_at: "2026-12-20T06:11:26+05:30"
+      clicks_read_at: "2026-12-20T06:11:26+05:30",
+      created_by: "Creator Chart"
     },
     {
       post_id: "7538460220763582464",
@@ -4633,7 +4636,8 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 1.06,
       custom_button_clicks: 1,
       impressions_total: 1128,
-      clicks_read_at: "2026-12-20T06:13:22+05:30"
+      clicks_read_at: "2026-12-20T06:13:22+05:30",
+      created_by: "Creator Chart"
     },
     {
       post_id: "7537378921932136448",
@@ -4659,7 +4663,8 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 1.16,
       custom_button_clicks: 0,
       impressions_total: 605,
-      clicks_read_at: "2026-12-14T06:01:13+05:30"
+      clicks_read_at: "2026-12-14T06:01:13+05:30",
+      created_by: "Creator Chart"
     },
     {
       post_id: "7537024183394779136",
@@ -4685,7 +4690,8 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 3.02,
       custom_button_clicks: 0,
       impressions_total: 365,
-      clicks_read_at: "2026-12-14T06:01:13+05:30"
+      clicks_read_at: "2026-12-14T06:01:13+05:30",
+      created_by: "Creator Chart"
     },
     {
       post_id: "7536642946851577856",
@@ -4711,7 +4717,8 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 0.9,
       custom_button_clicks: 0,
       impressions_total: 997,
-      clicks_read_at: "2026-12-14T06:01:13+05:30"
+      clicks_read_at: "2026-12-14T06:01:13+05:30",
+      created_by: "Creator Chart"
     },
     {
       post_id: "7536303679449128960",
@@ -4737,7 +4744,8 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 1.23,
       custom_button_clicks: 0,
       impressions_total: 973,
-      clicks_read_at: "2026-12-14T06:01:13+05:30"
+      clicks_read_at: "2026-12-14T06:01:13+05:30",
+      created_by: "Creator Chart"
     },
     {
       post_id: "7535591814955868161",
@@ -4763,7 +4771,8 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 4.45,
       custom_button_clicks: 0,
       impressions_total: 292,
-      clicks_read_at: "2026-12-14T06:01:13+05:30"
+      clicks_read_at: "2026-12-14T06:01:13+05:30",
+      created_by: "Creator Chart"
     },
     {
       post_id: "7535184881845366784",
