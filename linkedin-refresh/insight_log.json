@@ -11,6 +11,12 @@
    "family": "owner",
    "key": "owner",
    "hash": "f549099c43"
+  },
+  {
+   "week_start": "2026-12-14",
+   "family": "hit",
+   "key": "hit",
+   "hash": "9f1a54a1af"
   }
  ]
 }
