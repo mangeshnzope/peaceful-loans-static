@@ -515,7 +515,7 @@ This page has moved to an external location.
 // creator-chart/data/creator_chart_dashboard_data.json
 var creator_chart_dashboard_data_default = {
   meta: {
-    built: "20 Dec 2026",
+    built: "21 Dec 2026",
     data_from: "2026-01-01",
     data_to: "2026-12-20",
     tg_definition: [
@@ -548,7 +548,7 @@ var creator_chart_dashboard_data_default = {
       "Media mention / PR"
     ],
     notes: "TG impressions = impressions from viewers whose LinkedIn seniority is in tg_definition. TG share = % of all views from TG. Every grain comes from its own LinkedIn export. No total impressions are included by design.",
-    refreshed_at: "2026-12-20T06:31:36+05:30"
+    refreshed_at: "2026-12-21T14:03:32+05:30"
   },
   daily: [
     {
@@ -3720,7 +3720,7 @@ var creator_chart_dashboard_data_default = {
       tg_may_be_higher: false,
       engagements: 12,
       new_followers: 35,
-      posts_published: 0
+      posts_published: 1
     },
     {
       date: "2026-12-16",
@@ -3761,6 +3761,16 @@ var creator_chart_dashboard_data_default = {
       engagements: 10,
       new_followers: 6,
       posts_published: 1
+    },
+    {
+      date: "2026-12-20",
+      impressions_total: 157,
+      tg_impressions: 25,
+      tg_share_pct: 16,
+      tg_may_be_higher: true,
+      engagements: 2,
+      new_followers: 5,
+      posts_published: 0
     }
   ],
   weekly: [
@@ -4371,15 +4381,15 @@ var creator_chart_dashboard_data_default = {
     {
       week_start: "2026-12-14",
       week_end: "2026-12-20",
-      impressions_total: 3565,
-      tg_impressions: 1569,
+      impressions_total: 3716,
+      tg_impressions: 1635,
       tg_share_pct: 44,
       tg_may_be_higher: false,
-      engagements: 68,
-      new_followers: 137,
-      posts_published: 3,
-      tg_people_reached_est: 665,
-      tg_frequency_est: 2.36
+      engagements: 70,
+      new_followers: 142,
+      posts_published: 4,
+      tg_people_reached_est: 686,
+      tg_frequency_est: 2.38
     }
   ],
   monthly: [
@@ -4519,15 +4529,15 @@ var creator_chart_dashboard_data_default = {
     {
       month_start: "2026-12-01",
       month_end: "2026-12-20",
-      impressions_total: 25497,
-      tg_impressions: 10964,
+      impressions_total: 25647,
+      tg_impressions: 11028,
       tg_share_pct: 43,
       tg_may_be_higher: false,
-      engagements: 256,
-      new_followers: 369,
-      posts_published: 13,
-      tg_people_reached_est: 4939,
-      tg_frequency_est: 2.22
+      engagements: 258,
+      new_followers: 374,
+      posts_published: 14,
+      tg_people_reached_est: 4952,
+      tg_frequency_est: 2.23
     }
   ],
   posts: [
@@ -4554,8 +4564,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.13,
       custom_button_clicks: 0,
-      impressions_total: 283,
-      clicks_read_at: "2026-12-20T06:11:26+05:30",
+      impressions_total: 330,
+      clicks_read_at: "2026-12-21T08:32:25+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -4581,8 +4591,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 6.14,
       custom_button_clicks: 0,
-      impressions_total: 228,
-      clicks_read_at: "2026-12-20T06:11:26+05:30",
+      impressions_total: 247,
+      clicks_read_at: "2026-12-21T08:32:25+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -4608,8 +4618,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 2.72,
       custom_button_clicks: 1,
-      impressions_total: 955,
-      clicks_read_at: "2026-12-20T06:11:26+05:30",
+      impressions_total: 989,
+      clicks_read_at: "2026-12-21T08:34:08+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -4635,8 +4645,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.06,
       custom_button_clicks: 1,
-      impressions_total: 1128,
-      clicks_read_at: "2026-12-20T06:13:22+05:30",
+      impressions_total: 1131,
+      clicks_read_at: "2026-12-21T08:36:19+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -4662,8 +4672,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 1.16,
       custom_button_clicks: 0,
-      impressions_total: 605,
-      clicks_read_at: "2026-12-14T06:01:13+05:30",
+      impressions_total: 805,
+      clicks_read_at: "2026-12-21T08:38:07+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -4689,8 +4699,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 3.02,
       custom_button_clicks: 0,
-      impressions_total: 365,
-      clicks_read_at: "2026-12-14T06:01:13+05:30",
+      impressions_total: 456,
+      clicks_read_at: "2026-12-21T08:40:19+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -4716,8 +4726,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.9,
       custom_button_clicks: 0,
-      impressions_total: 997,
-      clicks_read_at: "2026-12-14T06:01:13+05:30",
+      impressions_total: 1058,
+      clicks_read_at: "2026-12-21T08:42:00+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -4743,8 +4753,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.23,
       custom_button_clicks: 0,
-      impressions_total: 973,
-      clicks_read_at: "2026-12-14T06:01:13+05:30",
+      impressions_total: 1010,
+      clicks_read_at: "2026-12-21T08:43:39+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -4770,8 +4780,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 4.45,
       custom_button_clicks: 0,
-      impressions_total: 292,
-      clicks_read_at: "2026-12-14T06:01:13+05:30",
+      impressions_total: 311,
+      clicks_read_at: "2026-12-21T08:45:18+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -4797,8 +4807,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.01,
       custom_button_clicks: 0,
-      impressions_total: 458,
-      clicks_read_at: "2026-12-14T06:01:13+05:30",
+      impressions_total: 486,
+      clicks_read_at: "2026-12-21T08:46:58+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -4824,8 +4834,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 0.4,
       custom_button_clicks: 0,
-      impressions_total: 4424,
-      clicks_read_at: "2026-12-14T06:01:13+05:30",
+      impressions_total: 4478,
+      clicks_read_at: "2026-12-21T08:48:40+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -4851,8 +4861,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.73,
       custom_button_clicks: 0,
-      impressions_total: 1444,
-      clicks_read_at: "2026-12-14T06:01:14+05:30",
+      impressions_total: 1477,
+      clicks_read_at: "2026-12-21T08:50:18+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -4878,8 +4888,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.8,
       custom_button_clicks: 6,
-      impressions_total: 5777,
-      clicks_read_at: "2026-12-14T06:01:14+05:30",
+      impressions_total: 5897,
+      clicks_read_at: "2026-12-21T08:51:57+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -4905,8 +4915,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 3,
       engagement_rate_pct: 1.35,
       custom_button_clicks: 3,
-      impressions_total: 4184,
-      clicks_read_at: "2026-12-14T06:01:14+05:30",
+      impressions_total: 4280,
+      clicks_read_at: "2026-12-21T09:03:07+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -4932,8 +4942,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 3,
       engagement_rate_pct: 0.4,
       custom_button_clicks: 4,
-      impressions_total: 13768,
-      clicks_read_at: "2026-12-14T06:17:56+05:30",
+      impressions_total: 13817,
+      clicks_read_at: "2026-12-21T09:26:54+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -4959,8 +4969,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 0.74,
       custom_button_clicks: 0,
-      impressions_total: 1988,
-      clicks_read_at: "2026-12-14T06:17:56+05:30",
+      impressions_total: 2017,
+      clicks_read_at: "2026-12-21T09:28:32+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -4986,8 +4996,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 1.06,
       custom_button_clicks: 0,
-      impressions_total: 959,
-      clicks_read_at: "2026-12-14T06:17:56+05:30",
+      impressions_total: 977,
+      clicks_read_at: "2026-12-21T09:30:11+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5013,8 +5023,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.62,
       custom_button_clicks: 1,
-      impressions_total: 2579,
-      clicks_read_at: "2026-12-14T06:17:56+05:30",
+      impressions_total: 2595,
+      clicks_read_at: "2026-12-21T09:31:50+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5040,8 +5050,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 11,
       engagement_rate_pct: 0.09,
       custom_button_clicks: 4,
-      impressions_total: 31703,
-      clicks_read_at: "2026-12-14T06:17:56+05:30",
+      impressions_total: 31714,
+      clicks_read_at: "2026-12-21T09:33:29+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5067,8 +5077,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 0.68,
       custom_button_clicks: 0,
-      impressions_total: 1114,
-      clicks_read_at: "2026-12-14T06:17:57+05:30",
+      impressions_total: 1115,
+      clicks_read_at: "2026-12-21T09:35:10+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5094,8 +5104,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 0.51,
       custom_button_clicks: 0,
-      impressions_total: 1972,
-      clicks_read_at: "2026-12-14T06:17:57+05:30",
+      impressions_total: 1993,
+      clicks_read_at: "2026-12-21T09:41:58+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5121,8 +5131,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0,
       custom_button_clicks: 0,
-      impressions_total: 537,
-      clicks_read_at: "2026-12-14T06:17:57+05:30",
+      impressions_total: 538,
+      clicks_read_at: "2026-12-21T09:43:37+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -5148,8 +5158,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 0.87,
       custom_button_clicks: 8,
-      impressions_total: 4574,
-      clicks_read_at: "2026-12-14T06:17:57+05:30",
+      impressions_total: 4578,
+      clicks_read_at: "2026-12-21T09:45:15+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5175,8 +5185,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.75,
       custom_button_clicks: 0,
-      impressions_total: 625,
-      clicks_read_at: "2026-12-14T06:17:57+05:30",
+      impressions_total: 628,
+      clicks_read_at: "2026-12-21T09:46:54+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5202,8 +5212,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.03,
       custom_button_clicks: 1,
-      impressions_total: 904,
-      clicks_read_at: "2026-12-14T06:41:12+05:30",
+      impressions_total: 905,
+      clicks_read_at: "2026-12-21T09:48:32+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5229,8 +5239,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.4,
       custom_button_clicks: 0,
-      impressions_total: 1586,
-      clicks_read_at: "2026-12-14T06:41:12+05:30",
+      impressions_total: 1587,
+      clicks_read_at: "2026-12-21T09:50:10+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5256,8 +5266,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.33,
       custom_button_clicks: 0,
-      impressions_total: 662,
-      clicks_read_at: "2026-12-14T06:41:12+05:30",
+      impressions_total: 663,
+      clicks_read_at: "2026-12-21T09:51:49+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -5283,8 +5293,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 1.39,
       custom_button_clicks: 4,
-      impressions_total: 1948,
-      clicks_read_at: "2026-12-14T06:41:12+05:30",
+      impressions_total: 1950,
+      clicks_read_at: "2026-12-21T09:53:28+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5310,8 +5320,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.02,
       custom_button_clicks: 1,
-      impressions_total: 699,
-      clicks_read_at: "2026-12-14T06:41:12+05:30",
+      impressions_total: 700,
+      clicks_read_at: "2026-12-21T09:55:07+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -5337,8 +5347,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.26,
       custom_button_clicks: 3,
-      impressions_total: 1569,
-      clicks_read_at: "2026-12-14T06:41:13+05:30",
+      impressions_total: 1572,
+      clicks_read_at: "2026-12-21T09:56:46+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5364,8 +5374,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 6,
       engagement_rate_pct: 0.15,
       custom_button_clicks: 2,
-      impressions_total: 15622,
-      clicks_read_at: "2026-12-14T06:41:13+05:30",
+      impressions_total: 15623,
+      clicks_read_at: "2026-12-21T10:03:32+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5391,8 +5401,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.65,
       custom_button_clicks: 0,
-      impressions_total: 620,
-      clicks_read_at: "2026-12-14T06:41:13+05:30",
+      impressions_total: 623,
+      clicks_read_at: "2026-12-21T10:05:11+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5418,8 +5428,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.41,
       custom_button_clicks: 1,
-      impressions_total: 472,
-      clicks_read_at: "2026-12-14T06:41:13+05:30",
+      impressions_total: 473,
+      clicks_read_at: "2026-12-21T10:06:50+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -5445,8 +5455,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 5,
       engagement_rate_pct: 2.48,
       custom_button_clicks: 0,
-      impressions_total: 3254,
-      clicks_read_at: "2026-12-14T06:41:13+05:30",
+      impressions_total: 3255,
+      clicks_read_at: "2026-12-21T10:08:29+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5472,8 +5482,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 0.62,
       custom_button_clicks: 1,
-      impressions_total: 2105,
-      clicks_read_at: "2026-12-14T06:57:49+05:30",
+      impressions_total: 2107,
+      clicks_read_at: "2026-12-21T10:10:09+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5499,8 +5509,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 1.5,
       custom_button_clicks: 0,
-      impressions_total: 667,
-      clicks_read_at: "2026-12-14T06:57:49+05:30",
+      impressions_total: 668,
+      clicks_read_at: "2026-12-21T10:11:48+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5526,8 +5536,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 3.98,
       custom_button_clicks: 1,
-      impressions_total: 2095,
-      clicks_read_at: "2026-12-14T06:57:49+05:30",
+      impressions_total: 2097,
+      clicks_read_at: "2026-12-21T10:13:27+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5553,8 +5563,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 1.02,
       custom_button_clicks: 0,
-      impressions_total: 1871,
-      clicks_read_at: "2026-12-14T06:57:49+05:30",
+      impressions_total: 1875,
+      clicks_read_at: "2026-12-21T10:15:05+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5580,8 +5590,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.77,
       custom_button_clicks: 0,
-      impressions_total: 1175,
-      clicks_read_at: "2026-12-14T06:57:49+05:30",
+      impressions_total: 1177,
+      clicks_read_at: "2026-12-21T10:16:44+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5607,8 +5617,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.7,
       custom_button_clicks: 0,
-      impressions_total: 1435,
-      clicks_read_at: "2026-12-14T06:57:49+05:30",
+      impressions_total: 1439,
+      clicks_read_at: "2026-12-21T10:18:23+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5634,8 +5644,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 0.58,
       custom_button_clicks: 0,
-      impressions_total: 527,
-      clicks_read_at: "2026-12-14T06:57:50+05:30",
+      impressions_total: 528,
+      clicks_read_at: "2026-12-21T10:28:27+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -5661,8 +5671,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.38,
       custom_button_clicks: 1,
-      impressions_total: 2106,
-      clicks_read_at: "2026-12-14T06:57:56+05:30",
+      impressions_total: 2107,
+      clicks_read_at: "2026-12-21T10:30:17+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -5688,8 +5698,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.17,
       custom_button_clicks: 2,
-      impressions_total: 9350,
-      clicks_read_at: "2026-12-14T06:57:50+05:30",
+      impressions_total: 9353,
+      clicks_read_at: "2026-12-21T10:32:24+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5715,8 +5725,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 0.38,
       custom_button_clicks: 4,
-      impressions_total: 3654,
-      clicks_read_at: "2026-12-14T06:57:50+05:30",
+      impressions_total: 3657,
+      clicks_read_at: "2026-12-21T10:34:05+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5742,8 +5752,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.9,
       custom_button_clicks: 0,
-      impressions_total: 631,
-      clicks_read_at: "2026-12-14T07:18:20+05:30",
+      impressions_total: 634,
+      clicks_read_at: "2026-12-21T10:35:46+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5769,8 +5779,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.58,
       custom_button_clicks: 0,
-      impressions_total: 1739,
-      clicks_read_at: "2026-12-14T07:18:21+05:30",
+      impressions_total: 1740,
+      clicks_read_at: "2026-12-21T10:37:26+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -5796,8 +5806,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.95,
       custom_button_clicks: 0,
-      impressions_total: 443,
-      clicks_read_at: "2026-12-14T07:18:21+05:30",
+      impressions_total: 446,
+      clicks_read_at: "2026-12-21T10:44:13+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5823,8 +5833,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 2.5,
       custom_button_clicks: 0,
-      impressions_total: 522,
-      clicks_read_at: "2026-12-14T07:18:21+05:30",
+      impressions_total: 523,
+      clicks_read_at: "2026-12-21T10:45:53+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5851,7 +5861,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 1.91,
       custom_button_clicks: 0,
       impressions_total: 838,
-      clicks_read_at: "2026-12-14T07:18:21+05:30",
+      clicks_read_at: "2026-12-21T10:47:37+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -5877,8 +5887,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.61,
       custom_button_clicks: 1,
-      impressions_total: 574,
-      clicks_read_at: "2026-12-14T07:18:21+05:30",
+      impressions_total: 576,
+      clicks_read_at: "2026-12-21T10:54:21+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5904,8 +5914,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.41,
       custom_button_clicks: 0,
-      impressions_total: 713,
-      clicks_read_at: "2026-12-14T07:18:21+05:30",
+      impressions_total: 715,
+      clicks_read_at: "2026-12-21T10:56:01+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -5931,8 +5941,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 5,
       engagement_rate_pct: 3.48,
       custom_button_clicks: 25,
-      impressions_total: 17080,
-      clicks_read_at: "2026-12-14T07:18:21+05:30",
+      impressions_total: 17088,
+      clicks_read_at: "2026-12-21T10:57:40+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -5959,7 +5969,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 0.51,
       custom_button_clicks: 2,
       impressions_total: 7982,
-      clicks_read_at: "2026-12-14T07:18:22+05:30",
+      clicks_read_at: "2026-12-21T10:59:19+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -5985,8 +5995,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 2.66,
       custom_button_clicks: 0,
-      impressions_total: 607,
-      clicks_read_at: "2026-12-14T07:18:22+05:30",
+      impressions_total: 610,
+      clicks_read_at: "2026-12-21T11:00:58+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6013,7 +6023,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 1.86,
       custom_button_clicks: 1,
       impressions_total: 1027,
-      clicks_read_at: "2026-12-14T07:35:01+05:30",
+      clicks_read_at: "2026-12-21T11:02:39+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -6039,8 +6049,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.7,
       custom_button_clicks: 1,
-      impressions_total: 454,
-      clicks_read_at: "2026-12-14T07:35:01+05:30",
+      impressions_total: 456,
+      clicks_read_at: "2026-12-21T11:06:16+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -6067,7 +6077,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 2.08,
       custom_button_clicks: 0,
       impressions_total: 438,
-      clicks_read_at: "2026-12-14T07:35:01+05:30",
+      clicks_read_at: "2026-12-21T11:07:56+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -6093,8 +6103,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 2.69,
       custom_button_clicks: 1,
-      impressions_total: 672,
-      clicks_read_at: "2026-12-14T07:35:01+05:30",
+      impressions_total: 674,
+      clicks_read_at: "2026-12-21T11:09:37+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -6121,7 +6131,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 3.47,
       custom_button_clicks: 1,
       impressions_total: 522,
-      clicks_read_at: "2026-12-14T07:35:01+05:30",
+      clicks_read_at: "2026-12-21T11:11:15+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -6147,8 +6157,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 3.32,
       custom_button_clicks: 0,
-      impressions_total: 396,
-      clicks_read_at: "2026-12-14T07:35:01+05:30",
+      impressions_total: 397,
+      clicks_read_at: "2026-12-21T11:12:53+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -6174,8 +6184,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 3.15,
       custom_button_clicks: 0,
-      impressions_total: 1022,
-      clicks_read_at: "2026-12-14T07:35:01+05:30",
+      impressions_total: 1023,
+      clicks_read_at: "2026-12-21T11:19:36+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6201,8 +6211,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 2.21,
       custom_button_clicks: 0,
-      impressions_total: 865,
-      clicks_read_at: "2026-12-14T07:35:02+05:30",
+      impressions_total: 867,
+      clicks_read_at: "2026-12-21T11:21:14+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -6228,8 +6238,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 2.46,
       custom_button_clicks: 1,
-      impressions_total: 819,
-      clicks_read_at: "2026-12-14T07:35:02+05:30",
+      impressions_total: 820,
+      clicks_read_at: "2026-12-21T11:22:52+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -6256,7 +6266,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 3.48,
       custom_button_clicks: 0,
       impressions_total: 521,
-      clicks_read_at: "2026-12-14T07:35:02+05:30",
+      clicks_read_at: "2026-12-21T11:24:30+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -6282,8 +6292,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.9,
       custom_button_clicks: 1,
-      impressions_total: 950,
-      clicks_read_at: "2026-12-14T07:55:27+05:30",
+      impressions_total: 952,
+      clicks_read_at: "2026-12-21T11:26:08+05:30",
       created_by: "Creator Chart"
     },
     {
@@ -6309,8 +6319,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 3.66,
       custom_button_clicks: 1,
-      impressions_total: 605,
-      clicks_read_at: "2026-12-14T07:55:27+05:30",
+      impressions_total: 607,
+      clicks_read_at: "2026-12-21T11:32:52+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6336,8 +6346,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 6,
       engagement_rate_pct: 0.26,
       custom_button_clicks: 6,
-      impressions_total: 10350,
-      clicks_read_at: "2026-12-14T07:55:27+05:30",
+      impressions_total: 10352,
+      clicks_read_at: "2026-12-21T11:34:31+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6364,7 +6374,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 0.19,
       custom_button_clicks: 5,
       impressions_total: 2710,
-      clicks_read_at: "2026-12-14T07:55:28+05:30",
+      clicks_read_at: "2026-12-21T11:36:12+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6390,8 +6400,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.11,
       custom_button_clicks: 0,
-      impressions_total: 463,
-      clicks_read_at: "2026-12-14T07:55:28+05:30",
+      impressions_total: 465,
+      clicks_read_at: "2026-12-21T12:33:32+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6417,8 +6427,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.77,
       custom_button_clicks: 2,
-      impressions_total: 3621,
-      clicks_read_at: "2026-12-14T07:55:28+05:30",
+      impressions_total: 3644,
+      clicks_read_at: "2026-12-21T12:35:15+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6445,7 +6455,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 1.73,
       custom_button_clicks: 2,
       impressions_total: 1111,
-      clicks_read_at: "2026-12-14T07:55:28+05:30",
+      clicks_read_at: "2026-12-21T12:36:55+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6472,7 +6482,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 0,
       custom_button_clicks: 0,
       impressions_total: 264,
-      clicks_read_at: "2026-12-14T07:55:28+05:30",
+      clicks_read_at: "2026-12-21T12:41:00+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6499,7 +6509,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 3.58,
       custom_button_clicks: 0,
       impressions_total: 340,
-      clicks_read_at: "2026-12-14T07:55:28+05:30",
+      clicks_read_at: "2026-12-21T12:42:42+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6526,7 +6536,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 1.01,
       custom_button_clicks: 1,
       impressions_total: 803,
-      clicks_read_at: "2026-12-14T07:55:28+05:30",
+      clicks_read_at: "2026-12-21T12:44:20+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6553,7 +6563,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 2.08,
       custom_button_clicks: 5,
       impressions_total: 1737,
-      clicks_read_at: "2026-12-14T08:34:17+05:30",
+      clicks_read_at: "2026-12-21T12:45:59+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6580,7 +6590,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 2.34,
       custom_button_clicks: 0,
       impressions_total: 1768,
-      clicks_read_at: "2026-12-14T08:34:17+05:30",
+      clicks_read_at: "2026-12-21T12:47:39+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6607,7 +6617,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 1.49,
       custom_button_clicks: 1,
       impressions_total: 1619,
-      clicks_read_at: "2026-12-14T08:34:18+05:30",
+      clicks_read_at: "2026-12-21T12:54:21+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6634,7 +6644,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 1.81,
       custom_button_clicks: 0,
       impressions_total: 502,
-      clicks_read_at: "2026-12-14T08:34:18+05:30",
+      clicks_read_at: "2026-12-21T12:56:02+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6660,8 +6670,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 3,
       engagement_rate_pct: 4.34,
       custom_button_clicks: 2,
-      impressions_total: 1602,
-      clicks_read_at: "2026-12-14T08:34:18+05:30",
+      impressions_total: 1604,
+      clicks_read_at: "2026-12-21T12:57:40+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6688,7 +6698,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 4.16,
       custom_button_clicks: 0,
       impressions_total: 364,
-      clicks_read_at: "2026-12-14T08:34:18+05:30",
+      clicks_read_at: "2026-12-21T12:59:33+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6714,8 +6724,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 1.22,
       custom_button_clicks: 6,
-      impressions_total: 2228,
-      clicks_read_at: "2026-12-14T08:34:18+05:30",
+      impressions_total: 2229,
+      clicks_read_at: "2026-12-21T13:06:16+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6741,8 +6751,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 2,
       engagement_rate_pct: 2.54,
       custom_button_clicks: 4,
-      impressions_total: 1978,
-      clicks_read_at: "2026-12-14T08:34:18+05:30",
+      impressions_total: 1979,
+      clicks_read_at: "2026-12-21T13:07:56+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6768,8 +6778,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 3,
       engagement_rate_pct: 0.83,
       custom_button_clicks: 2,
-      impressions_total: 1857,
-      clicks_read_at: "2026-12-14T08:34:19+05:30",
+      impressions_total: 1858,
+      clicks_read_at: "2026-12-21T13:09:35+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6795,8 +6805,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.16,
       custom_button_clicks: 0,
-      impressions_total: 2418,
-      clicks_read_at: "2026-12-14T08:34:19+05:30",
+      impressions_total: 2421,
+      clicks_read_at: "2026-12-21T13:11:15+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6822,8 +6832,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.68,
       custom_button_clicks: 0,
-      impressions_total: 837,
-      clicks_read_at: "2026-12-14T08:53:08+05:30",
+      impressions_total: 839,
+      clicks_read_at: "2026-12-21T13:12:54+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6850,7 +6860,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 1.86,
       custom_button_clicks: 0,
       impressions_total: 604,
-      clicks_read_at: "2026-12-14T08:53:08+05:30",
+      clicks_read_at: "2026-12-21T13:19:37+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6877,7 +6887,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 1.94,
       custom_button_clicks: 2,
       impressions_total: 629,
-      clicks_read_at: "2026-12-14T08:53:09+05:30",
+      clicks_read_at: "2026-12-21T13:21:16+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6904,7 +6914,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 0.86,
       custom_button_clicks: 0,
       impressions_total: 1173,
-      clicks_read_at: "2026-12-14T08:53:09+05:30",
+      clicks_read_at: "2026-12-21T13:22:54+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6930,8 +6940,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.18,
       custom_button_clicks: 0,
-      impressions_total: 1210,
-      clicks_read_at: "2026-12-14T08:53:09+05:30",
+      impressions_total: 1212,
+      clicks_read_at: "2026-12-21T13:24:34+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6957,8 +6967,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.38,
       custom_button_clicks: 0,
-      impressions_total: 1022,
-      clicks_read_at: "2026-12-14T08:53:09+05:30",
+      impressions_total: 1028,
+      clicks_read_at: "2026-12-21T13:26:13+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -6985,7 +6995,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 2.57,
       custom_button_clicks: 1,
       impressions_total: 2277,
-      clicks_read_at: "2026-12-14T08:53:09+05:30",
+      clicks_read_at: "2026-12-21T13:32:41+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -7011,8 +7021,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.72,
       custom_button_clicks: 2,
-      impressions_total: 524,
-      clicks_read_at: "2026-12-14T08:53:09+05:30",
+      impressions_total: 526,
+      clicks_read_at: "2026-12-21T13:34:20+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -7039,7 +7049,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 2.42,
       custom_button_clicks: 2,
       impressions_total: 456,
-      clicks_read_at: "2026-12-14T08:53:09+05:30",
+      clicks_read_at: "2026-12-21T13:36:01+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -7066,7 +7076,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 0.39,
       custom_button_clicks: 1,
       impressions_total: 2294,
-      clicks_read_at: "2026-12-14T08:53:10+05:30",
+      clicks_read_at: "2026-12-21T13:37:42+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -7093,7 +7103,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 0.69,
       custom_button_clicks: 0,
       impressions_total: 1155,
-      clicks_read_at: "2026-12-14T10:08:38+05:30",
+      clicks_read_at: "2026-12-21T13:39:21+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -7120,7 +7130,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 0.91,
       custom_button_clicks: 1,
       impressions_total: 990,
-      clicks_read_at: "2026-12-14T10:08:38+05:30",
+      clicks_read_at: "2026-12-21T13:46:04+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -7146,8 +7156,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 1.66,
       custom_button_clicks: 0,
-      impressions_total: 909,
-      clicks_read_at: "2026-12-14T10:08:38+05:30",
+      impressions_total: 911,
+      clicks_read_at: "2026-12-21T13:47:43+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -7174,7 +7184,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 2.67,
       custom_button_clicks: 5,
       impressions_total: 1648,
-      clicks_read_at: "2026-12-14T10:08:39+05:30",
+      clicks_read_at: "2026-12-21T13:49:23+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -7201,7 +7211,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 0.66,
       custom_button_clicks: 7,
       impressions_total: 5418,
-      clicks_read_at: "2026-12-14T10:08:39+05:30",
+      clicks_read_at: "2026-12-21T13:51:01+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -7228,7 +7238,7 @@ var creator_chart_dashboard_data_default = {
       engagement_rate_pct: 1.49,
       custom_button_clicks: 0,
       impressions_total: 675,
-      clicks_read_at: "2026-12-14T10:08:39+05:30",
+      clicks_read_at: "2026-12-21T13:52:40+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -7254,8 +7264,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 1,
       engagement_rate_pct: 1.44,
       custom_button_clicks: 2,
-      impressions_total: 979,
-      clicks_read_at: "2026-12-14T10:08:39+05:30",
+      impressions_total: 980,
+      clicks_read_at: "2026-12-21T13:54:20+05:30",
       created_by: "Peaceful-Loans"
     },
     {
@@ -7281,8 +7291,8 @@ var creator_chart_dashboard_data_default = {
       followers_gained: 0,
       engagement_rate_pct: 0.87,
       custom_button_clicks: 3,
-      impressions_total: 1262,
-      clicks_read_at: "2026-12-14T10:08:39+05:30",
+      impressions_total: 1263,
+      clicks_read_at: "2026-12-21T13:55:58+05:30",
       created_by: "Peaceful-Loans"
     }
   ],
@@ -15401,17 +15411,17 @@ var creator_chart_dashboard_data_default = {
       {
         t: "2026-12-01T15:21:14+05:30",
         post_t: "2026-11-19T12:46:05+05:30",
-        views: 5
+        views: 6
       },
       {
         t: "2026-12-02T12:34:24+05:30",
         post_t: "2026-12-02T11:56:24+05:30",
-        views: 61
+        views: 62
       },
       {
         t: "2026-12-02T16:24:52+05:30",
         post_t: "2026-12-02T07:07:49+05:30",
-        views: 35
+        views: 37
       },
       {
         t: "2026-12-02T16:34:40+05:30",
@@ -15431,12 +15441,12 @@ var creator_chart_dashboard_data_default = {
       {
         t: "2026-12-03T19:14:00+05:30",
         post_t: "2026-12-03T17:35:53+05:30",
-        views: 87
+        views: 96
       },
       {
         t: "2026-12-04T07:11:38+05:30",
         post_t: "2026-12-03T21:23:22+05:30",
-        views: 520
+        views: 530
       },
       {
         t: "2026-12-04T17:20:08+05:30",
@@ -15456,27 +15466,27 @@ var creator_chart_dashboard_data_default = {
       {
         t: "2026-12-06T07:07:26+05:30",
         post_t: "2026-11-27T15:35:21+05:30",
-        views: 34
+        views: 35
       },
       {
         t: "2026-12-06T09:12:11+05:30",
         post_t: "2026-12-05T10:05:25+05:30",
-        views: 154
+        views: 157
       },
       {
         t: "2026-12-07T10:19:35+05:30",
         post_t: "2026-12-07T10:00:03+05:30",
-        views: 148
+        views: 163
       },
       {
         t: "2026-12-07T17:08:17+05:30",
         post_t: "2026-12-07T07:40:01+05:30",
-        views: 215
+        views: 223
       },
       {
         t: "2026-12-07T17:10:32+05:30",
         post_t: "2026-12-07T07:00:03+05:30",
-        views: 1748
+        views: 1984
       },
       {
         t: "2026-12-08T17:09:47+05:30",
@@ -15486,47 +15496,47 @@ var creator_chart_dashboard_data_default = {
       {
         t: "2026-12-08T17:12:14+05:30",
         post_t: "2026-12-07T15:53:02+05:30",
-        views: 33
+        views: 37
       },
       {
         t: "2026-12-09T10:00:05+05:30",
         post_t: "2026-12-09T09:01:54+05:30",
-        views: 1716
+        views: 1836
       },
       {
         t: "2026-12-09T10:10:39+05:30",
         post_t: "2026-12-07T10:40:50+05:30",
-        views: 47
+        views: 69
       },
       {
         t: "2026-12-09T17:51:07+05:30",
         post_t: "2026-12-08T18:15:09+05:30",
-        views: 137
+        views: 250
       },
       {
         t: "2026-12-09T17:52:23+05:30",
         post_t: "2026-12-09T07:45:03+05:30",
-        views: 59
+        views: 67
       },
       {
         t: "2026-12-10T09:52:05+05:30",
         post_t: "2026-12-09T10:45:01+05:30",
-        views: 44
+        views: 67
       },
       {
         t: "2026-12-10T09:54:04+05:30",
         post_t: "2026-12-09T15:00:15+05:30",
-        views: 59
+        views: 72
       },
       {
         t: "2026-12-10T19:29:50+05:30",
         post_t: "2026-12-10T18:42:13+05:30",
-        views: 188
+        views: 193
       },
       {
         t: "2026-12-11T10:30:59+05:30",
         post_t: "2026-12-11T10:23:01+05:30",
-        views: 645
+        views: 651
       },
       {
         t: "2026-12-11T13:36:56+05:30",
@@ -15536,7 +15546,7 @@ var creator_chart_dashboard_data_default = {
       {
         t: "2026-12-11T13:39:08+05:30",
         post_t: "2026-12-11T09:00:41+05:30",
-        views: 171
+        views: 173
       },
       {
         t: "2026-12-11T16:17:52+05:30",
@@ -15546,27 +15556,97 @@ var creator_chart_dashboard_data_default = {
       {
         t: "2026-12-12T07:57:07+05:30",
         post_t: "2026-12-12T07:16:32+05:30",
-        views: 286
+        views: 307
       },
       {
         t: "2026-12-12T12:33:53+05:30",
         post_t: "2026-12-11T17:31:30+05:30",
-        views: 61
+        views: 88
       },
       {
         t: "2026-12-12T13:49:08+05:30",
         post_t: "2026-12-11T09:18:43+05:30",
-        views: 1238
+        views: 1380
       },
       {
         t: "2026-12-12T13:51:21+05:30",
         post_t: "2026-12-11T16:50:16+05:30",
-        views: 54
+        views: 80
       },
       {
         t: "2026-12-14T06:52:32+05:30",
         post_t: "2026-12-13T11:07:32+05:30",
-        views: 18
+        views: 41
+      },
+      {
+        t: "2026-12-14T17:34:33+05:30",
+        post_t: "2026-12-14T08:54:21+05:30",
+        views: 142
+      },
+      {
+        t: "2026-12-15T10:07:22+05:30",
+        post_t: "2026-12-14T07:00:06+05:30",
+        views: 71
+      },
+      {
+        t: "2026-12-15T10:09:57+05:30",
+        post_t: "2026-12-13T01:28:18+05:30",
+        views: 72
+      },
+      {
+        t: "2026-12-16T06:07:18+05:30",
+        post_t: "2026-12-14T23:23:11+05:30",
+        views: 117
+      },
+      {
+        t: "2026-12-16T06:08:36+05:30",
+        post_t: "2026-12-14T23:23:11+05:30",
+        views: 109
+      },
+      {
+        t: "2026-12-16T10:48:43+05:30",
+        post_t: "2026-12-15T09:31:58+05:30",
+        views: 355
+      },
+      {
+        t: "2026-12-16T10:52:06+05:30",
+        post_t: "2026-12-13T12:31:48+05:30",
+        views: 22
+      },
+      {
+        t: "2026-12-17T11:56:02+05:30",
+        post_t: "2026-12-11T17:10:43+05:30",
+        views: null
+      },
+      {
+        t: "2026-12-18T06:55:44+05:30",
+        post_t: "2026-12-17T21:14:46+05:30",
+        views: 867
+      },
+      {
+        t: "2026-12-19T05:47:19+05:30",
+        post_t: "2026-12-18T13:24:19+05:30",
+        views: 318
+      },
+      {
+        t: "2026-12-21T08:42:33+05:30",
+        post_t: "2026-12-20T22:00:15+05:30",
+        views: 81
+      },
+      {
+        t: "2026-12-21T10:08:05+05:30",
+        post_t: "2026-12-12T09:28:01+05:30",
+        views: null
+      },
+      {
+        t: "2026-12-21T10:15:00+05:30",
+        post_t: "2026-12-13T10:13:01+05:30",
+        views: 2
+      },
+      {
+        t: "2026-12-21T10:18:57+05:30",
+        post_t: "2026-12-13T17:55:48+05:30",
+        views: null
       }
     ],
     invites: {
@@ -15600,26 +15680,28 @@ var creator_chart_dashboard_data_default = {
       exact_through: "2026-12-01T00:46 (export time, US Pacific)",
       source: "LinkedIn data export of 2 Dec 2026 (Invitations + Connections). Weeks use export dates (US Pacific), so a few invites near a week's edge may sit a day off.",
       pending: {
-        captured_at: "2026-12-14T10:14:49+05:30",
-        total: 509,
+        captured_at: "2026-12-21T14:03:06+05:30",
+        total: 636,
         by_week: {
-          "2026-09-21": 3,
-          "2026-09-28": 5,
-          "2026-10-05": 6,
-          "2026-10-12": 12,
-          "2026-10-19": 4,
-          "2026-10-26": 33,
+          "2026-12-21": 63,
+          "2026-12-14": 95,
+          "2026-12-07": 71,
+          "2026-11-30": 81,
+          "2026-11-23": 79,
+          "2026-11-16": 36,
+          "2026-11-09": 23,
           "2026-11-02": 9,
-          "2026-11-09": 24,
-          "2026-11-16": 37,
-          "2026-11-23": 80,
-          "2026-11-30": 88,
-          "2026-12-07": 85,
-          "2026-12-14": 4
+          "2026-10-26": 33,
+          "2026-10-19": 4,
+          "2026-10-12": 11,
+          "2026-10-05": 6,
+          "2026-09-28": 5,
+          "2026-09-21": 4,
+          "2026-09-14": 10
         }
       }
     },
-    comments_read_at: "2026-12-14T10:10:57+05:30",
+    comments_read_at: "2026-12-21T13:58:10+05:30",
     targets: {
       month: "2026-12",
       unit: "clicks a week on Creator Chart posts",
