@@ -15,20 +15,20 @@
 
   
   
-    Careers at Peaceful-Loans · Entry Level · Full-Time
+    Careers at Peaceful-Loans · Full-Time · On-site, Powai
     
 
-# Marketing Executive (Reddit Content)
+# Text Content Writer (Finance)
 
     
 
-      Peaceful-Loans is hiring a full-time Marketing Executive to be our voice on Reddit: someone who writes clear, original, genuinely useful posts and comments on personal finance, loans, economics and money maths.
+      Peaceful-Loans is hiring a full-time Text Content Writer to be our voice on Reddit, Substack, Medium, LinkedIn and X (Twitter): someone who writes clear, original, genuinely useful posts and comments on personal finance, loans, economics and money maths.
     
 
     
       
         
-        ₹15,000/mo + up to 100% Monthly Bonus
+        ₹15,000/mo + up to 100% Monthly Bonus · Higher for an exceptional fit
       
       
         
@@ -36,10 +36,10 @@
       
       
         
-        100% Human-Written · Zero AI Tools
+        100% Human-Written · No AI Writing
       
       
-        Mumbai Preferred (Not Mandatory) · Immediate Start
+        On-site in Powai, Mumbai · Immediate Start
       
     
   
@@ -67,7 +67,7 @@
 
         
 
-          **Forgot which role you applied for?** Many candidates apply to several openings on LinkedIn and forget which post this is for. You can [view the original LinkedIn job post](https://www.linkedin.com/jobs/view/4476533896/) or read the complete role details below before submitting your form.
+          **Forgot which role you applied for?** Many candidates apply to several openings on LinkedIn and forget which post this is for. You can [view the original LinkedIn job post](https://www.linkedin.com/jobs/view/4503133825/) or read the complete role details below before submitting your form.
         
 
       
@@ -80,7 +80,7 @@
         [
           
           View LinkedIn Job Post
-        ](https://www.linkedin.com/jobs/view/4476533896/)
+        ](https://www.linkedin.com/jobs/view/4503133825/)
         Candidates must clear each stage to advance to the next.
       
     
@@ -126,11 +126,11 @@ Timed, supervised writing test for analysing your writing skills — explaining 
           
           
 
-### Online Math Test on Zoom
+### Maths Test in Powai
 
           
 
-Live mathematics test on a Zoom call testing percentages, ratios, compound interest, EMIs, and step-by-step financial calculations.
+In-office mathematics test in Powai, covering percentages, ratios, compound interest, EMIs, and step-by-step financial calculations.
 
         
 
@@ -186,21 +186,36 @@ Live mathematics test on a Zoom call testing percentages, ratios, compound inter
 
         
 
-          Peaceful Loans is hiring a full-time Marketing Executive to be our voice on Reddit: someone who writes clear, original, genuinely useful posts and comments on personal finance, loans, economics and money maths.
+          Peaceful Loans is hiring a full-time Text Content Writer to be our voice on all text platforms, including Reddit, Substack, Medium, LinkedIn and X (Twitter): someone who writes clear, original, genuinely useful posts and comments on personal finance, loans, economics and money maths.
         
 
         
           
           
+            
 
-            This is a full-time role — don’t apply if you are still a student and can’t give 9:30 AM to 7:30 PM daily to this role.
+Please don’t apply if:
+
+            
+
+              
+- you write with Claude, ChatGPT or any other AI tool;
+              
+- you can’t work from our Powai office 6 days a week, or can’t travel within India for work;
+              
+- you are looking for work-life balance rather than an intense pace;
+              
+- you don’t enjoy maths, or haven’t scored above 90% in it (Class 5 to 10);
+              
+- you are still a student, or can’t give 9:30 AM to 7:30 PM daily to this full-time role.
+            
+
           
-
         
 
         
 
-          Reddit readers spot generic or AI-written text instantly. We want a sharp, curious person who can explain a number properly, in their own words, and earn trust one thread at a time.
+          Readers spot generic or AI-written text instantly. We want a sharp, curious person who can explain a number properly, in their own words, and earn trust one thread at a time.
         
 
       
@@ -217,7 +232,7 @@ Live mathematics test on a Zoom call testing percentages, ratios, compound inter
           
 - 
             01
-            Write original Reddit posts and comments on personal finance, borrowing, credit, interest, inflation and the wider economy, in plain and accurate English.
+            Write original posts, articles and comments on personal finance, borrowing, credit, interest, inflation and the wider economy, in plain and accurate English.
           
           
 - 
@@ -227,7 +242,7 @@ Live mathematics test on a Zoom call testing percentages, ratios, compound inter
           
 - 
             03
-            Find and track relevant subreddits and conversations, learn each community’s rules and tone, and take part without spamming or hard-selling.
+            Find and track relevant subreddits, publications and conversations, learn each community’s rules and tone, and take part without spamming or hard-selling.
           
           
 - 
@@ -270,7 +285,7 @@ Live mathematics test on a Zoom call testing percentages, ratios, compound inter
           
 - 
             03
-            **Excellent written English** that is clear, correct and in your own voice. **All content must be written by you, without AI tools.**
+            **Excellent written English** that is clear, correct and in your own voice. **All content must be written by you, without AI tools.** You may use AI for research, provided you check every fact yourself.
           
           
 - 
@@ -280,7 +295,7 @@ Live mathematics test on a Zoom call testing percentages, ratios, compound inter
           
 - 
             05
-            **Regular Reddit use.** You understand upvotes, karma, subreddit rules and how communities react to promotion.
+            **Regular use of Reddit and other text platforms.** You understand upvotes, karma, community rules and how readers react to promotion.
           
           
 - 
@@ -338,7 +353,7 @@ In **each year from Class 5 to Class 10**, or the equivalent grade or score in y
           
 - 
             02
-            A degree or coursework in commerce, economics, statistics, mathematics or finance.
+            **Preferred:** CA, CFA, B.Com. or a personal finance journalist. A degree or coursework in commerce, economics, statistics, mathematics or finance also helps.
           
           
 - 
@@ -401,17 +416,17 @@ In **each year from Class 5 to Class 10**, or the equivalent grade or score in y
             
           
         
-      | Position | Marketing Executive (Reddit Content) — Entry Level |
+      | Position | Text Content Writer – Finance |
 | --- | --- |
 | Employment | Full-time |
 | --- | --- |
-| Location | Mumbai preferred, but not mandatory |
+| Location | Powai, Mumbai office, 6 days a week. Some travel within India. |
 | --- | --- |
 | Reports To | Mangesh Zope / Founder |
 | --- | --- |
-| Salary | ₹15,000 / month + additional 100% bonus possible every month, based on deliverables |
+| Salary | ₹15,000 / month + additional 100% bonus possible every month, based on deliverables. Higher for an exceptional fit. |
 | --- | --- |
-| Working Hours | 6 days working, 9:30 AM to whatever time work finishes. Only Sunday off. |
+| Working Hours | 6 days a week, 9:30 AM to 7:30 PM, later when the work needs it. Only Sunday off. |
 | --- | --- |
 | Start Date | Immediate |
 | --- | --- |
@@ -424,16 +439,16 @@ In **each year from Class 5 to Class 10**, or the equivalent grade or score in y
         [
           
           View LinkedIn Job Post
-        ](https://www.linkedin.com/jobs/view/4476533896/)
+        ](https://www.linkedin.com/jobs/view/4503133825/)
       
 
       
         **How to Apply via Email**
-        Email your CV, a short note on why finance and economics interest you, and a link to one piece of writing you are proud of to [mangesh@peaceful-loan.com](mailto:mangesh@peaceful-loan.com?subject=Marketing%20Executive%20(Reddit)%3A%20Your%20Name).
+        Email your CV, a short note on why finance and economics interest you, and a link to one piece of writing you are proud of to [mangesh@peaceful-loans.com](mailto:mangesh@peaceful-loans.com?subject=Text%20Content%20Writer%3A%20Your%20Name).
 
         Subject line:
 
-        Marketing Executive (Reddit): Your Name
+        Text Content Writer: Your Name
       
     
 
