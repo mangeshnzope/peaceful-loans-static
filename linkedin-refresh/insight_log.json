@@ -17,6 +17,12 @@
    "family": "hit",
    "key": "hit",
    "hash": "9f1a54a1af"
+  },
+  {
+   "week_start": "2026-12-21",
+   "family": "time",
+   "key": "posting time:mornings:best",
+   "hash": "3720edebe6"
   }
  ]
 }
