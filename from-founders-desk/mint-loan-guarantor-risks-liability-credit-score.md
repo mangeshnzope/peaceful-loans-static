@@ -10,6 +10,8 @@ In this Mint Money feature, Aprajita Sharma looks at what people take on when th
 
 Mangesh Zope describes a son who had just started a well-paying job and guaranteed his father’s loan. When the father defaulted, the son found himself unable to get a home loan.
 
+**Mangesh Zope on LinkedIn:** Touchy topic of being a guarantor for someone in the friends and family is covered in Mint today. My opinion was taken as an expert in Home Loans. [View the LinkedIn post](https://lnkd.in/p/d6mZtZPv)
+
 ## The advice
 
 > "Treat a guarantee as a contingent financial liability, not a personal favour."
